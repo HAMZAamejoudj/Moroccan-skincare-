@@ -1,25 +1,46 @@
 import type { Metadata } from "next";
 import type { Locale } from "./config";
-import { defaultLocale, locales } from "./config";
+import { defaultLocale, locales, localeOgMap } from "./config";
 import { getDictionary } from "./get-dictionary";
 import { SITE_URL } from "@/lib/site";
 
 const siteUrl = SITE_URL;
+const OG_IMAGE = `${siteUrl}/assets/favicon/og-image.png`;
 
-function buildLocaleMetadata(
+/**
+ * Reciprocal hreflang map for a locale-prefixed path.
+ * `available` lets content that is not yet translated into every language
+ * (e.g. a blog article without a Spanish version) omit the missing alternates.
+ */
+export function buildLanguageAlternates(
+  pathWithoutLocale: string,
+  available: readonly Locale[] = locales
+): Record<string, string> {
+  const langs: Record<string, string> = {};
+  for (const loc of available) langs[loc] = `${siteUrl}/${loc}${pathWithoutLocale}`;
+  const xDefault = available.includes(defaultLocale) ? defaultLocale : available[0];
+  langs["x-default"] = `${siteUrl}/${xDefault}${pathWithoutLocale}`;
+  return langs;
+}
+
+type MetaInput = { title: string; description: string; keywords?: string[]; siteName?: string };
+
+export function buildLocaleMetadata(
   locale: Locale,
-  meta: { title: string; description: string; keywords: string[]; siteName: string },
+  meta: MetaInput,
   path: string,
-  ogType: "website" | "article" = "website"
+  ogType: "website" | "article" = "website",
+  options: { available?: readonly Locale[]; image?: string } = {}
 ): Metadata {
   const url = `${siteUrl}${path}`;
-
-  const pathWithoutLocale = path.replace(/^\/[^/]+/, "");
+  const pathWithoutLocale = path.replace(/^\/[^/]+/, "") || "/";
+  const siteName = meta.siteName ?? getDictionary(locale).metadata.siteName;
+  const image = options.image ?? OG_IMAGE;
 
   return {
     title: meta.title,
     description: meta.description,
-    keywords: meta.keywords,
+    ...(meta.keywords ? { keywords: meta.keywords } : {}),
     robots: {
       index: true,
       follow: true,
@@ -32,85 +53,67 @@ function buildLocaleMetadata(
     },
     alternates: {
       canonical: url,
-      languages: {
-        ...Object.fromEntries(
-          locales.map((loc) => [loc, `${siteUrl}/${loc}${pathWithoutLocale}`])
-        ),
-        "x-default": pathWithoutLocale === "/" ? `${siteUrl}/` : `${siteUrl}/en${pathWithoutLocale}`,
-      },
+      languages: buildLanguageAlternates(pathWithoutLocale, options.available),
     },
     openGraph: {
       title: meta.title,
       description: meta.description,
       url,
-      siteName: meta.siteName,
-      locale: locale === "ar" ? "ar_MA" : locale === "fr" ? "fr_FR" : "en_US",
-      images: [
-        {
-          url: `${siteUrl}/assets/favicon/og-image.png`,
-          width: 1200,
-          height: 630,
-          alt: meta.siteName,
-        },
-      ],
+      siteName,
+      locale: localeOgMap[locale],
+      alternateLocale: (options.available ?? locales)
+        .filter((l) => l !== locale)
+        .map((l) => localeOgMap[l]),
+      images: [{ url: image, width: 1200, height: 630, alt: meta.title }],
       type: ogType,
     },
     twitter: {
       card: "summary_large_image",
       title: meta.title,
       description: meta.description,
-      images: [`${siteUrl}/assets/favicon/og-image.png`],
+      images: [image],
     },
   };
 }
 
+/**
+ * The bare domain root is 301-redirected to /en/ by .htaccess. This page is only a
+ * fallback for hosts without mod_rewrite: it points canonical to /en/ and is noindex
+ * so it never competes with the localized homepages.
+ */
 export function buildRootMetadata(): Metadata {
   const dict = getDictionary(defaultLocale);
-  const base = buildLocaleMetadata(defaultLocale, dict.metadata, "/");
+  const base = buildLocaleMetadata(defaultLocale, dict.metadata, `/${defaultLocale}/`);
   return {
     ...base,
-    alternates: {
-      canonical: `${siteUrl}/`,
-      languages: {
-        "x-default": `${siteUrl}/`,
-        en: `${siteUrl}/`,
-        fr: `${siteUrl}/fr/`,
-        ar: `${siteUrl}/ar/`,
-      },
-    },
-    openGraph: {
-      ...base.openGraph,
-      url: `${siteUrl}/`,
-    },
+    robots: { index: false, follow: true },
   };
 }
 
 export function buildHomeMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.metadata, `/${locale}/`);
+  return buildLocaleMetadata(locale, getDictionary(locale).metadata, `/${locale}/`);
 }
 
 export function buildProductsMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.productsPage.metadata, `/${locale}/products/`);
+  return buildLocaleMetadata(locale, getDictionary(locale).productsPage.metadata, `/${locale}/products/`);
 }
 
 export function buildPrivateLabelMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.privateLabelPage.metadata, `/${locale}/private-label/`);
+  return buildLocaleMetadata(locale, getDictionary(locale).privateLabelPage.metadata, `/${locale}/private-label/`);
 }
 
 export function buildBlogMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.blogPage.metadata, `/${locale}/blog/`, "article");
+  return buildLocaleMetadata(locale, getDictionary(locale).blogPage.metadata, `/${locale}/blog/`);
+}
+
+export function buildBenefitsMetadata(locale: Locale): Metadata {
+  return buildLocaleMetadata(locale, getDictionary(locale).benefitsPage.metadata, `/${locale}/benefits/`, "article");
 }
 
 export function buildContactMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.contactPage.metadata, `/${locale}/contact/`);
+  return buildLocaleMetadata(locale, getDictionary(locale).contactPage.metadata, `/${locale}/contact/`);
 }
 
 export function buildAboutMetadata(locale: Locale): Metadata {
-  const dict = getDictionary(locale);
-  return buildLocaleMetadata(locale, dict.aboutPage.metadata, `/${locale}/about/`);
+  return buildLocaleMetadata(locale, getDictionary(locale).aboutPage.metadata, `/${locale}/about/`);
 }

@@ -70,3 +70,25 @@ for (const file of walk(OUT_DIR)) {
 }
 
 console.log(`[cpanel-fix] Renamed /${FROM}/ → /${TO}/ and updated references.`);
+
+// ---------------------------------------------------------------------------
+// Static export uses a single root layout, so every page is emitted with
+// <html lang="en">. Rewrite lang/dir per locale folder so French, Arabic (RTL)
+// and Spanish pages declare the correct language before any JavaScript runs.
+// ---------------------------------------------------------------------------
+const LOCALES = { en: "ltr", fr: "ltr", ar: "rtl", es: "ltr" };
+let langFixed = 0;
+for (const [loc, dir] of Object.entries(LOCALES)) {
+  const locDir = path.join(OUT_DIR, loc);
+  if (!fs.existsSync(locDir)) continue;
+  for (const file of walk(locDir)) {
+    if (!file.endsWith(".html")) continue;
+    const html = fs.readFileSync(file, "utf8");
+    const updated = html.replace(/<html([^>]*?)\slang="[^"]*"/, `<html$1 lang="${loc}" dir="${dir}"`);
+    if (updated !== html) {
+      fs.writeFileSync(file, updated, "utf8");
+      langFixed++;
+    }
+  }
+}
+console.log(`[cpanel-fix] Set <html lang/dir> on ${langFixed} localized pages.`);

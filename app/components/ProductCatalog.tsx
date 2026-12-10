@@ -1,110 +1,77 @@
 "use client";
 
-import { useState } from "react";
-import Link from "next/link";
-import Image from "next/image";
-import { ArrowRight } from "lucide-react";
-import { useDictionary, useLocale } from "@/providers/LocaleProvider";
-import type { Dictionary } from "@/i18n/get-dictionary";
+import { useMemo, useState } from "react";
+import { Search } from "lucide-react";
+import ProductCard from "@/components/ProductCard";
+import type { CatalogCard, CatalogGroup } from "@/lib/catalog";
+import { useDictionary } from "@/providers/LocaleProvider";
 
-type CategoryKey = keyof Dictionary["productsPage"]["categories"];
+type Filter = "all" | CatalogGroup;
+const FILTERS: Filter[] = ["all", "oils", "hammam", "powders"];
 
-const categoryKeys: CategoryKey[] = [
-  "all",
-  "oils",
-  "soapsCleansers",
-  "watersToners",
-  "claysMasks",
-  "powders",
-];
+const UI = {
+  en: { heading: "Product catalogue", search: "Search products, INCI or botanical name", none: "No product matches your search.", cta: "View product", count: (n: number) => `${n} products` },
+  fr: { heading: "Catalogue des produits", search: "Rechercher un produit, un INCI ou un nom botanique", none: "Aucun produit ne correspond à votre recherche.", cta: "Voir le produit", count: (n: number) => `${n} produits` },
+  ar: { heading: "كتالوج المنتجات", search: "ابحث عن منتج أو اسم INCI أو اسم نباتي", none: "لا يوجد منتج يطابق بحثك.", cta: "عرض المنتج", count: (n: number) => `${n} منتجاً` },
+  es: { heading: "Catálogo de productos", search: "Buscar producto, INCI o nombre botánico", none: "Ningún producto coincide con su búsqueda.", cta: "Ver producto", count: (n: number) => `${n} productos` },
+} as const;
 
-const ProductCatalog = () => {
-  const t = useDictionary().productsPage;
-  const { locale } = useLocale();
-  const [activeCategory, setActiveCategory] = useState<CategoryKey>("all");
+export default function ProductCatalog({ cards, locale }: { cards: CatalogCard[]; locale: keyof typeof UI }) {
+  const dict = useDictionary();
+  const labels = dict.featuredProducts.categories;
+  const ui = UI[locale];
+  const [filter, setFilter] = useState<Filter>("all");
+  const [query, setQuery] = useState("");
 
-  const filteredProducts =
-    activeCategory === "all"
-      ? t.items
-      : t.items.filter((product) => product.category === activeCategory);
+  const visible = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return cards.filter((c) => (filter === "all" || c.group === filter) && (!q || c.searchText.includes(q)));
+  }, [cards, filter, query]);
 
   return (
-    <>
-      <div className="flex flex-wrap justify-center gap-2 mb-12">
-        {categoryKeys.map((categoryKey) => (
-          <button
-            key={categoryKey}
-            type="button"
-            onClick={() => setActiveCategory(categoryKey)}
-            className={`px-4 py-2 rounded-full text-sm font-medium border transition-all duration-200 ${
-              activeCategory === categoryKey
-                ? "bg-primary text-primary-foreground border-primary"
-                : "bg-background text-muted-foreground border-border hover:border-primary/50 hover:text-primary"
-            }`}
-          >
-            {t.categories[categoryKey]}
-          </button>
-        ))}
-      </div>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-        {filteredProducts.map((product, index) => {
-          const slug = (product as any).slug;
-          const targetUrl = slug ? `/${locale}/products/${slug}/` : product.href;
-          return (
-            <article
-              key={product.title}
-              className="group flex flex-col h-full bg-card rounded-xl border border-border overflow-hidden hover:border-primary/50 hover:shadow-lg transition-all duration-300 animate-fade-up"
-              style={{ animationDelay: `${index * 0.03}s` }}
+    <div>
+      <h2 className="sr-only">{ui.heading}</h2>
+      <div className="mb-8 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter">
+          {FILTERS.map((f) => (
+            <button
+              key={f}
+              type="button"
+              onClick={() => setFilter(f)}
+              aria-pressed={filter === f}
+              className={`rounded-md border px-4 py-2 text-sm font-medium transition-colors ${
+                filter === f ? "border-primary bg-primary text-primary-foreground" : "border-border bg-background text-foreground hover:border-primary/60"
+              }`}
             >
-              <Link href={targetUrl} className="block relative aspect-[4/3] overflow-hidden bg-muted">
-                <Image
-                  src={product.image}
-                  alt={product.imageAlt}
-                  fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-background/90 text-xs font-medium text-foreground border border-border">
-                  {t.categories[product.category as CategoryKey]}
-                </span>
-              </Link>
-
-              <div className="flex flex-col flex-1 p-6 lg:p-8">
-                <h2 className="text-lg lg:text-xl font-semibold text-foreground mb-3 leading-snug group-hover:text-primary transition-colors">
-                  <Link href={targetUrl}>{product.title}</Link>
-                </h2>
-                <p className="text-muted-foreground text-sm leading-relaxed mb-4 flex-1">
-                  {product.description}
-                </p>
-                <ul className="space-y-2 mb-6 text-sm text-muted-foreground">
-                  <li>
-                    <span className="font-semibold text-foreground">{t.labels.benefits}</span>{" "}
-                    {product.benefits}
-                  </li>
-                  <li>
-                    <span className="font-semibold text-foreground">{t.labels.bestFor}</span>{" "}
-                    {product.bestFor}
-                  </li>
-                  <li>
-                    <span className="font-semibold text-foreground">{t.labels.howToUse}</span>{" "}
-                    {product.howToUse}
-                  </li>
-                </ul>
-                <Link
-                  href={targetUrl}
-                  className="inline-flex items-center gap-2 text-primary text-sm font-semibold hover:gap-3 transition-all duration-200 mt-auto"
-                >
-                  {product.cta}
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-            </article>
-          );
-        })}
+              {labels[f]}
+              <span className="ms-1.5">({f === "all" ? cards.length : cards.filter((c) => c.group === f).length})</span>
+            </button>
+          ))}
+        </div>
+        <label className="relative block w-full lg:w-80">
+          <span className="sr-only">{ui.search}</span>
+          <Search className="pointer-events-none absolute start-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" aria-hidden="true" />
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={ui.search}
+            className="h-10 w-full rounded-md border border-input bg-background ps-9 pe-3 text-sm outline-none focus:border-primary focus:ring-2 focus:ring-primary/20"
+          />
+        </label>
       </div>
-    </>
-  );
-};
 
-export default ProductCatalog;
+      <p className="mb-4 text-sm text-muted-foreground" aria-live="polite">{ui.count(visible.length)}</p>
+
+      {visible.length ? (
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {visible.map((card, i) => (
+            <ProductCard key={card.slug} card={card} moqLabel={dict.featuredProducts.labels.moq} ctaLabel={ui.cta} priority={i < 4} />
+          ))}
+        </div>
+      ) : (
+        <p className="rounded-lg border border-dashed border-border p-10 text-center text-muted-foreground">{ui.none}</p>
+      )}
+    </div>
+  );
+}

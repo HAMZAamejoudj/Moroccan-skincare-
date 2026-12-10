@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "title": "Moroccan Skin Care Wholesale | Organic Beauty Supplier",
-    "description": "Wholesale organic Moroccan skincare for brands & spas. Bulk Argan oil, Beldi soap, Prickly Pear oil, Ghassoul clay & private label cosmetics.",
+    "title": "Moroccan Skin Care Wholesale | Natural Beauty Supplier",
+    "description": "Wholesale Moroccan skincare ingredients for brands and spas: bulk argan oil, beldi soap, prickly pear oil, ghassoul clay and private label cosmetics.",
     "siteName": "Moroccan Skin Care",
     "keywords": [
       "Moroccan skincare wholesale",
-      "wholesale organic beauty products from Morocco",
+      "wholesale beauty products from Morocco",
       "Moroccan cosmetic supplier",
       "bulk argan oil Morocco",
       "Moroccan black soap wholesale",
       "Savon Beldi supplier",
-      "organic prickly pear seed oil bulk",
+      "prickly pear seed oil bulk",
       "Moroccan nila powder wholesale",
       "Moroccan aker fassi supplier",
       "ghassoul clay bulk rhassoul",
@@ -27,37 +27,10 @@
       "privateLabel": "Private Label",
       "about": "About Us",
       "blog": "Blog",
-      "contact": "Contact"
+      "contact": "Contact",
+      "benefits": "Benefits"
     },
     "whatsapp": "Discuss on WhatsApp"
-  },
-  "hero": {
-    "badge": "Direct from Moroccan Cooperatives • 100% Certified Organic • Worldwide Wholesale & OEM",
-    "title": "Wholesale Organic Beauty Products &",
-    "titleHighlight": "Private Label Cosmetics",
-    "subtitle": "Direct Bulk Supplier & Custom Manufacturing for Global Brands, Spas, and Distributors",
-    "description": "Source certified pure Moroccan cosmetic ingredients — cold-pressed argan oil, organic prickly pear seed oil, authentic Savon Beldi, Ghassoul clay, Saharan Nila powder, and Aker Fassi. Flexible MOQs, comprehensive export documentation (COA/MSDS), and custom OEM branding.",
-    "cta": "Request Wholesale Catalog & Pricing",
-    "ctaSecondary": "Explore Bulk & Private Label",
-    "sampleText": "Get free sample kits before making a large bulk order",
-    "imageAlt": "Wholesale organic Moroccan skincare products - argan oil, black soap, prickly pear, nila powder, and aker fassi",
-    "highlights": [
-      "ECOCERT & USDA Organic Certified",
-      "Direct Women's Cooperative Sourcing",
-      "Low MOQ Private Label Packaging",
-      "Fast Express Shipping (DHL / FedEx 3-5 Days)"
-    ]
-  },
-  "trustBar": {
-    "badge": "Certified Quality & Export Compliance",
-    "certifications": {
-      "iso": "ISO 22716 & GMP Compliant",
-      "ecocert": "ECOCERT & USDA Organic",
-      "gmp": "Lab Tested (COA & MSDS)",
-      "fda": "Export Registered Facility",
-      "logistics": "Worldwide Express (DHL / FedEx)",
-      "crueltyFree": "100% Cruelty-Free & Pure"
-    }
   },
   "traditions": {
     "title": "Discover the Heart of Moroccan Skincare Traditions",
@@ -70,137 +43,19 @@
     "imageAlt": "Handmade Moroccan cosmetic argan oil and natural skincare ingredients"
   },
   "featuredProducts": {
-    "badge": "Our Core Wholesale Catalog",
-    "title": "Best-Selling Moroccan Beauty Products",
-    "subtitle": "Authentic, cold-pressed, and ethically harvested Moroccan ingredients available in bulk containers (1L to 1,000L) and customized private label packaging.",
-    "viewAll": "View Complete Wholesale Catalog",
-    "labels": {
-      "benefits": "Benefits:",
-      "bestFor": "Target:",
-      "howToUse": "Application:",
-      "moq": "MOQ:",
-      "formats": "Formats:"
-    },
     "categories": {
       "all": "All Products",
       "oils": "Pure Botanical Oils",
       "hammam": "Hammam & Cleansers",
       "powders": "Botanical Powders & Clays"
     },
-    "items": [
-      {
-        "category": "oils",
-        "title": "Pure Organic Argan Oil Bulk (Liquid Gold)",
-        "subtitle": "100% Pure Cold-Pressed Virgin Argania Spinosa Kernel Oil",
-        "description": "Certified organic Moroccan argan oil rich in Vitamin E, oleic and linoleic essential fatty acids. Deeply nourishes the skin barrier, strengthens hair strands, and restores natural skin radiance.",
-        "bestFor": "Anti-aging skincare, premium hair serums, luxury body oils, private label lines",
-        "formats": "1L, 5L, 25L jerrycans, 200L drums, or custom dropper bottles (30ml, 50ml, 100ml)",
-        "moq": "Low MOQ available",
-        "cta": "Request Argan Oil Quote",
-        "image": "/image/liquid-gold-argan-oil.webp",
-        "imageAlt": "Bulk organic Moroccan argan oil supplier - liquid gold for skin and hair",
-        "tag": "Best Seller • Organic",
-        "slug": "organic-argan-oil"
-      },
-      {
-        "category": "hammam",
-        "title": "Moroccan Black Soap (Savon Beldi) Wholesale",
-        "subtitle": "Authentic Hammam Exfoliating Paste with Crushed Olives",
-        "description": "Traditional 100% natural Moroccan black soap made from saponified olive oil and macerated olives. Prepares the skin for deep exfoliation, purifies pores, and leaves skin velvety smooth.",
-        "bestFor": "Spas, wellness resorts, bath rituals, private label hammam sets",
-        "formats": "1kg, 5kg, 25kg buckets, or branded retail jars (200g, 250g, 500g)",
-        "moq": "From 10 kg bulk / 50 jars OEM",
-        "cta": "Request Black Soap Quote",
-        "image": "/image/traditional-black-soap.webp",
-        "imageAlt": "Moroccan black soap savon beldi wholesale supplier",
-        "tag": "Spa Ritual • 100% Natural",
-        "slug": "moroccan-black-soap"
-      },
-      {
-        "category": "oils",
-        "title": "Organic Prickly Pear Seed Oil Bulk Supplier",
-        "subtitle": "Ultra-Precious Cold-Pressed Anti-Aging Botanical Oil",
-        "description": "One of the rarest and most potent botanical oils on earth. Contains exceptionally high levels of Vitamin E (over 1,000 mg/kg) and linoleic acid to visibly smooth fine lines, tighten under-eye areas, and restore skin elasticity.",
-        "bestFor": "High-end anti-aging serums, under-eye elixirs, mature skin rejuvenation",
-        "formats": "500ml, 1L, 5L, 25L, or custom luxury glass dropper bottles (15ml, 30ml)",
-        "moq": "From 500ml bulk / 30 units OEM",
-        "cta": "Request Prickly Pear Quote",
-        "image": "/image/organic-prickly-pear-seed-oil-elixir.webp",
-        "imageAlt": "Bulk organic prickly pear seed oil wholesale Morocco",
-        "tag": "Ultra-Luxury • Anti-Aging",
-        "slug": "prickly-pear-seed-oil"
-      },
-      {
-        "category": "powders",
-        "title": "Authentic Moroccan Blue Nila Powder Wholesale",
-        "subtitle": "Pure Saharan Indigofera Tintoria Botanical Brightening Pigment",
-        "description": "Prized by Saharan and Berber women for centuries, pure Moroccan blue nila powder is a natural mineral-botanical extract renowned for visibly brightening hyperpigmentation, evening skin tone, and soothing blemishes.",
-        "bestFor": "Skin brightening masks, body scrubs, luxury hammam treatments, soap coloring",
-        "formats": "1kg, 5kg, 25kg bulk bags, or branded cosmetic jars (50g, 100g, 200g)",
-        "moq": "From 5 kg bulk / 50 jars OEM",
-        "cta": "Request Nila Powder Quote",
-        "image": "/image/blue-nila-powder.webp",
-        "imageAlt": "Authentic Moroccan blue nila powder wholesale supplier",
-        "tag": "Viral Trend • Skin Brightening",
-        "slug": "blue-nila-powder"
-      },
-      {
-        "category": "powders",
-        "title": "Moroccan Aker Fassi (Poppy Flower Powder) Wholesale",
-        "subtitle": "Hand-Harvested Wild Poppy Petals & Pomegranate Bark Powder",
-        "description": "Iconic Moroccan natural pigment hand-ground from sun-dried poppy petals (Papaver rhoeas) and pomegranate peel. Packed with antioxidants, anthocyanins, and flavonoids for a luminous, healthy natural flush.",
-        "bestFor": "Lip & cheek natural tints, brightening facial masks, revitalizing hair treatments",
-        "formats": "500g, 1kg, 5kg, or traditional clay terracotta pots / custom jars",
-        "moq": "From 1 kg bulk / 50 pots OEM",
-        "cta": "Request Aker Fassi Quote",
-        "image": "/image/aker-fassi-powder.webp",
-        "imageAlt": "Natural Moroccan aker fassi poppy powder wholesale supplier",
-        "tag": "Natural Tint • High Demand",
-        "slug": "aker-fassi-powder"
-      },
-      {
-        "category": "powders",
-        "title": "Moroccan Ghassoul (Rhassoul) Clay Mineral Mask Bulk",
-        "subtitle": "Organic Smectite Mineral Clay from the Atlas Mountains",
-        "description": "Extracted exclusively from deposits deep within Morocco's Atlas Mountains, Ghassoul is rich in silica, magnesium, and potassium. Naturally draws out sebum and impurities from pores without stripping essential moisture.",
-        "bestFor": "Detoxifying facial masks, hair purifiers, body wraps, spa mud treatments",
-        "formats": "Raw flakes, fine micronized powder, or ready-to-use scented pastes (5kg to 25kg)",
-        "moq": "From 25 kg bulk / 50 jars OEM",
-        "cta": "Request Ghassoul Quote",
-        "image": "/image/moroccan-ghassoul-clay-powder.webp",
-        "imageAlt": "Bulk Moroccan rhassoul ghassoul clay supplier",
-        "tag": "Detoxifying • Atlas Mineral",
-        "slug": "moroccan-ghassoul-clay"
-      },
-      {
-        "category": "hammam",
-        "title": "Organic Moroccan Rose Water & Floral Hydrosols",
-        "subtitle": "Steam-Distilled Pure Rosa Damascena Water from Kelaat M'Gouna",
-        "description": "100% pure flower water distilled from fresh Rosa Damascena petals in Morocco's famous Valley of Roses. Naturally tones, balances skin pH, calms redness, and infuses lasting floral freshness.",
-        "bestFor": "Facial toners, mist sprays, calming serums, mask mixing base",
-        "formats": "5L, 25L, 200L drums, or custom fine-mist spray bottles (100ml, 200ml)",
-        "moq": "From 10L bulk / 50 bottles OEM",
-        "cta": "Request Rose Water Quote",
-        "image": "/image/pure-natural-rose-water.webp",
-        "imageAlt": "Organic Moroccan rose water wholesale supplier bulk",
-        "tag": "Soothing • Pure Distillate",
-        "slug": "moroccan-rose-water"
-      },
-      {
-        "category": "hammam",
-        "title": "Traditional Moroccan Kessa Exfoliating Glove Wholesale",
-        "subtitle": "High-Density Crepe Weave Hammam Exfoliation Mitt",
-        "description": "The indispensable partner to Moroccan Black Soap. Crafted from professional-grade granular crepe to gently and thoroughly sweep away dead cells, stimulate blood circulation, and leave skin silky soft.",
-        "bestFor": "Spa professional treatments, retail hammam bundles, branded accessory sets",
-        "formats": "Bulk packs of 100, 500, 1,000 units with custom stitched brand labels",
-        "moq": "From 100 pieces with custom logo",
-        "cta": "Request Kessa Glove Quote",
-        "image": "/image/kessa-exfoliating-glove.webp",
-        "imageAlt": "Traditional Moroccan kessa exfoliating glove wholesale supplier",
-        "tag": "Essential Accessory • Custom Logo",
-        "slug": "kessa-exfoliating-glove"
-      }
-    ]
+    "labels": {
+      "benefits": "Benefits:",
+      "bestFor": "Target:",
+      "howToUse": "Application:",
+      "moq": "MOQ:",
+      "formats": "Formats:"
+    }
   },
   "whyUs": {
     "badge": "Why Choose Us",
@@ -220,40 +75,14 @@
     ],
     "description2": "We understand that every business is different. Some clients need small wholesale quantities to test the market. Others need larger bulk orders, private label packaging, or export support. Our service is designed to adapt to each project."
   },
-  "testimonials": {
-    "title": "Real Customer Experiences",
-    "items": [
-      {
-        "quote": "The argan oil is truly premium — my skin has never felt better!",
-        "author": "Aya R."
-      },
-      {
-        "quote": "Black soap and rose water collection is amazing. Highly recommend Moroccan Skincare.",
-        "author": "Samir K."
-      },
-      {
-        "quote": "Wholesale orders arrived quickly, quality is consistent. Perfect for my beauty store.",
-        "author": "Ahmed T."
-      }
-    ]
-  },
-  "sustainability": {
-    "title": "Sustainability and Ethical Beauty",
-    "paragraphs": [
-      "Natural beauty should respect both people and nature. Moroccan Skincare is committed to responsible sourcing and long-term relationships with trusted producers.",
-      "We value products that support traditional Moroccan know-how, local communities, and responsible beauty practices. Whenever possible, we encourage packaging solutions that are practical, clean, and adapted to modern sustainability expectations.",
-      "Our vision is to make Moroccan beauty accessible to the world while preserving the authenticity and value of its traditional ingredients."
-    ],
-    "imageAlt": "Naturally dried Moroccan rosebuds and petals for sustainable skincare"
-  },
   "productsPage": {
     "metadata": {
-      "title": "Moroccan Skincare Products | Bulk Organic Oils & Soaps",
+      "title": "Moroccan Skincare Products | Bulk Oils, Soaps & Clays",
       "description": "Explore wholesale Moroccan cosmetic ingredients: cold-pressed Argan oil, Prickly Pear seed oil, Beldi black soap, Atlas Ghassoul, and Nila powder.",
       "siteName": "Moroccan Skin Care",
       "keywords": [
         "Moroccan skincare products",
-        "organic argan oil",
+        "argan oil",
         "ghassoul clay",
         "Moroccan black soap",
         "rose water wholesale",
@@ -264,17 +93,17 @@
       "badge": "Our Products",
       "title": "Authentic Moroccan",
       "titleHighlight": "Natural Skincare Products",
-      "description": "Discover our complete collection of premium organic Moroccan beauty products — from liquid gold argan oil and traditional black soap to mineral-rich ghassoul clay and heritage beauty powders.",
+      "description": "Our collection of Moroccan beauty ingredients — from cold-pressed argan oil and traditional black soap to mineral-rich ghassoul clay and heritage beauty powders.",
       "imageAlt": "Handmade Moroccan cosmetic skincare product collection"
     },
     "highlights": [
       {
-        "title": "100% Organic",
-        "description": "Ethically sourced from Moroccan cooperatives"
+        "title": "Traceable Moroccan origin",
+        "description": "Sourced in Morocco, origin stated per batch"
       },
       {
-        "title": "Certified Quality",
-        "description": "ECOCERT, ISO 22716, MSDS & COA included"
+        "title": "Documented quality",
+        "description": "Batch COA and SDS; certificates on request"
       },
       {
         "title": "Wholesale Ready",
@@ -291,356 +120,44 @@
       "soapsCleansers": "Soaps & Cleansers",
       "watersToners": "Waters & Toners",
       "claysMasks": "Clays & Masks",
-      "powders": "Powders"
+      "powders": "Powders",
+      "accessories": "Hammam Accessories"
     },
     "labels": {
       "benefits": "Benefits:",
       "bestFor": "Best for:",
       "howToUse": "How to use:"
     },
-    "items": [
-      {
-        "category": "oils",
-        "title": "Organic Argan Oil — Liquid Gold for Skin & Hair",
-        "description": "Organic argan oil is one of the most prized botanical oils in the world. Rich in vitamin E, antioxidants, and essential fatty acids, it deeply nourishes skin, strengthens hair, and helps restore natural moisture balance.",
-        "benefits": "Deep hydration, skin protection, anti aging support",
-        "bestFor": "Dry skin, split ends, dull complexion",
-        "howToUse": "Apply a few drops to clean skin or hair ends daily",
-        "cta": "Explore Argan Oil",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/liquid-gold-argan-oil.webp",
-        "imageAlt": "Organic Moroccan argan oil bottle — liquid gold for skin and hair",
-        "slug": "organic-argan-oil"
-      },
-      {
-        "category": "oils",
-        "title": "Food‑Grade Argan Oil",
-        "description": "Premium culinary argan oil rich in essential fatty acids and vitamin E. Ethically sourced from Moroccan cooperatives for wellness and gourmet use.",
-        "benefits": "Rich in essential fatty acids and vitamin E",
-        "bestFor": "Culinary use, wellness, heart health support",
-        "howToUse": "Consume in moderation as part of a healthy diet",
-        "cta": "Shop Food-Grade Argan Oil",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/organic-argan-oil-bulk-drums.webp",
-        "imageAlt": "Food-grade Moroccan argan oil bulk supply",
-        "slug": "food-grade-argan-oil"
-      },
-      {
-        "category": "oils",
-        "title": "Prickly Pear Seed Oil — Premium Anti Aging Elixir",
-        "description": "Prickly pear seed oil is one of the richest plant sources of vitamin E and antioxidants. Lightweight yet potent, it supports skin regeneration, improves elasticity, and smooths fine lines.",
-        "benefits": "Anti aging, rejuvenating, fast absorption",
-        "bestFor": "Mature and dry skin",
-        "howToUse": "Add a few drops to your nighttime routine",
-        "cta": "View Prickly Pear Oil",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/organic-prickly-pear-seed-oil-elixir.webp",
-        "imageAlt": "Premium Moroccan prickly pear seed oil anti-aging elixir",
-        "slug": "prickly-pear-seed-oil"
-      },
-      {
-        "category": "oils",
-        "title": "Organic Jojoba Oil",
-        "description": "Lightweight jojoba oil mimics the skin's natural sebum. Ideal for balancing oil production while delivering deep, non-greasy hydration.",
-        "benefits": "Balances sebum, moisturizes, soothes irritation",
-        "bestFor": "All skin types, sensitive and acne-prone skin",
-        "howToUse": "Apply a few drops to face or mix into your daily moisturizer",
-        "cta": "Discover Jojoba Oil",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/organic-jojoba-oil.webp",
-        "imageAlt": "Organic Moroccan jojoba oil for skin and hair",
-        "slug": "organic-jojoba-oil"
-      },
-      {
-        "category": "soapsCleansers",
-        "title": "Moroccan Black Soap — Traditional Cleansing Ritual",
-        "description": "Moroccan black soap, also called Beldi Soap, is a natural exfoliant made from crushed olives and enriched with minerals. It gently removes dead skin cells while cleansing impurities.",
-        "benefits": "Deep cleansing, exfoliation, improved texture",
-        "bestFor": "All skin types, especially rough or congested skin",
-        "howToUse": "Apply in the shower with a glove or exfoliating cloth",
-        "cta": "Shop Black Soap",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/traditional-black-soap.webp",
-        "imageAlt": "Traditional Moroccan black soap for hammam exfoliation",
-        "slug": "moroccan-black-soap"
-      },
-      {
-        "category": "soapsCleansers",
-        "title": "Beldi Soap with Olive Oil",
-        "description": "Authentic beldi soap enriched with pure olive oil for a luxurious hammam experience. Deeply cleanses while leaving skin velvety soft.",
-        "benefits": "Gentle cleansing, nourishment, softening",
-        "bestFor": "Normal to dry skin, hammam rituals",
-        "howToUse": "Massage onto damp skin with a kessa glove, then rinse",
-        "cta": "Shop Beldi Soap",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/beldi-soap-olive-oil.webp",
-        "imageAlt": "Moroccan beldi soap with olive oil",
-        "slug": "moroccan-black-soap"
-      },
-      {
-        "category": "watersToners",
-        "title": "Rose Water — Pure Hydration & Rejuvenation",
-        "description": "Distilled from Moroccan roses, our rose water offers soothing hydration, calming properties, and a refreshing aroma. Perfect as a gentle toner, facial mist, or makeup setter.",
-        "benefits": "Calms irritation, refines pores, adds radiance",
-        "bestFor": "Sensitive and normal skin",
-        "howToUse": "Mist over face after cleansing or anytime for refreshment",
-        "cta": "Discover Rose Water",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/pure-natural-rose-water.webp",
-        "imageAlt": "Pure natural Moroccan rose water toner and facial mist",
-        "slug": "moroccan-rose-water"
-      },
-      {
-        "category": "claysMasks",
-        "title": "Ghassoul Clay — Mineral Rich Purifying Clay",
-        "description": "Sourced from the Atlas Mountains, ghassoul clay is a natural detoxifier that absorbs excess oils, draws out impurities, and revitalizes skin.",
-        "benefits": "Detoxifies, cleanses, tightens pores",
-        "bestFor": "Oily / combination skin",
-        "howToUse": "Mix with water or rose water into a paste, apply for 10–15 minutes",
-        "cta": "Try Ghassoul Clay",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/moroccan-ghassoul-clay-powder.webp",
-        "imageAlt": "Mineral-rich Moroccan ghassoul clay from the Atlas Mountains",
-        "slug": "moroccan-ghassoul-clay"
-      },
-      {
-        "category": "claysMasks",
-        "title": "Rhassoul Rose Face Mask",
-        "description": "A ready-to-use blend of rhassoul clay and rose for a spa-quality facial treatment. Purifies pores while delivering soothing hydration.",
-        "benefits": "Purifies, hydrates, brightens complexion",
-        "bestFor": "Combination and dull skin",
-        "howToUse": "Apply evenly to clean face, leave 10–15 minutes, rinse",
-        "cta": "Shop Rose Face Mask",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/rhassoul-rose-face-mask.webp",
-        "imageAlt": "Moroccan rhassoul clay and rose face mask",
-        "slug": "moroccan-ghassoul-clay"
-      },
-      {
-        "category": "powders",
-        "title": "Nila Powder / Mask",
-        "description": "Traditional Moroccan nila powder brightens skin tone naturally while detoxifying and restoring a soft, radiant glow.",
-        "benefits": "Brightens skin tone, detoxifies, exfoliates",
-        "bestFor": "Dull or uneven skin tone",
-        "howToUse": "Mix with rose water into a paste, apply for 10–15 minutes",
-        "cta": "Shop Nila Powder",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/moroccan-blue-nila-raw-powder.webp",
-        "imageAlt": "Moroccan nila powder for brightening face mask",
-        "slug": "blue-nila-powder"
-      },
-      {
-        "category": "powders",
-        "title": "Aker Fassi Powder / Mask",
-        "description": "Traditional Moroccan beauty mask made from poppy and pomegranate. Reduces redness and supports hydration and natural radiance.",
-        "benefits": "Reduces redness, hydrates, adds radiance",
-        "bestFor": "Sensitive and irritated skin",
-        "howToUse": "Blend with rose water, apply as a mask for 10–15 minutes",
-        "cta": "Shop Aker Fassi",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/aker-fassi-powder.webp",
-        "imageAlt": "Moroccan aker fassi powder beauty mask",
-        "slug": "aker-fassi-powder"
-      },
-      {
-        "category": "powders",
-        "title": "Tbrima Powder",
-        "description": "Gently exfoliates and renews skin, enhancing smoothness and clarity. Perfect for spa treatments or at-home masks.",
-        "benefits": "Gentle exfoliation, smoothness, clarity",
-        "bestFor": "Rough or congested skin",
-        "howToUse": "Mix with water or rose water, apply as a weekly mask",
-        "cta": "Shop Tbrima Powder",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/moroccan-tabrima-herbal-powder.webp",
-        "imageAlt": "Moroccan tbrima powder for skin exfoliation",
-        "slug": "tbrima-powder"
-      },
-      {
-        "category": "powders",
-        "title": "Sidr Powder",
-        "description": "Natural sidr powder strengthens hair and supports scalp health. Also used as a gentle cleanser for skin and hair.",
-        "benefits": "Strengthens hair, scalp health, natural cleansing",
-        "bestFor": "Hair care, scalp treatments",
-        "howToUse": "Mix with water into a paste for hair or skin application",
-        "cta": "Shop Sidr Powder",
-        "href": "https://www.moroccanorganica.com/",
-        "image": "/image/moroccan-sidr-leaf-powder.webp",
-        "imageAlt": "Moroccan sidr powder for hair and scalp care",
-        "slug": "sidr-powder"
-      }
-    ],
     "cta": {
       "title": "Need Bulk or Private Label?",
-      "description": "MOQ from 5 L / 50 pcs per product. Custom branding, worldwide shipping, and full certification included.",
+      "description": "MOQ varies by product. Custom branding, worldwide shipping and batch documentation.",
       "privateLabel": "Private Label Solutions",
       "requestQuote": "Request a Quote",
       "imageAlt": "Moroccan natural ingredients for wholesale and private label"
     }
   },
   "privateLabelPage": {
+    "hero": {
+      "title": "Moroccan Skincare Private Label &",
+      "titleHighlight": "White Label Solutions"
+    },
     "metadata": {
-      "title": "Private Label Moroccan Cosmetics | OEM & Custom Branding",
-      "description": "Launch your cosmetic brand with certified Moroccan skincare. Turnkey OEM solutions, custom bottles, low MOQs from 50 units, and global export.",
+      "title": "Private Label Moroccan Cosmetics | OEM Skincare from Morocco",
+      "description": "Launch Moroccan argan oil, black soap, ghassoul and rose water under your own brand: packaging options, MOQ by product, process and documents.",
       "siteName": "Moroccan Skin Care",
       "keywords": [
-        "Moroccan private label skincare",
-        "white label cosmetics Morocco",
-        "custom branded argan oil",
-        "private label black soap",
-        "Moroccan beauty wholesale"
+        "private label Moroccan cosmetics",
+        "private label argan oil",
+        "white label black soap",
+        "OEM skincare Morocco"
       ]
-    },
-    "hero": {
-      "badge": "Private Label",
-      "title": "Moroccan Skincare Private Label &",
-      "titleHighlight": "White Label Solutions",
-      "description": "Boost your brand with Moroccan Skincare Private Label products. Offer premium organic argan oil, black soap, rose water, ghassoul clay, and other Moroccan natural beauty products under your own brand, label, and logo.",
-      "cta": "Request Your Private Label Quote",
-      "imageAlt": "Moroccan skincare private label and white label packaging solutions",
-      "platforms": [
-        "TikTok Shop",
-        "Amazon",
-        "Etsy",
-        "Instagram",
-        "Spa",
-        "Retail Stores"
-      ]
-    },
-    "orderInfo": {
-      "title": "Packaging & Order Information",
-      "supplyInfo": [
-        {
-          "label": "Supply Capacity",
-          "value": "20,000 liters per week"
-        },
-        {
-          "label": "Type of Supply",
-          "value": "OBM (Original Brand Manufacturing)"
-        },
-        {
-          "label": "Certification",
-          "value": "MSDS, COA, CCPB, NOP USDA Program, ECOCERT, ISO 22716:2007, ONSSA"
-        },
-        {
-          "label": "Minimum Order Quantity (MOQ)",
-          "value": "5 L / 50 pcs per product"
-        }
-      ],
-      "highlights": [
-        "Delivered with your label, brand, and logo",
-        "Price includes product ready for sale on all platforms"
-      ],
-      "shipping": {
-        "title": "Shipping",
-        "items": [
-          "Worldwide",
-          "FedEx Door-to-Door for small orders",
-          "Cargo shipping for large quantities"
-        ]
-      },
-      "packaging": {
-        "title": "Packaging Options",
-        "items": [
-          "Bulk & Custom Packaging available",
-          "Private Label / White Label / Marque Blanche"
-        ]
-      },
-      "sideImageAlt": "Custom branded Moroccan cosmetic argan oil private label products"
-    },
-    "whyChoose": {
-      "title": "Why Choose Moroccan Skincare for Private Label",
-      "items": [
-        {
-          "title": "Premium Quality",
-          "points": [
-            "All products are made from 100% Moroccan organic ingredients, ethically sourced from cooperatives.",
-            "Each batch is tested for quality and comes with full certification (MSDS, COA, ECOCERT, ISO standards)."
-          ]
-        },
-        {
-          "title": "Flexible Supply",
-          "points": [
-            "Supply capacity of up to 20,000 liters/week ensures you can scale your brand quickly.",
-            "MOQ starting at 5 L / 50 pcs makes it easy for small brands to start."
-          ]
-        },
-        {
-          "title": "Ready-to-Sell Products",
-          "points": [
-            "Each product is custom-branded with your logo and label.",
-            "Delivered ready for sale on eCommerce platforms, TikTok Shop, Amazon, Etsy, Instagram, Spa outlets, or retail stores."
-          ]
-        },
-        {
-          "title": "Custom Packaging",
-          "points": [
-            "Bulk & custom packaging solutions",
-            "Private label / white label options for your brand identity",
-            "Option to choose your label style, design, and branding elements"
-          ]
-        },
-        {
-          "title": "Global Shipping",
-          "points": [
-            "Worldwide delivery through FedEx or Cargo",
-            "Reliable and trackable door-to-door shipping"
-          ]
-        }
-      ]
-    },
-    "howToOrder": {
-      "title": "How to Order",
-      "steps": [
-        {
-          "step": "01",
-          "title": "Select your products",
-          "description": "Argan Oil, Black Soap, Rose Water, Ghassoul Clay, Prickly Pear Oil, etc."
-        },
-        {
-          "step": "02",
-          "title": "Submit your brand & label",
-          "description": "Upload your logo and design preferences."
-        },
-        {
-          "step": "03",
-          "title": "Confirm your MOQ",
-          "description": "Minimum order 5 L / 50 pcs per product."
-        },
-        {
-          "step": "04",
-          "title": "Receive your ready-to-sell product",
-          "description": "Packaged with your brand and certifications included."
-        }
-      ],
-      "cta": "Request Your Private Label Quote"
-    },
-    "certifications": {
-      "title": "Certifications & Compliance",
-      "intro": "All Moroccan Skincare private label products come with:",
-      "items": [
-        {
-          "title": "MSDS & COA",
-          "description": "Material Safety Data Sheet & Certificate of Analysis"
-        },
-        {
-          "title": "CCPB & NOP USDA",
-          "description": "Organic certification for global markets"
-        },
-        {
-          "title": "ECOCERT & ISO 22716:2007",
-          "description": "Good Manufacturing Practices"
-        },
-        {
-          "title": "ONSSA",
-          "description": "Moroccan regulatory compliance"
-        }
-      ],
-      "closing": "This ensures your products are ready for international sale on any platform.",
-      "badge": "ECOCERT · ISO 22716 · ONSSA",
-      "imageAlt": "Certified bulk Moroccan argan oil for private label export"
     }
   },
   "blogPage": {
+    "hero": {
+      "title": "Moroccan Natural Skincare:",
+      "titleHighlight": "Tradition, Benefits & Beauty Tips"
+    },
     "metadata": {
       "title": "Moroccan Skincare Guides | Beauty Rituals & Wholesale Tips",
       "description": "Expert insights into Moroccan beauty traditions, cold-pressed botanical oils, hammam rituals, cosmetic formulations, and international B2B export.",
@@ -653,294 +170,21 @@
         "black soap hammam",
         "natural skincare Morocco"
       ]
-    },
-    "hero": {
-      "badge": "Blog",
-      "title": "Moroccan Natural Skincare:",
-      "titleHighlight": "Tradition, Benefits & Beauty Tips",
-      "description": "Moroccan natural skincare has gained worldwide recognition for its effective, organic, and culturally rich beauty ingredients. From argan oil to ghassoul clay, explore history, advantages, and practical uses for radiant, healthy skin.",
-      "tags": [
-        "Argan Oil",
-        "Ghassoul Clay",
-        "Rose Water",
-        "Black Soap"
-      ],
-      "cta": "Explore Products",
-      "imageAlt": "Moroccan rose water and ghassoul clay — natural skincare essentials",
-      "featuredTopics": {
-        "label": "Featured Topics",
-        "text": "Hammam rituals · Organic oils · Natural masks"
-      }
-    },
-    "history": {
-      "title": "The Rich History of Moroccan Beauty Traditions",
-      "description": "Morocco has been a center for beauty rituals for centuries. Traditional Moroccan women have long relied on locally sourced natural ingredients to care for their skin and hair. The hammam ritual, use of argan oil, ghassoul clay, and various powders like Aker Fassi and Nila, have been passed down through generations.",
-      "highlights": [
-        {
-          "title": "Argan Oil",
-          "description": "Known as \"liquid gold,\" it has been used for both culinary and cosmetic purposes."
-        },
-        {
-          "title": "Black Soap & Natural Soaps",
-          "description": "Integral for deep cleansing and exfoliation in hammams."
-        },
-        {
-          "title": "Rose Water & Ghassoul Clay",
-          "description": "Enhance hydration, calm the skin, and purify."
-        }
-      ],
-      "imageAlt": "Traditional Moroccan rhassoul clay and rose face mask"
-    },
-    "products": {
-      "title": "Top Moroccan Skincare Products and Their Benefits",
-      "items": [
-        {
-          "title": "Cosmetic Argan Oil",
-          "image": "/image/liquid-gold-argan-oil.webp",
-          "benefits": [
-            "Moisturizes deeply and supports skin elasticity",
-            "Reduces fine lines and signs of aging",
-            "Strengthens hair and improves shine"
-          ]
-        },
-        {
-          "title": "Food‑Grade Argan Oil",
-          "image": "/image/organic-argan-oil-bulk-drums.webp",
-          "benefits": [
-            "Rich in essential fatty acids and vitamin E",
-            "Supports heart health and overall wellness",
-            "Can be consumed in moderation as part of a healthy diet"
-          ]
-        },
-        {
-          "title": "Prickly Pear Seed Oil",
-          "image": "/image/organic-prickly-pear-seed-oil-elixir.webp",
-          "benefits": [
-            "Anti-aging and antioxidant-rich",
-            "Reduces inflammation and promotes skin regeneration",
-            "Lightweight, ideal for sensitive skin"
-          ]
-        },
-        {
-          "title": "Black Soap & Natural Soap",
-          "image": "/image/traditional-black-soap.webp",
-          "benefits": [
-            "Deeply cleanses without stripping moisture",
-            "Removes dead skin cells and unclogs pores",
-            "Leaves skin smooth and refreshed"
-          ]
-        },
-        {
-          "title": "Ghassoul Clay",
-          "image": "/image/moroccan-ghassoul-clay-powder.webp",
-          "benefits": [
-            "Detoxifies and absorbs excess oils",
-            "Tightens pores and revitalizes skin",
-            "Suitable for masks, hair treatments, and body wraps"
-          ]
-        },
-        {
-          "title": "Nila Powder / Mask",
-          "image": "/image/moroccan-blue-nila-raw-powder.webp",
-          "benefits": [
-            "Brightens skin tone naturally",
-            "Detoxifies and exfoliates",
-            "Restores softness and glow"
-          ]
-        },
-        {
-          "title": "Aker Fassi Powder / Mask",
-          "image": "/image/aker-fassi-powder.webp",
-          "benefits": [
-            "Traditional Moroccan beauty mask",
-            "Reduces redness and irritation",
-            "Supports hydration and natural radiance"
-          ]
-        },
-        {
-          "title": "Tbrima Powder",
-          "image": "/image/moroccan-tabrima-herbal-powder.webp",
-          "benefits": [
-            "Gently exfoliates and renews skin",
-            "Enhances smoothness and clarity",
-            "Perfect for spa treatments or at-home masks"
-          ]
-        },
-        {
-          "title": "Sidr Powder",
-          "image": "/image/moroccan-sidr-leaf-powder.webp",
-          "benefits": [
-            "Strengthens hair and supports scalp health",
-            "Natural cleansing for skin and hair",
-            "Enhances shine and texture"
-          ]
-        }
-      ]
-    },
-    "routine": {
-      "title": "How to Incorporate Moroccan Skincare Into Your Routine",
-      "steps": [
-        {
-          "step": "Step 1",
-          "title": "Choose the right product for your skin type",
-          "items": [
-            "Dry skin: Cosmetic Argan Oil, Rose Water",
-            "Oily skin: Ghassoul Clay, Black Soap",
-            "Sensitive skin: Prickly Pear Seed Oil, Aker Fassi Mask"
-          ]
-        },
-        {
-          "step": "Step 2",
-          "title": "Use natural masks 1–2 times per week",
-          "items": [
-            "Mix Ghassoul clay or Nila powder with rose water",
-            "Apply for 10–15 minutes and rinse with lukewarm water"
-          ]
-        },
-        {
-          "step": "Step 3",
-          "title": "Moisturize daily",
-          "items": [
-            "Apply Argan oil or Prickly Pear Seed Oil to clean skin",
-            "Light, natural oils absorb quickly and do not clog pores"
-          ]
-        },
-        {
-          "step": "Step 4",
-          "title": "Combine with a healthy lifestyle",
-          "items": [
-            "Adequate hydration, balanced diet, and sun protection",
-            "Moroccan skincare works best with consistent routines"
-          ]
-        }
-      ]
-    },
-    "wellness": {
-      "title": "Benefits Beyond Skin",
-      "intro": "Moroccan skincare is not just about beauty; it offers overall wellness benefits:",
-      "benefits": [
-        "Antioxidant-rich ingredients protect against free radicals",
-        "Anti-inflammatory properties help calm skin conditions",
-        "Natural oils provide hair and nail health benefits",
-        "Ethically sourced ingredients support local Moroccan communities"
-      ],
-      "imageAlt": "Dried Moroccan rosebuds and petals for natural skincare"
-    },
-    "whyChoose": {
-      "title": "Why Choose Moroccan Skincare Products",
-      "items": [
-        {
-          "title": "Authentic & Organic",
-          "description": "All ingredients are certified and ethically sourced"
-        },
-        {
-          "title": "Certified Quality",
-          "description": "MSDS, COA, ECOCERT, ISO 22716:2007"
-        },
-        {
-          "title": "Flexible Supply",
-          "description": "Available for retail, wholesale, and private label"
-        },
-        {
-          "title": "Sustainable Practices",
-          "description": "Eco-friendly packaging and fair trade"
-        },
-        {
-          "title": "Versatile Use",
-          "description": "Products suitable for home, spa, or commercial use"
-        }
-      ]
-    },
-    "testimonials": {
-      "title": "Customer Testimonials",
-      "items": [
-        {
-          "quote": "The Argan Oil from Moroccan Skincare has completely changed my skin. It's softer, radiant, and nourished.",
-          "author": "Aya R."
-        },
-        {
-          "quote": "Black soap and rose water collection is amazing. I use them daily and see visible results.",
-          "author": "Samir K."
-        },
-        {
-          "quote": "We launched our private label with Moroccan Skincare oils and powders — excellent quality and fast delivery.",
-          "author": "Ahmed T."
-        }
-      ]
-    },
-    "conclusion": {
-      "title": "Conclusion – Start Your Moroccan Skincare Journey Today",
-      "description": "Moroccan skincare offers timeless natural beauty solutions, blending tradition with modern needs. From nourishing oils to detoxifying clays, each product is carefully crafted to enhance skin, hair, and overall wellness. Explore our range, choose your favorite products, and experience authentic Moroccan beauty at home or for your business.",
-      "shopProducts": "Shop Products",
-      "privateLabelQuote": "Request Private Label Quote"
     }
   },
   "aboutPage": {
+    "hero": {
+      "title": "About Moroccan Skincare —"
+    },
     "metadata": {
-      "title": "About Moroccan Skincare | Cooperative Sourcing & Quality",
-      "description": "Direct ethical sourcing from Moroccan women's cooperatives. Discover our certified organic manufacturing, laboratory standards, and ESG values.",
+      "title": "About Moroccan Skin Care | Moroccan Ingredient Supplier",
+      "description": "Who we are, where our Moroccan ingredients come from, and how we supply bulk, private label and spa customers from Marrakesh.",
       "siteName": "Moroccan Skin Care",
       "keywords": [
-        "about Moroccan skincare",
-        "Moroccan beauty company",
-        "organic skincare Morocco",
-        "ethical sourcing cooperatives",
-        "Moroccan skincare manufacturer"
+        "Moroccan skincare supplier",
+        "Moroccan cosmetic ingredients exporter",
+        "argan oil supplier Marrakesh"
       ]
-    },
-    "hero": {
-      "badge": "About Us",
-      "title": "About Moroccan Skincare —",
-      "titleHighlight": "Our Story",
-      "description": "At Moroccan Skincare, we bring centuries-old Moroccan beauty wisdom to the modern world. Our mission is to provide authentic organic skincare products that nourish, protect, and rejuvenate skin naturally. Every product is crafted with pure argan oil, black soap, rose water, and ghassoul clay, sourced ethically from Moroccan cooperatives.",
-      "committedLabel": "We are committed to:",
-      "imageAlt": "Moroccan argan oil and natural skincare ingredients from local cooperatives",
-      "commitments": [
-        {
-          "title": "Sustainability",
-          "description": "Supporting local communities and ethical production"
-        },
-        {
-          "title": "Purity",
-          "description": "Offering certified organic ingredients without chemicals"
-        },
-        {
-          "title": "Innovation & Tradition",
-          "description": "Combining traditional beauty rituals with modern science"
-        }
-      ]
-    },
-    "mission": {
-      "title": "Our Mission",
-      "description": "To deliver high-quality Moroccan natural beauty products to individuals and businesses worldwide, while respecting cultural heritage and environmental responsibility."
-    },
-    "whyChoose": {
-      "title": "Why Choose Us",
-      "items": [
-        {
-          "title": "Ethical Sourcing",
-          "description": "Direct from trusted Moroccan cooperatives"
-        },
-        {
-          "title": "Premium Quality",
-          "description": "Strict organic certification standards"
-        },
-        {
-          "title": "Wholesale & Private Label",
-          "description": "Flexible solutions for brands, spas, and retailers"
-        },
-        {
-          "title": "Customer Satisfaction",
-          "description": "Feedback-driven product development"
-        }
-      ]
-    },
-    "cta": {
-      "title": "Ready to Partner With Us?",
-      "description": "Discover our premium Moroccan organic skincare products or explore wholesale and private label solutions.",
-      "exploreProducts": "Explore Products",
-      "contactUs": "Contact Us",
-      "imageAlt": "Handmade Moroccan cosmetic products"
     }
   },
   "contactPage": {
@@ -1074,47 +318,12 @@
       "blog": "Guides & Skincare Blog",
       "products": "Full Wholesale Catalog",
       "whyUs": "Why Choose Moroccan Skincare",
-      "contact": "Contact & Request Quote"
+      "contact": "Contact & Request Quote",
+      "benefits": "Ingredient Benefits"
     },
-    "whatsappCta": "24/7 Wholesale WhatsApp Support"
-  },
-  "wholesaleSection": {
-    "title": "Wholesale Moroccan Skincare for Retailers and Brands",
-    "description": "At moroccanskincare.com, we support businesses looking for reliable Moroccan skincare wholesale solutions. Our products are suitable for beauty shops, online stores, spas, salons, distributors, hotels, wellness brands, and cosmetic companies. We can help you source Moroccan beauty products in wholesale or bulk quantities, depending on your needs.",
-    "subtitle": "Wholesale options may include:",
-    "items": [
-      "Argan oil",
-      "Moroccan black soap",
-      "Ghassoul clay",
-      "Rose water",
-      "Orange blossom water",
-      "Prickly pear seed oil",
-      "Hammam kits",
-      "Body care products",
-      "Haircare oils",
-      "Private label skincare products"
-    ],
-    "closing": "Our goal is to help businesses build attractive Moroccan beauty collections with authentic products and professional support.",
-    "whatsappCta": "Inquire About Wholesale on WhatsApp"
-  },
-  "privateLabelSection": {
-    "title": "Private Label Moroccan Cosmetics",
-    "description": "If you want to create your own beauty brand, our private label service can help you launch Moroccan skincare products under your brand name. Private label is ideal for entrepreneurs, e-commerce sellers, spas, salons, retailers, and distributors who want professional beauty products without managing every sourcing step alone. You can create a full Moroccan skincare line using products such as argan oil, black soap, ghassoul clay, rose water, prickly pear seed oil, hammam sets, and body oils. Depending on the product and order quantity, private label options may include packaging selection, label support, product combinations, and wholesale preparation.",
-    "routineTitle": "A strong private label line can include:",
-    "routineSteps": [
-      "Moroccan black soap for cleansing",
-      "Kessa glove for exfoliation",
-      "Ghassoul clay for mask care",
-      "Rose water for toning",
-      "Argan oil for final nourishment"
-    ],
-    "routineClosing": "This creates a complete skincare routine that customers can easily understand and use."
-  },
-  "buildCollection": {
-    "title": "Build Your Moroccan Beauty Collection",
-    "description": "Moroccan skincare products are powerful because they offer more than ingredients. They offer a complete beauty ritual, a cultural story, and a natural routine customers can easily connect with. Whether you are a retailer, spa owner, distributor, e-commerce seller, or beauty entrepreneur, Moroccan Skincare can help you build a collection that feels authentic, professional, and market-ready. From argan oil and black soap to ghassoul clay and prickly pear seed oil, our products are selected to help you create a strong natural beauty offer.",
-    "conclusionTitle": "Conclusion",
-    "conclusionDescription": "Moroccan organic skincare continues to attract customers around the world because it combines tradition, simplicity, and natural beauty. With products such as argan oil, Moroccan black soap, rose water, ghassoul clay, and prickly pear seed oil, your brand can offer a complete skincare experience inspired by Morocco’s most trusted beauty rituals. At moroccanskincare.com, we provide Moroccan natural beauty products for individuals, retailers, brands, spas, and wholesale buyers. Whether you need retail products, bulk ingredients, private label cosmetics, or export solutions, we are ready to support your project."
+    "whatsappCta": "Wholesale Support on WhatsApp",
+    "shippingNote": "Air and sea freight with express couriers or forwarders, chosen per shipment.",
+    "paymentNote": "Payment terms and accepted methods are confirmed in writing on each quote."
   },
   "faqSection": {
     "badge": "Clear Answers for B2B Buyers",
@@ -1123,37 +332,37 @@
     "items": [
       {
         "q": "What are your Minimum Order Quantities (MOQs) for wholesale and private label?",
-        "a": "We maintain flexible MOQs to support growing brands as well as established distributors. For bulk oils and raw ingredients (Argan oil, Prickly Pear oil, Black Soap), orders start from just 5 liters/kilograms. For private label custom-packaged cosmetic lines with your brand logo, our minimums start at only 50 to 100 units per product."
+        "a": "MOQs vary by product. Bulk oils and raw ingredients usually start at 5 litres or kilograms (500 ml for prickly pear seed oil). Private label products packed under your brand usually start at around 30–50 units per reference. Each product page lists its own MOQ."
       },
       {
         "q": "Can we order a sample kit before placing a large commercial order?",
-        "a": "Yes, absolutely! We strongly encourage prospective partners to test our purity and consistency. We provide customizable Sample Kits containing our core products (Argan oil, Prickly Pear seed oil, Savon Beldi, Blue Nila, Aker Fassi, and Ghassoul clay) delivered worldwide via DHL Express within 3 to 5 business days."
+        "a": "Yes. We encourage partners to test our products before a commercial order. We prepare sample kits of our core products and ship them by express courier; transit time and cost depend on the destination."
       },
       {
-        "q": "What quality certifications and export documentation do you provide?",
-        "a": "Every export shipment is accompanied by comprehensive documentation: Certificate of Analysis (COA) specifying fatty acid profiles and microbiological test results, Material Safety Data Sheets (MSDS), Certificate of Origin (Chamber of Commerce), and Phytosanitary certificates for seamless customs clearance in the US, EU, GCC, and worldwide."
+        "q": "What quality and export documentation do you provide?",
+        "a": "Shipments can be accompanied by a Certificate of Analysis (COA), Safety Data Sheet (SDS/MSDS), Certificate of Origin and, where the product requires it, a phytosanitary certificate. Tell us your destination country so we can prepare the right documents."
       },
       {
         "q": "How does the Private Label (OEM/ODM) cosmetic process work?",
-        "a": "Our turnkey private label process has 5 simple steps: 1) Select your formulas and target ingredients; 2) Choose container options (amber glass dropper bottles, jars, aluminum tubes, dispensers); 3) Send us your label artwork or let our design team create it complying with international cosmetic labeling regulations; 4) Batch production and safety testing; 5) Secure international delivery to your warehouse or fulfillment center."
+        "a": "1) Choose your products and formats; 2) select containers (dropper bottles, jars, tubes, sprays); 3) send your label artwork; 4) batch production and quality control; 5) delivery to your warehouse. Product registration in the destination market (e.g. the EU CPNP notification) is the brand owner's responsibility; we supply the technical documentation you need."
       },
       {
         "q": "How long does international shipping take and what carriers do you use?",
-        "a": "For express air courier shipments (samples and urgent orders under 100 kg), we partner with DHL Express and FedEx with guaranteed transit times of 3 to 5 business days worldwide. For larger commercial shipments (100 kg to multi-ton container loads), we offer consolidated air cargo and ocean freight (FCL/LCL) to all major global ports."
+        "a": "For samples and urgent orders we use express couriers (DHL, FedEx); typical transit is a few business days depending on the destination. For larger volumes we offer consolidated air cargo and ocean freight (FCL/LCL)."
       },
       {
         "q": "What payment methods and terms do you accept for B2B orders?",
-        "a": "We accept International Bank Wire Transfer (T/T - SWIFT), Letter of Credit (L/C) for large container orders, as well as secure credit card / PayPal payments for sample kits and small trial orders. Established wholesale accounts can qualify for flexible payment milestones."
+        "a": "International bank transfer and the other payment methods shown in our footer. Payment terms are confirmed on each quotation."
       }
     ]
   },
   "ctaSection": {
     "badge": "Ready to Grow Your Brand?",
     "title": "Ready to Start Your Wholesale Order or Launch Your Private Label?",
-    "description": "Partner directly with an authentic Moroccan manufacturer. Get competitive wholesale pricing, custom formulation options, and sample kits delivered right to your door.",
+    "description": "Work directly with a Moroccan supplier. Competitive wholesale pricing, customization options and samples before your first order.",
     "buttonText": "Request Wholesale Catalog & Quote",
     "whatsappText": "Chat with Export Sales on WhatsApp",
-    "guarantee": "✓ Fast Worldwide Response within 12 Hours • Free Sample Kits Available"
+    "guarantee": "✓ Fast response • Samples available on request"
   },
   "leadGenModal": {
     "title": "Premium Moroccan Skincare Wholesale",
@@ -1162,31 +371,623 @@
       "Pure Argan & Prickly Pear Seed Oils",
       "Bulk Ingredients & Finished Products",
       "Full Private Label (OEM/ODM) Solutions",
-      "Worldwide Export & ISO/GMP Certified"
+      "Worldwide Export with Batch Documentation"
     ],
-    "cta": "Get Free Samples via WhatsApp"
+    "cta": "Request Samples via WhatsApp"
   },
-  "moroccanEssentials": {
-    "badge": "SEO Authority & Ingredient Guide",
-    "title": "Moroccan Organic Skincare Essentials for Global Brands",
-    "subtitle": "Why the world's most prestigious spas, dermatologists, and clean beauty brands choose authentic Moroccan botanical ingredients.",
-    "articles": [
+  "benefitsPage": {
+    "metadata": {
+      "title": "Moroccan Skincare Ingredient Benefits | Uses & Evidence",
+      "description": "What argan oil, ghassoul clay, black soap, rose water, nila and other Moroccan ingredients do, how to use them, and what the evidence says.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "argan oil benefits",
+        "ghassoul clay benefits",
+        "moroccan black soap benefits",
+        "rose water benefits",
+        "nila powder uses",
+        "moroccan skincare ingredients"
+      ]
+    },
+    "hero": {
+      "badge": "Ingredient Guide",
+      "title": "Moroccan Skincare Ingredients:",
+      "titleHighlight": "Benefits, Uses & Evidence",
+      "description": "A practical, honest guide to the twelve Moroccan ingredients we supply: what each one is, what it does for skin and hair, how it is traditionally used, and how strong the evidence is."
+    },
+    "intro": "Moroccan beauty rituals rely on a short list of ingredients — oils, a clay, a soap, a floral water and a few plant powders. Each has a clear role. Below, ingredients are grouped first by skin and hair need, then explained one by one. Claims are kept cosmetic: these ingredients care for the look and feel of skin and hair; they do not treat medical conditions.",
+    "needsTitle": "Choose by Skin & Hair Need",
+    "needs": [
       {
-        "title": "Why Global Spas & Aesthetic Clinics Rely on Moroccan Hammam Traditions",
-        "description": "The centuries-old Moroccan hammam ritual provides unrivaled natural skin renewal. The scientific synergy of Savon Beldi (potassium-rich olive pulp soap), physical exfoliation with the Kessa glove, and volcanic Ghassoul clay delivers unmatched transdermal detoxification, improving skin micro-circulation and preparing the skin barrier for intense nutrient absorption."
+        "need": "Dry or tight skin",
+        "slugs": [
+          "organic-argan-oil",
+          "prickly-pear-seed-oil",
+          "moroccan-rose-water"
+        ],
+        "tip": "Apply a few drops of oil on skin still damp from rose water."
       },
       {
-        "title": "Cold-Pressed Argan Oil: The Golden Standard of Skin & Hair Nutrition",
-        "description": "Revered worldwide as liquid gold, authentic cosmetic argan oil is rich in oleic and linoleic essential fatty acids, plant squalene, and 200% more Vitamin E (tocopherol) than olive oil. It deeply restores lipid barriers, repairs sun-damaged skin, and promotes hair follicle vitality without clogging pores."
+        "need": "Oily or combination skin",
+        "slugs": [
+          "moroccan-ghassoul-clay",
+          "organic-jojoba-oil",
+          "moroccan-rose-water"
+        ],
+        "tip": "Use ghassoul once or twice a week; choose light jojoba as a face oil."
       },
       {
-        "title": "Saharan Blue Nila & Aker Fassi: Ancient Botanicals for Modern Clean Beauty",
-        "description": "Modern clean beauty brands are replacing synthetic dyes and harsh skin-lightening chemicals with ancient botanical alternatives. Saharan Blue Nila (botanical indigofera) naturally reduces hyperpigmentation, age spots, and blemishes. Aker Fassi—sun-dried poppy petals and pomegranate rind rich in anthocyanins—delivers potent antioxidant protection with an iconic rosy glow."
+        "need": "Dull-looking complexion",
+        "slugs": [
+          "blue-nila-powder",
+          "aker-fassi-powder",
+          "moroccan-ghassoul-clay"
+        ],
+        "tip": "A weekly clay or powder mask mixed with rose water gives a fresher look."
       },
       {
-        "title": "Fair-Trade Cooperatives, Ethical Sourcing & Export Compliance",
-        "description": "Our supply chain operates in direct partnership with local women's cooperatives in southwestern Morocco, ensuring sustainable harvesting, fair wages, and strict ISO 22716 / GMP standards. Every wholesale batch is backed by third-party microbiological testing, MSDS, and Certificate of Analysis (COA) for frictionless customs clearance."
+        "need": "Rough body skin / hammam ritual",
+        "slugs": [
+          "moroccan-black-soap",
+          "kessa-exfoliating-glove",
+          "tbrima-powder"
+        ],
+        "tip": "Black soap first, then kessa, then a ghassoul mask and argan oil."
+      },
+      {
+        "need": "Hair and scalp care",
+        "slugs": [
+          "sidr-powder",
+          "moroccan-ghassoul-clay",
+          "organic-argan-oil"
+        ],
+        "tip": "Wash with sidr or ghassoul, finish with a drop of argan oil on the ends."
+      },
+      {
+        "need": "Mature skin routines",
+        "slugs": [
+          "prickly-pear-seed-oil",
+          "organic-argan-oil",
+          "organic-jojoba-oil"
+        ],
+        "tip": "Evening oil ritual: 2–3 drops on face and neck."
+      }
+    ],
+    "labels": {
+      "whatItIs": "What it is",
+      "keyBenefits": "Key benefits",
+      "bestFor": "Best for",
+      "traditional": "Traditional Moroccan use",
+      "evidence": "What the evidence says",
+      "caution": "Precautions",
+      "viewProduct": "Wholesale specifications",
+      "readGuide": "Read the guide",
+      "ingredientsTitle": "Ingredient by Ingredient",
+      "faqTitle": "Frequently Asked Questions",
+      "ctaTitle": "Need these ingredients in bulk or under your brand?",
+      "ctaText": "Request specifications, COA and MOQ for any ingredient above.",
+      "ctaButton": "Request a Quote"
+    },
+    "items": {
+      "organic-argan-oil": {
+        "name": "Cosmetic Argan Oil",
+        "whatItIs": "A cold-pressed oil from unroasted kernels of the argan tree (Argania spinosa), endemic to south-western Morocco.",
+        "benefits": [
+          "Helps replenish skin lipids and reduce dryness",
+          "Adds softness and shine to hair",
+          "Natural vitamin E helps protect the oil from oxidation"
+        ],
+        "bestFor": "Dry skin, mature skin routines, dry hair ends, body care",
+        "traditional": "Applied to skin, hair and nails, and used after the hammam to nourish the skin.",
+        "evidence": "Its composition (oleic and linoleic acids, tocopherols, sterols) is well documented; small clinical studies have reported improvements in skin hydration and elasticity, but large trials are lacking.",
+        "caution": "Patch-test if you have a nut allergy."
+      },
+      "food-grade-argan-oil": {
+        "name": "Culinary Argan Oil",
+        "whatItIs": "Argan oil pressed from roasted kernels, used as a gourmet finishing oil.",
+        "benefits": [
+          "Distinctive toasted, nutty flavour",
+          "Rich in unsaturated fatty acids and vitamin E",
+          "Key ingredient of amlou"
+        ],
+        "bestFor": "Gourmet retail, restaurants, food gift sets",
+        "traditional": "Drizzled on couscous, salads and bread, and blended with almonds and honey into amlou.",
+        "evidence": "Nutritional composition is well documented. Health claims on food labels are regulated and must be authorised in your market.",
+        "caution": "Not for frying; caution for people with nut allergies."
+      },
+      "prickly-pear-seed-oil": {
+        "name": "Prickly Pear Seed Oil",
+        "whatItIs": "A rare oil cold-pressed from the seeds of the Opuntia ficus-indica cactus fruit.",
+        "benefits": [
+          "Dry, fast-absorbing texture",
+          "Linoleic-rich profile supports the skin barrier",
+          "Naturally high in tocopherols"
+        ],
+        "bestFor": "Face oils and serums, mature or dry skin, eye-area care",
+        "traditional": "A more recent cosmetic use in Morocco, now a flagship ingredient of the Sidi Ifni region.",
+        "evidence": "Fatty-acid and tocopherol composition is well documented; clinical data on skin effects remain limited.",
+        "caution": "Check the COA: cheap 'cactus oil' is often a maceration in another oil."
+      },
+      "organic-jojoba-oil": {
+        "name": "Jojoba Oil",
+        "whatItIs": "A liquid wax made of wax esters, pressed from Simmondsia chinensis seeds.",
+        "benefits": [
+          "Light, non-greasy feel",
+          "Very stable against oxidation",
+          "Dissolves makeup gently"
+        ],
+        "bestFor": "Combination skin, cleansing balms, carrier for blends, scalp care",
+        "traditional": "Not a traditional Moroccan ingredient; used in modern formulations alongside argan oil.",
+        "evidence": "Its wax-ester structure and stability are well documented; it is widely used and generally well tolerated.",
+        "caution": "Solidifies below about 10 °C — this is normal."
+      },
+      "moroccan-black-soap": {
+        "name": "Moroccan Black Soap (Beldi)",
+        "whatItIs": "A soft potassium soap made from olive oil and olive pulp.",
+        "benefits": [
+          "Cleanses skin thoroughly",
+          "Softens skin before exfoliation",
+          "Leaves the body smooth after the kessa"
+        ],
+        "bestFor": "Body exfoliation rituals, spas, hammam kits",
+        "traditional": "The first step of the Moroccan hammam, applied on steam-warmed skin.",
+        "evidence": "It works as any true soap does; its role in exfoliation is mechanical, together with the kessa glove.",
+        "caution": "Avoid eyes and irritated skin; exfoliate at most once or twice a week."
+      },
+      "kessa-exfoliating-glove": {
+        "name": "Kessa Glove",
+        "whatItIs": "A rough crepe-fabric mitt used to exfoliate the body.",
+        "benefits": [
+          "Visible removal of softened dead skin",
+          "Smoother skin texture",
+          "Reusable and washable"
+        ],
+        "bestFor": "Hammam rituals, weekly body scrubs",
+        "traditional": "Used after black soap in every Moroccan hammam.",
+        "evidence": "Mechanical exfoliation is a well-understood cosmetic process; frequency should be adapted to skin sensitivity.",
+        "caution": "Not for the face or broken skin."
+      },
+      "moroccan-ghassoul-clay": {
+        "name": "Ghassoul (Rhassoul) Clay",
+        "whatItIs": "A magnesium-rich stevensite clay mined in Morocco's Middle Atlas.",
+        "benefits": [
+          "Absorbs excess sebum and impurities",
+          "Cleanses skin and hair without soap",
+          "Rinses off easily"
+        ],
+        "bestFor": "Oily or combination skin, scalp care, body masks",
+        "traditional": "Used for centuries as a wash for hair and body and as the final mask of the hammam.",
+        "evidence": "Its mineral composition and absorption capacity are well documented; skin benefits are mainly cosmetic (cleansing, mattifying).",
+        "caution": "Do not let it dry fully on the face; avoid inhaling the powder."
+      },
+      "moroccan-rose-water": {
+        "name": "Rose Water (Rosa damascena)",
+        "whatItIs": "The aromatic water collected during steam distillation of Damask rose petals.",
+        "benefits": [
+          "Gentle, refreshing toner",
+          "Pleasant natural scent",
+          "Ideal liquid for clay masks"
+        ],
+        "bestFor": "All skin types, sensitive skin, mask preparation",
+        "traditional": "Used daily as a toner and fragrance; the Kelaat M'Gouna rose harvest is celebrated each spring.",
+        "evidence": "Rose hydrosol is widely used and generally well tolerated; evidence for specific skin effects is limited.",
+        "caution": "Choose a true distillate, not water with added fragrance."
+      },
+      "blue-nila-powder": {
+        "name": "Blue Nila Powder",
+        "whatItIs": "A traditional deep-blue powder derived from indigo-producing plants.",
+        "benefits": [
+          "Gives a fresher, brighter look in masks",
+          "Adds colour to soaps and scrubs",
+          "Strong ritual and storytelling value"
+        ],
+        "bestFor": "Masks, hammam body scrubs, soap colouring",
+        "traditional": "Mixed with black soap or yoghurt in southern Morocco, notably in pre-wedding rituals.",
+        "evidence": "Mostly traditional knowledge; there is little clinical data. It is not a skin-lightening agent.",
+        "caution": "Patch-test; check its regulatory status as a colourant in your market."
+      },
+      "aker-fassi-powder": {
+        "name": "Aker Fassi",
+        "whatItIs": "A red powder of dried poppy petals and pomegranate peel from Fez.",
+        "benefits": [
+          "Natural rosy tint for lips and cheeks",
+          "Colour for radiance masks",
+          "Plant polyphenols"
+        ],
+        "bestFor": "Natural tints, heritage gift sets, masks",
+        "traditional": "Sold in small clay pots and applied with a damp fingertip as a lip and cheek tint.",
+        "evidence": "Traditional use; plant pigments and polyphenols are documented, but clinical data on skin effects are lacking.",
+        "caution": "Lip use as a colourant must be validated by a safety assessor."
+      },
+      "tbrima-powder": {
+        "name": "Tbrima (Hammam Herb Blend)",
+        "whatItIs": "A traditional blend of dried aromatic herbs and flowers.",
+        "benefits": [
+          "Gentle plant-based exfoliation",
+          "Natural herbal scent",
+          "Completes the black soap step"
+        ],
+        "bestFor": "Hammam rituals, bridal spa packages, body scrubs",
+        "traditional": "Used in the hammam, especially before weddings, to scent and smooth the skin.",
+        "evidence": "Traditional use; effects depend on the recipe, which varies by lot.",
+        "caution": "Check the composition for allergens and henna."
+      },
+      "sidr-powder": {
+        "name": "Sidr Leaf Powder",
+        "whatItIs": "Powdered jujube (Ziziphus spina-christi) leaves rich in natural saponins.",
+        "benefits": [
+          "Mild, naturally foaming hair wash",
+          "Leaves hair soft and shiny",
+          "Does not colour the hair"
+        ],
+        "bestFor": "Natural hair care, powder shampoos, hair masks",
+        "traditional": "Used across North Africa and the Middle East as a hair and body wash.",
+        "evidence": "Its saponin content explains the cleansing effect; claims beyond cleansing are not established.",
+        "caution": "Avoid eyes; consult a doctor for hair loss or scalp conditions."
+      }
+    },
+    "faq": [
+      {
+        "q": "What is the most versatile Moroccan skincare ingredient?",
+        "a": "Cosmetic argan oil. It suits face, body, hair and nails, works for most skin types and blends easily into formulas."
+      },
+      {
+        "q": "Which Moroccan ingredient is best for oily skin?",
+        "a": "Ghassoul clay, used as a weekly mask, absorbs excess sebum. Light jojoba oil is a comfortable face oil for combination skin."
+      },
+      {
+        "q": "What is the correct order of a Moroccan hammam ritual?",
+        "a": "Steam, black soap left on for 5–10 minutes, rinse, kessa glove exfoliation, ghassoul mask, rinse, then rose water and argan oil."
+      },
+      {
+        "q": "Do nila or tbrima whiten the skin?",
+        "a": "No. They are used for a fresher, more radiant look in traditional rituals. We do not promote any skin-whitening effect."
       }
     ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Moroccan skincare ingredients · Wholesale · Private label",
+      "title": "Authentic Moroccan skincare ingredients for brands, spas and distributors",
+      "lead": "We supply argan and prickly pear seed oils, beldi black soap, ghassoul clay, rose water and traditional Moroccan powders — in bulk for formulators and in finished, branded packaging for private label lines.",
+      "primaryCta": "Request a quote",
+      "secondaryCta": "Browse the catalogue",
+      "whatsapp": "Chat on WhatsApp",
+      "imageAlt": "Moroccan argan oil, black soap, ghassoul clay and rose water",
+      "facts": [
+        {
+          "value": "12",
+          "label": "core Moroccan ingredients"
+        },
+        {
+          "value": "500 ml – 1 kg",
+          "label": "lowest bulk MOQ, by product"
+        },
+        {
+          "value": "30–50 units",
+          "label": "private label MOQ, by product"
+        },
+        {
+          "value": "COA · SDS",
+          "label": "batch documents on request"
+        }
+      ]
+    },
+    "catalog": {
+      "eyebrow": "Catalogue",
+      "title": "Our core Moroccan ingredients",
+      "subtitle": "Each product page lists formats, MOQ, specifications, usage and documentation.",
+      "viewAll": "View the full catalogue"
+    },
+    "services": {
+      "eyebrow": "How we work",
+      "title": "Three ways to work with us",
+      "items": [
+        {
+          "title": "Bulk ingredients",
+          "text": "Cold-pressed oils, clays, soaps, powders and floral waters in jerrycans, drums, buckets and lined bags for cosmetic manufacturers and formulators.",
+          "points": [
+            "Oils from 500 ml – 5 L",
+            "Powders and clays from 1 – 10 kg",
+            "Batch COA and SDS"
+          ],
+          "cta": "See bulk formats",
+          "href": "/products/"
+        },
+        {
+          "title": "Private label",
+          "text": "Finished products filled, labelled and boxed under your brand — dropper bottles, jars, pouches and sprays — ready for retail, e-commerce or spa sale.",
+          "points": [
+            "From 30–50 units per reference",
+            "Your label artwork and packaging",
+            "Technical file for your registration"
+          ],
+          "cta": "Private label service",
+          "href": "/private-label/"
+        },
+        {
+          "title": "Spa & hammam supply",
+          "text": "Professional sizes of black soap, kessa gloves, ghassoul and rose water for treatment rooms, plus branded retail kits for guests.",
+          "points": [
+            "Professional buckets and bags",
+            "Retail hammam kits",
+            "Step-by-step protocol guide"
+          ],
+          "cta": "Read the spa protocol",
+          "href": "/blog/moroccan-hammam-spa-protocol/"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Ordering",
+      "title": "How an order works",
+      "steps": [
+        {
+          "title": "Tell us what you need",
+          "text": "Products, formats, quantities and destination country — by form, email or WhatsApp."
+        },
+        {
+          "title": "Specifications & samples",
+          "text": "We share specifications and documents and can send samples before you commit."
+        },
+        {
+          "title": "Quotation",
+          "text": "Price, MOQ, packaging, lead time and shipping terms are confirmed in writing."
+        },
+        {
+          "title": "Production & shipping",
+          "text": "Filling, labelling and dispatch by express courier, air or sea freight, with export documents."
+        }
+      ]
+    },
+    "ritual": {
+      "eyebrow": "Moroccan tradition",
+      "title": "The hammam ritual, product by product",
+      "text": "The Moroccan hammam is the easiest way to understand — and sell — these ingredients. Each step uses one product, which is why spas and retailers often launch with a complete ritual.",
+      "imageAlt": "Handmade Moroccan argan oil bottles",
+      "steps": [
+        {
+          "slug": "moroccan-black-soap",
+          "label": "Cleanse and soften with beldi black soap"
+        },
+        {
+          "slug": "kessa-exfoliating-glove",
+          "label": "Exfoliate with the kessa glove"
+        },
+        {
+          "slug": "moroccan-ghassoul-clay",
+          "label": "Purify with a ghassoul clay mask"
+        },
+        {
+          "slug": "moroccan-rose-water",
+          "label": "Refresh with rose water"
+        },
+        {
+          "slug": "organic-argan-oil",
+          "label": "Nourish with argan oil"
+        }
+      ],
+      "cta": "Explore ingredient benefits"
+    },
+    "quality": {
+      "eyebrow": "Quality",
+      "title": "Documentation and traceability",
+      "text": "Professional buyers need paperwork as much as product. For each order we prepare the documents your market requires.",
+      "points": [
+        {
+          "title": "Certificate of Analysis",
+          "text": "Batch-specific results such as acidity and peroxide value for oils, or heavy metals for clays and powders."
+        },
+        {
+          "title": "Safety Data Sheet",
+          "text": "For your product safety file and logistics partners."
+        },
+        {
+          "title": "Export documents",
+          "text": "Commercial invoice, packing list, certificate of origin and, where required, phytosanitary certificate."
+        },
+        {
+          "title": "Batch traceability",
+          "text": "Lot numbers on bulk containers and finished private label products."
+        }
+      ],
+      "note": "Certification documents are provided per product on request."
+    },
+    "learn": {
+      "eyebrow": "Guides",
+      "title": "Learn about Moroccan ingredients",
+      "subtitle": "Practical, honest guides on what each ingredient does, how to use it and how to source it.",
+      "benefitsTitle": "Ingredient benefits guide",
+      "benefitsText": "Twelve Moroccan ingredients explained by skin and hair need, with traditional uses and the evidence behind them.",
+      "benefitsCta": "Open the guide",
+      "articlesCta": "All articles"
+    }
+  },
+  "aboutV2": {
+    "metadata": {
+      "title": "About Moroccan Skin Care | Moroccan Ingredient Supplier",
+      "description": "Who we are, where our Moroccan ingredients come from, and how we supply bulk, private label and spa customers from Marrakesh.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "Moroccan skincare supplier",
+        "Moroccan cosmetic ingredients exporter",
+        "argan oil supplier Marrakesh"
+      ]
+    },
+    "eyebrow": "About us",
+    "title": "A Moroccan supplier of traditional skincare ingredients",
+    "lead": "Moroccan Skin Care is the B2B skincare brand of Organica Group, based in the Sidi Ghanem industrial area of Marrakesh. Our products are packed under the Moroccan Organica label or under our customers' own brands.",
+    "whatTitle": "What we do",
+    "what": [
+      {
+        "title": "Bulk ingredients",
+        "text": "Cosmetic and culinary oils, clays, soaps, powders and floral waters for manufacturers and formulators."
+      },
+      {
+        "title": "Private label",
+        "text": "Finished products filled, labelled and packed under your brand for retail, e-commerce and spas."
+      },
+      {
+        "title": "Spa & hammam supply",
+        "text": "Professional formats and retail kits built around the Moroccan hammam ritual."
+      }
+    ],
+    "originsTitle": "Where our ingredients come from",
+    "originsText": "Each ingredient is linked to a specific Moroccan region. The product pages give the origin, extraction or preparation method and specifications for every item.",
+    "origins": [
+      {
+        "region": "Souss-Massa & Essaouira",
+        "items": "Cosmetic and culinary argan oil",
+        "slug": "organic-argan-oil"
+      },
+      {
+        "region": "Sidi Ifni (Aït Baâmrane)",
+        "items": "Prickly pear seed oil",
+        "slug": "prickly-pear-seed-oil"
+      },
+      {
+        "region": "Middle Atlas (Moulouya valley)",
+        "items": "Ghassoul clay",
+        "slug": "moroccan-ghassoul-clay"
+      },
+      {
+        "region": "Kelaat M'Gouna (Dades valley)",
+        "items": "Damask rose water",
+        "slug": "moroccan-rose-water"
+      },
+      {
+        "region": "Fez",
+        "items": "Aker fassi",
+        "slug": "aker-fassi-powder"
+      },
+      {
+        "region": "Marrakesh & Fez",
+        "items": "Beldi black soap, tbrima, kessa gloves",
+        "slug": "moroccan-black-soap"
+      }
+    ],
+    "howTitle": "How we work with buyers",
+    "how": [
+      "Written quotations confirming price, MOQ, packaging, lead time and shipping terms.",
+      "Specifications, Certificate of Analysis and Safety Data Sheet for each batch on request.",
+      "Samples before a first commercial order.",
+      "Export documents: commercial invoice, packing list, certificate of origin and, where required, phytosanitary certificate."
+    ],
+    "logisticsTitle": "Shipping and payment",
+    "logisticsText": "Small orders and samples travel by express courier (DHL, FedEx, UPS, Aramex, TNT, Chronopost, EMS). Larger volumes ship by air or sea freight. Payment methods are listed in the footer and confirmed on each quotation.",
+    "contactTitle": "Visit or contact us",
+    "cta": {
+      "title": "Tell us about your project",
+      "text": "Share your products, quantities and destination, and we will reply with specifications and a quotation.",
+      "quote": "Request a quote",
+      "products": "Browse products"
+    }
+  },
+  "privateLabelV2": {
+    "metadata": {
+      "title": "Private Label Moroccan Cosmetics | OEM Skincare from Morocco",
+      "description": "Launch Moroccan argan oil, black soap, ghassoul and rose water under your own brand: packaging options, MOQ by product, process and documents.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "private label Moroccan cosmetics",
+        "private label argan oil",
+        "white label black soap",
+        "OEM skincare Morocco"
+      ]
+    },
+    "eyebrow": "Private label",
+    "title": "Moroccan skincare under your own brand",
+    "lead": "We fill, label and pack authentic Moroccan products — oils, black soap, clays, powders and floral waters — under your brand, for retail, e-commerce and spa sale.",
+    "points": [
+      "MOQ from 30–50 units per reference, depending on the product",
+      "Your label artwork, our packaging options",
+      "Technical documents for your product file",
+      "Samples before production"
+    ],
+    "processTitle": "How private label works",
+    "process": [
+      {
+        "title": "Brief",
+        "text": "Tell us the products, formats, quantities and target market."
+      },
+      {
+        "title": "Samples & packaging",
+        "text": "Choose bottles, jars or pouches and approve product samples."
+      },
+      {
+        "title": "Artwork",
+        "text": "Send your label files; we confirm sizes and print method. Mandatory label content remains your responsibility."
+      },
+      {
+        "title": "Quotation",
+        "text": "Price, MOQ, lead time and shipping terms confirmed in writing."
+      },
+      {
+        "title": "Production",
+        "text": "Filling, labelling, batch coding and packing."
+      },
+      {
+        "title": "Delivery",
+        "text": "Express, air or sea shipment with export documents."
+      }
+    ],
+    "packagingTitle": "Packaging options",
+    "packaging": [
+      {
+        "title": "Glass dropper bottles",
+        "text": "15, 30, 50 and 100 ml — oils and serums (argan, prickly pear, jojoba)."
+      },
+      {
+        "title": "Cosmetic jars",
+        "text": "50 to 500 g — black soap, clays, powders and masks."
+      },
+      {
+        "title": "Stand-up pouches",
+        "text": "100 to 500 g — ghassoul, nila, tbrima, sidr."
+      },
+      {
+        "title": "Spray bottles",
+        "text": "100 to 200 ml — rose water and floral waters."
+      },
+      {
+        "title": "Terracotta pots",
+        "text": "Traditional aker fassi tint pots."
+      },
+      {
+        "title": "Hammam kits",
+        "text": "Black soap, kessa glove, ghassoul and argan oil in one gift box."
+      }
+    ],
+    "moqTitle": "Minimum order by product",
+    "moqText": "MOQs below are taken from each product page. They are confirmed on every quotation.",
+    "moqHead": [
+      "Product",
+      "Private label MOQ",
+      "Bulk MOQ"
+    ],
+    "responsibilityTitle": "What we provide and what remains with the brand owner",
+    "weProvide": [
+      "Product, filling, labelling and packing",
+      "Batch Certificate of Analysis and Safety Data Sheet",
+      "Ingredient information for your INCI list",
+      "Export documents"
+    ],
+    "youProvide": [
+      "Label artwork and mandatory label content",
+      "Product registration in your market (for example the EU CPNP notification and Responsible Person)",
+      "Safety assessment where required by your market"
+    ],
+    "cta": {
+      "title": "Start your private label project",
+      "text": "Tell us which products and formats you need.",
+      "quote": "Request a private label quote",
+      "whatsapp": "Discuss on WhatsApp"
+    }
+  },
+  "blogIndex": {
+    "eyebrow": "Guides & articles",
+    "title": "Moroccan skincare guides",
+    "lead": "In-depth guides on Moroccan ingredients, hammam rituals, sourcing and private label — written for brands, spas and buyers.",
+    "benefitsCta": "Ingredient benefits guide"
   }
 }

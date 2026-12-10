@@ -1,4 +1,4 @@
-import { GB, FR, MA } from "country-flag-icons/react/3x2";
+import { GB, FR, MA, ES } from "country-flag-icons/react/3x2";
 import type { Locale } from "@/i18n/config";
 import { cn } from "@/lib/utils";
 
@@ -6,6 +6,7 @@ const flagComponents = {
   en: GB,
   fr: FR,
   ar: MA,
+  es: ES,
 } as const;
 
 type LocaleFlagProps = {

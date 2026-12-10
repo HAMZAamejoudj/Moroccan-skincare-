@@ -1,3 +1,5 @@
+AddDefaultCharset UTF-8
+
 # MIME types (some cPanel hosts serve .css/.js as text/plain)
 <IfModule mod_mime.c>
   AddType text/css .css
@@ -83,26 +85,21 @@
   # SSL validation (AutoSSL / Let's Encrypt) — must not redirect
   RewriteRule ^\.well-known/ - [L]
 
-  # Force HTTPS + canonical non-www host (matches SITE_URL)
+  # Force HTTPS + canonical www host (must match SITE_URL in app/lib/site.ts)
   RewriteCond %{HTTPS} off [OR]
-  RewriteCond %{HTTP_HOST} ^www\.moroccanskincare\.com$ [NC]
-  RewriteRule ^(.*)$ https://moroccanskincare.com/$1 [R=301,L]
+  RewriteCond %{HTTP_HOST} !^www\.moroccanskinecare\.com$ [NC]
+  RewriteRule ^(.*)$ https://www.moroccanskinecare.com/$1 [R=301,L]
 
-  # Homepage -> canonical English homepage (HTTP 301, not meta refresh)
-  RewriteRule ^$ /en/moroccan-organic-skincare/ [R=301,L]
+  # Bare domain -> English homepage (x-default)
+  RewriteRule ^$ /en/ [R=301,L]
 
-  # Locale roots -> full homepage
-  RewriteRule ^en/?$ /en/moroccan-organic-skincare/ [R=301,L]
-  RewriteRule ^fr/?$ /fr/moroccan-organic-skincare/ [R=301,L]
-  RewriteRule ^ar/?$ /ar/moroccan-organic-skincare/ [R=301,L]
+  # Duplicate homepage route -> localized homepage (canonical is /xx/)
+  RewriteRule ^(en|fr|ar|es)/moroccan-organic-skincare/?$ /$1/ [R=301,L]
 
-  # Legacy paths without /en|fr|ar/
-  RewriteRule ^moroccan-organic-skincare/?$ /en/moroccan-organic-skincare/ [R=301,L]
-  RewriteRule ^about/?$ /en/about/ [R=301,L]
-  RewriteRule ^blog/?$ /en/blog/ [R=301,L]
-  RewriteRule ^contact/?$ /en/contact/ [R=301,L]
-  RewriteRule ^products/?$ /en/products/ [R=301,L]
-  RewriteRule ^private-label/?$ /en/private-label/ [R=301,L]
+  # Legacy paths without a locale prefix
+  RewriteRule ^moroccan-organic-skincare/?$ /en/ [R=301,L]
+  RewriteRule ^(about|blog|contact|products|private-label|benefits)/?$ /en/$1/ [R=301,L]
+  RewriteRule ^(products|blog)/([a-z0-9-]+)/?$ /en/$1/$2/ [R=301,L]
 </IfModule>
 
 # Custom 404 Page

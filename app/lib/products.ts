@@ -28,7 +28,7 @@ export const products: Product[] = [
   {
     title: "Food‑Grade Argan Oil",
     description:
-      "Premium culinary argan oil rich in essential fatty acids and vitamin E. Ethically sourced from Moroccan cooperatives for wellness and gourmet use.",
+      "Premium culinary argan oil rich in essential fatty acids and vitamin E. Sourced in Morocco for wellness and gourmet use.",
     benefits: "Rich in essential fatty acids and vitamin E",
     bestFor: "Culinary use, wellness, heart health support",
     howToUse: "Consume in moderation as part of a healthy diet",

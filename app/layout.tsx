@@ -1,13 +1,26 @@
 import type { Metadata } from "next";
-import { Inter, Noto_Sans_Arabic } from "next/font/google";
+import localFont from "next/font/local";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const notoArabic = Noto_Sans_Arabic({ subsets: ["arabic"], variable: "--font-arabic" });
+// Self-hosted variable fonts (SIL OFL): no build-time dependency on Google Fonts,
+// identical output on the developer machine, CI and cPanel static hosting.
+const inter = localFont({
+  src: "./fonts/inter-latin-var.woff2",
+  weight: "100 900",
+  variable: "--font-inter",
+  display: "swap",
+});
+const notoArabic = localFont({
+  src: "./fonts/noto-sans-arabic-var.woff2",
+  weight: "100 900",
+  variable: "--font-arabic",
+  display: "swap",
+  preload: false,
+});
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),

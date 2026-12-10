@@ -6,14 +6,16 @@ import LeadGenModal from "@/components/LeadGenModal";
 import LocaleShell from "@/components/LocaleShell";
 import JsonLd from "@/components/JsonLd";
 import { LocaleProvider } from "@/providers/LocaleProvider";
-import { locales, isLocale, type Locale } from "@/i18n/config";
+import { isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { SITE_URL } from "@/lib/site";
 import {
+  BLOG_ARTICLES,
   getBlogArticleBySlug,
-  getAllBlogSlugs,
+  getBlogLocales,
   getRelatedBlogArticles,
 } from "@/lib/blog-data";
+import { buildLocaleMetadata } from "@/i18n/metadata";
 import BlogDetailClient from "./BlogDetailClient";
 
 type PageProps = {
@@ -21,82 +23,26 @@ type PageProps = {
 };
 
 export function generateStaticParams() {
-  const slugs = getAllBlogSlugs();
-  return locales.flatMap((locale) =>
-    slugs.map((slug) => ({ locale, slug }))
+  return BLOG_ARTICLES.flatMap((article) =>
+    getBlogLocales(article).map((locale) => ({ locale, slug: article.slug }))
   );
 }
+
+const absolute = (path: string) => (path.startsWith("http") ? path : `${SITE_URL}${path}`);
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: localeParam, slug } = await params;
   if (!isLocale(localeParam)) return {};
-
-  const locale = localeParam as Locale;
   const article = getBlogArticleBySlug(slug);
   if (!article) return {};
-
-  const content = article[locale] || article.en;
-  const canonicalUrl = `${SITE_URL}/${locale}/blog/${slug}/`;
-
-  return {
-    title: content.metaTitle,
-    description: content.metaDescription,
-    keywords: [
-      article.slug.replace(/-/g, " "),
-      "Moroccan skincare wholesale",
-      "bulk cosmetics Morocco",
-      "private label manufacturer",
-      content.badge,
-      content.title,
-    ],
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
-    },
-    alternates: {
-      canonical: canonicalUrl,
-      languages: {
-        ...Object.fromEntries(
-          locales.map((loc) => [loc, `${SITE_URL}/${loc}/blog/${slug}/`])
-        ),
-        "x-default": `${SITE_URL}/en/blog/${slug}/`,
-      },
-    },
-    openGraph: {
-      title: content.metaTitle,
-      description: content.metaDescription,
-      url: canonicalUrl,
-      siteName: "Moroccan Skin Care",
-      locale: locale === "ar" ? "ar_MA" : locale === "fr" ? "fr_FR" : "en_US",
-      type: "article",
-      images: [
-        {
-          url: article.image.startsWith("http")
-            ? article.image
-            : `${SITE_URL}${article.image}`,
-          width: 1200,
-          height: 630,
-          alt: content.title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: content.metaTitle,
-      description: content.metaDescription,
-      images: [
-        article.image.startsWith("http")
-          ? article.image
-          : `${SITE_URL}${article.image}`,
-      ],
-    },
-  };
+  const content = article[localeParam] ?? article.en;
+  return buildLocaleMetadata(
+    localeParam,
+    { title: content.metaTitle, description: content.metaDescription },
+    `/${localeParam}/blog/${slug}/`,
+    "article",
+    { available: getBlogLocales(article), image: absolute(article.image) }
+  );
 }
 
 export default async function BlogDetailPage({ params }: PageProps) {
@@ -109,13 +55,15 @@ export default async function BlogDetailPage({ params }: PageProps) {
   const locale: Locale = localeParam;
   const article = getBlogArticleBySlug(slug);
 
-  if (!article) {
+  if (!article || !getBlogLocales(article).includes(locale)) {
     notFound();
   }
 
   const dict = getDictionary(locale);
-  const content = article[locale] || article.en;
-  const related = getRelatedBlogArticles(slug, 3);
+  const content = article[locale] ?? article.en;
+  const related = getRelatedBlogArticles(slug, 6)
+    .filter((a) => getBlogLocales(a).includes(locale))
+    .slice(0, 3);
   const canonicalUrl = `${SITE_URL}/${locale}/blog/${slug}/`;
 
   const articleSchema = {
@@ -127,7 +75,18 @@ export default async function BlogDetailPage({ params }: PageProps) {
       ? article.image
       : `${SITE_URL}${article.image}`,
     datePublished: article.date,
-    dateModified: article.date,
+    dateModified: article.updated ?? article.date,
+    ...(article.references?.length
+      ? {
+          citation: article.references.map((r) => ({
+            "@type": "CreativeWork",
+            name: r.title,
+            url: r.url,
+          })),
+        }
+      : {}),
+    inLanguage: locale,
+    about: { "@type": "Thing", name: content.title },
     author: {
       "@type": "Organization",
       name: "Moroccan Skin Care",
@@ -148,9 +107,23 @@ export default async function BlogDetailPage({ params }: PageProps) {
     },
   };
 
+  const faqSchema = content.faq?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        inLanguage: locale,
+        mainEntity: content.faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
+
   return (
     <>
       <JsonLd data={articleSchema} />
+      {faqSchema && <JsonLd data={faqSchema} />}
       <LocaleProvider locale={locale} dict={dict}>
         <LocaleShell locale={locale}>
           <div className="min-h-screen flex flex-col bg-background">

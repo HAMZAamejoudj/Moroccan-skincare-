@@ -1,8 +1,8 @@
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { Locale } from "@/i18n/config";
 import { locales } from "@/i18n/config";
-import { products } from "@/lib/products";
-import { phoneTel } from "@/lib/contact";
+import { PRODUCTS_DATA, getProductContent, getProductLocales, isPublished } from "@/lib/products-data";
+import { CONTACT_EMAIL, phoneE164 } from "@/lib/contact";
 import {
   ORG_ID,
   ORG_LEGAL_NAME,
@@ -21,6 +21,7 @@ const LOCALE_MAP: Record<Locale, string> = {
   en: "en-US",
   fr: "fr-FR",
   ar: "ar-MA",
+  es: "es-ES",
 };
 
 function pageMeta(dict: Dictionary, page: PageSchemaKey) {
@@ -37,6 +38,8 @@ function pageMeta(dict: Dictionary, page: PageSchemaKey) {
       return dict.blogPage.metadata;
     case "contact":
       return dict.contactPage.metadata;
+    case "benefits":
+      return dict.benefitsPage.metadata;
   }
 }
 
@@ -55,6 +58,8 @@ function breadcrumbLabel(dict: Dictionary, page: PageSchemaKey): string {
       return links.blog;
     case "contact":
       return links.contact;
+    case "benefits":
+      return links.benefits;
   }
 }
 
@@ -73,8 +78,8 @@ function buildOrganization() {
       height: 160,
     },
     image: absoluteUrl("/assets/favicon/og-image.png"),
-    email: "contact@moroccanskincare.com",
-    telephone: phoneTel,
+    email: CONTACT_EMAIL,
+    telephone: phoneE164,
     sameAs: [...SOCIAL_PROFILES],
     address: {
       "@type": "PostalAddress",
@@ -86,16 +91,16 @@ function buildOrganization() {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: phoneTel,
+        telephone: phoneE164,
         contactType: "customer service",
-        email: "contact@moroccanskincare.com",
+        email: CONTACT_EMAIL,
         availableLanguage: ["English", "French", "Arabic"],
         areaServed: "Worldwide",
       },
       {
         "@type": "ContactPoint",
         contactType: "sales",
-        email: "contact@moroccanskincare.com",
+        email: CONTACT_EMAIL,
         availableLanguage: ["English", "French", "Arabic"],
         areaServed: "Worldwide",
       },
@@ -111,7 +116,7 @@ function buildOrganization() {
   };
 }
 
-function buildWebSite(locale: Locale) {
+function buildWebSite() {
   return {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
@@ -186,27 +191,16 @@ function buildFaqPage(locale: Locale, dict: Dictionary) {
 
 function buildProductItemList(locale: Locale) {
   const url = absoluteUrl(localePath(locale, "products"));
+  const items = PRODUCTS_DATA.filter((p) => isPublished(p) && getProductLocales(p).includes(locale));
   return {
     "@type": "ItemList",
     "@id": `${url}#products`,
-    name: "Moroccan Organic Skincare Products",
-    numberOfItems: products.length,
-    itemListElement: products.map((product, index) => ({
+    numberOfItems: items.length,
+    itemListElement: items.map((product, index) => ({
       "@type": "ListItem",
       position: index + 1,
-      item: {
-        "@type": "Product",
-        name: product.title,
-        description: product.description,
-        image: absoluteUrl(product.image),
-        category: product.category,
-        brand: {
-          "@type": "Brand",
-          name: ORG_NAME,
-        },
-        manufacturer: { "@id": ORG_ID },
-        url: absoluteUrl(localePath(locale, "products")),
-      },
+      name: getProductContent(product, locale).title,
+      url: absoluteUrl(`/${locale}/products/${product.slug}/`),
     })),
   };
 }
@@ -266,8 +260,8 @@ function buildLocalBusiness(locale: Locale, dict: Dictionary) {
     name: ORG_NAME,
     image: absoluteUrl("/assets/favicon/og-image.png"),
     url: SITE_URL,
-    telephone: phoneTel,
-    email: "contact@moroccanskincare.com",
+    telephone: phoneE164,
+    email: CONTACT_EMAIL,
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",
@@ -314,6 +308,8 @@ function pageSpecificNodes(locale: Locale, page: PageSchemaKey, dict: Dictionary
       return [buildArticle(locale, dict)];
     case "contact":
       return [buildLocalBusiness(locale, dict)];
+    case "benefits":
+      return [];
   }
 }
 
@@ -322,7 +318,7 @@ export function buildPageSchema(locale: Locale, page: PageSchemaKey, dict: Dicti
     "@context": "https://schema.org",
     "@graph": [
       buildOrganization(),
-      buildWebSite(locale),
+      buildWebSite(),
       buildWebPage(locale, page, dict),
       buildBreadcrumbList(locale, page, dict),
       ...pageSpecificNodes(locale, page, dict),

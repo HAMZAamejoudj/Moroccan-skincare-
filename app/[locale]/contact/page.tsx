@@ -23,7 +23,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { buildContactMetadata } from "@/i18n/metadata";
 import JsonLd from "@/components/JsonLd";
 import { buildPageSchema } from "@/lib/schema";
-import { phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
+import { CONTACT_EMAIL, phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
 
 type PageProps = {
   params: Promise<{ locale: string }>;
@@ -118,10 +118,10 @@ export default async function ContactPage({ params }: PageProps) {
                               {t.info.email.customerSupport}
                             </span>{" "}
                             <a
-                              href="mailto:contact@moroccanskincare.com"
+                              href={`mailto:${CONTACT_EMAIL}`}
                               className="text-primary hover:underline"
                             >
-                              contact@moroccanskincare.com
+                              {CONTACT_EMAIL}
                             </a>
                           </li>
                           <li>
@@ -129,10 +129,10 @@ export default async function ContactPage({ params }: PageProps) {
                               {t.info.email.wholesalePrivateLabel}
                             </span>{" "}
                             <a
-                              href="mailto:contact@moroccanskincare.com"
+                              href={`mailto:${CONTACT_EMAIL}`}
                               className="text-primary hover:underline"
                             >
-                              contact@moroccanskincare.com
+                              {CONTACT_EMAIL}
                             </a>
                           </li>
                         </ul>

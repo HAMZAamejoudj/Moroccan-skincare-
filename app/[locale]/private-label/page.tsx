@@ -2,22 +2,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import {
-  ArrowRight,
-  Award,
-  BadgeCheck,
-  Box,
-  CheckCircle2,
-  Globe,
-  Package,
-  ShieldCheck,
-  Tag,
-  Truck,
-} from "lucide-react";
+import { ArrowRight, CheckCircle2, Package, UserCheck } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LeadGenModal from "@/components/LeadGenModal";
 import LocaleShell from "@/components/LocaleShell";
+import PageHeader from "@/components/PageHeader";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { Button } from "@/components/ui/button";
 import { LocaleProvider } from "@/providers/LocaleProvider";
 import { locales, isLocale, type Locale } from "@/i18n/config";
@@ -26,326 +17,155 @@ import { buildPrivateLabelMetadata } from "@/i18n/metadata";
 import JsonLd from "@/components/JsonLd";
 import { buildPageSchema } from "@/lib/schema";
 import { whatsappUrl } from "@/lib/contact";
+import { PRODUCTS_DATA, getProductContent, isPublished } from "@/lib/products-data";
 
-type PageProps = {
-  params: Promise<{ locale: string }>;
-};
-
-const whyChooseIcons = [Award, Package, Tag, Box, Globe] as const;
+type PageProps = { params: Promise<{ locale: string }> };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const { locale: localeParam } = await params;
-  if (!isLocale(localeParam)) return {};
-  return buildPrivateLabelMetadata(localeParam);
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  return buildPrivateLabelMetadata(locale);
+}
+
+const PHOTOS = [
+  "/image/prickly-pear-seed-oil-dropper-bottle.webp",
+  "/image/black-soap-argan-oil.webp",
+  "/image/rhassoul-rose-face-mask.webp",
+  "/image/organic-jojoba-oil.webp",
+];
+
+/** Split "5 Liters (Bulk) / 50 Units (OEM)" (any language) into bulk and private-label parts. */
+function splitMoq(moq: string): [string, string] {
+  const clean = moq.replace(/^(Dès|Desde|ابتداءً من)\s*/, "");
+  const parts = clean.split(/\s\/\s(?![^()]*\))/).map((s) => s.replace(/\s*\([^)]*\)/g, "").trim());
+  return parts.length > 1 ? [parts[0], parts[1]] : [parts[0], parts[0]];
 }
 
 export default async function PrivateLabelPage({ params }: PageProps) {
   const { locale: localeParam } = await params;
-
-  if (!isLocale(localeParam)) {
-    notFound();
-  }
-
+  if (!isLocale(localeParam)) notFound();
   const locale: Locale = localeParam;
   const dict = getDictionary(locale);
-  const t = dict.privateLabelPage;
+  const t = dict.privateLabelV2;
+  const names = dict.benefitsPage.items as Record<string, { name: string } | undefined>;
+  const rows = PRODUCTS_DATA.filter(isPublished).map((p) => {
+    const [bulk, pl] = splitMoq(getProductContent(p, locale).moq || p.moq);
+    return { slug: p.slug, name: names[p.slug]?.name ?? getProductContent(p, locale).title, bulk, pl };
+  });
 
   return (
     <>
       <JsonLd data={buildPageSchema(locale, "private-label", dict)} />
       <LocaleProvider locale={locale} dict={dict}>
-      <LocaleShell locale={locale}>
-        <div className="min-h-screen">
-          <LeadGenModal />
-          <Header />
-          <main>
-            <section className="relative min-h-[75vh] flex items-center bg-background pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <div className="absolute -top-[10%] -left-[5%] w-[40%] h-[40%] bg-primary/20 blur-[120px] rounded-full animate-mesh" />
-                <div
-                  className="absolute top-[20%] -right-[10%] w-[35%] h-[50%] bg-[#E8C69F]/30 blur-[100px] rounded-full animate-mesh"
-                  style={{ animationDelay: "-5s" }}
-                />
-                <div
-                  className="absolute inset-0 opacity-[0.03]"
-                  style={{
-                    backgroundImage: "url('/assets/moroccan-pattern.webp')",
-                    backgroundSize: "400px",
-                  }}
-                  aria-hidden="true"
-                />
-              </div>
-
-              <div className="container-narrow relative z-10">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                  <div>
-                    <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 mb-6">
-                      <Tag className="h-3.5 w-3.5 text-primary" />
-                      <span className="text-xs font-semibold text-primary uppercase tracking-widest">
-                        {t.hero.badge}
-                      </span>
-                    </div>
-
-                    <h1 className="text-4xl md:text-5xl lg:text-[3.25rem] font-bold text-foreground leading-[1.1] mb-6">
-                      {t.hero.title}{" "}
-                      <span className="text-primary">{t.hero.titleHighlight}</span>
-                    </h1>
-
-                    <p className="text-lg text-muted-foreground leading-relaxed mb-8 max-w-xl">
-                      {t.hero.description}
-                    </p>
-
-                    <div className="flex flex-wrap gap-2 mb-8">
-                      {t.hero.platforms.map((platform) => (
-                        <span
-                          key={platform}
-                          className="px-3 py-1 rounded-full bg-muted text-xs font-medium text-muted-foreground border border-border"
-                        >
-                          {platform}
-                        </span>
-                      ))}
-                    </div>
-
-                    <Link href={whatsappUrl} target="_blank">
-                      <Button variant="moroccan" size="lg" className="rounded-lg">
-                        {t.hero.cta}
-                        <ArrowRight className="ml-2 h-5 w-5" />
-                      </Button>
-                    </Link>
-                  </div>
-
-                  <div className="relative">
-                    <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                      <Image
-                        src="/assets/service-private-label.webp"
-                        alt={t.hero.imageAlt}
-                        width={800}
-                        height={600}
-                        className="w-full h-auto object-cover aspect-[4/3]"
-                        priority
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-br from-background/10 via-transparent to-primary/10" />
-                    </div>
-                    <div className="absolute -z-10 -bottom-6 -right-6 w-full h-full rounded-2xl bg-primary/10" />
-                  </div>
+        <LocaleShell locale={locale}>
+          <div className="min-h-screen">
+            <LeadGenModal />
+            <Header />
+            <main>
+              <PageHeader eyebrow={t.eyebrow} title={t.title} lead={t.lead} points={t.points}>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Button asChild size="lg"><Link href={`/${locale}/contact/`}>{t.cta.quote}<ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" /></Link></Button>
+                  <Button asChild size="lg" variant="outline"><a href={whatsappUrl} target="_blank" rel="noopener noreferrer"><WhatsAppIcon className="me-2 h-4 w-4" />{t.cta.whatsapp}</a></Button>
                 </div>
-              </div>
-            </section>
+              </PageHeader>
 
-            <section className="section-padding bg-white">
-              <div className="container-narrow">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+              <section className="section-padding bg-background">
+                <div className="container-narrow">
+                  <h2 className="mb-10 text-2xl font-bold text-foreground md:text-3xl">{t.processTitle}</h2>
+                  <ol className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+                    {t.process.map((s, i) => (
+                      <li key={s.title} className="border-t-2 border-primary pt-4">
+                        <span className="mb-2 block text-sm font-bold text-primary">{String(i + 1).padStart(2, "0")}</span>
+                        <h3 className="mb-1 font-semibold text-foreground">{s.title}</h3>
+                        <p className="text-sm leading-relaxed text-muted-foreground">{s.text}</p>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              </section>
+
+              <section className="section-padding border-y border-border bg-muted/50">
+                <div className="container-narrow grid gap-12 lg:grid-cols-2">
                   <div>
-                    <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-8">
-                      {t.orderInfo.title}
-                    </h2>
-
-                    <dl className="space-y-5 mb-10">
-                      {t.orderInfo.supplyInfo.map((item) => (
-                        <div key={item.label} className="border-b border-border pb-5 last:border-0">
-                          <dt className="text-sm font-semibold text-primary uppercase tracking-wide mb-1">
-                            {item.label}
-                          </dt>
-                          <dd className="text-muted-foreground leading-relaxed">{item.value}</dd>
+                    <h2 className="mb-6 text-2xl font-bold text-foreground md:text-3xl">{t.packagingTitle}</h2>
+                    <div className="grid gap-4 sm:grid-cols-2">
+                      {t.packaging.map((p) => (
+                        <div key={p.title} className="rounded-lg border border-border bg-card p-5">
+                          <Package className="mb-3 h-5 w-5 text-primary" strokeWidth={1.75} aria-hidden="true" />
+                          <h3 className="mb-1 font-semibold text-foreground">{p.title}</h3>
+                          <p className="text-sm text-muted-foreground">{p.text}</p>
                         </div>
                       ))}
-                    </dl>
-
-                    <ul className="space-y-3 mb-8">
-                      {t.orderInfo.highlights.map((item) => (
-                        <li key={item} className="flex items-start gap-3 text-muted-foreground">
-                          <CheckCircle2 className="h-5 w-5 text-primary mt-0.5 shrink-0" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
+                    </div>
                   </div>
-
-                  <div className="space-y-6">
-                    <div className="bg-muted/30 rounded-xl border border-border p-8">
-                      <div className="flex items-center gap-3 mb-4">
-                        <Truck className="h-6 w-6 text-primary" />
-                        <h3 className="text-xl font-semibold text-foreground">
-                          {t.orderInfo.shipping.title}
-                        </h3>
+                  <div className="grid grid-cols-2 gap-3 self-start">
+                    {PHOTOS.map((src) => (
+                      <div key={src} className="relative aspect-square overflow-hidden rounded-lg bg-muted">
+                        <Image src={src} alt="" fill sizes="(max-width: 1024px) 50vw, 25vw" className="object-cover" />
                       </div>
-                      <ul className="space-y-2">
-                        {t.orderInfo.shipping.items.map((item) => (
-                          <li key={item} className="flex items-start gap-2 text-muted-foreground">
-                            <span className="text-primary mt-1">•</span>
-                            {item}
+                    ))}
+                  </div>
+                </div>
+              </section>
+
+              <section className="section-padding bg-background">
+                <div className="container-narrow">
+                  <h2 className="mb-2 text-2xl font-bold text-foreground md:text-3xl">{t.moqTitle}</h2>
+                  <p className="mb-6 text-muted-foreground">{t.moqText}</p>
+                  <div className="overflow-x-auto rounded-lg border border-border">
+                    <table className="w-full min-w-[560px] text-sm">
+                      <thead className="bg-muted/60">
+                        <tr>{t.moqHead.map((h) => <th key={h} scope="col" className="px-5 py-3 text-start font-semibold text-foreground">{h}</th>)}</tr>
+                      </thead>
+                      <tbody>
+                        {rows.map((r) => (
+                          <tr key={r.slug} className="border-t border-border">
+                            <td className="px-5 py-3"><Link href={`/${locale}/products/${r.slug}/`} className="font-medium text-foreground hover:text-primary hover:underline">{r.name}</Link></td>
+                            <td className="px-5 py-3 text-muted-foreground">{r.pl}</td>
+                            <td className="px-5 py-3 text-muted-foreground">{r.bulk}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </section>
+
+              <section className="section-padding border-y border-border bg-muted/50">
+                <div className="container-narrow">
+                  <h2 className="mb-8 text-2xl font-bold text-foreground md:text-3xl">{t.responsibilityTitle}</h2>
+                  <div className="grid gap-6 md:grid-cols-2">
+                    {[{ icon: Package, items: t.weProvide }, { icon: UserCheck, items: t.youProvide }].map((col, i) => (
+                      <ul key={i} className="space-y-3 rounded-lg border border-border bg-card p-6">
+                        {col.items.map((x) => (
+                          <li key={x} className="flex gap-3 text-sm text-foreground">
+                            <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />{x}
                           </li>
                         ))}
                       </ul>
-                    </div>
-
-                    <div className="bg-muted/30 rounded-xl border border-border p-8">
-                      <div className="flex items-center gap-3 mb-4">
-                        <Box className="h-6 w-6 text-primary" />
-                        <h3 className="text-xl font-semibold text-foreground">
-                          {t.orderInfo.packaging.title}
-                        </h3>
-                      </div>
-                      <ul className="space-y-2">
-                        {t.orderInfo.packaging.items.map((item) => (
-                          <li key={item} className="flex items-start gap-2 text-muted-foreground">
-                            <span className="text-primary mt-1">•</span>
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-
-                    <div className="relative aspect-[16/10] rounded-2xl overflow-hidden shadow-lg">
-                      <Image
-                        src="/image/cosmetic-argan-oil-handmade.webp"
-                        alt={t.orderInfo.sideImageAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                        className="object-cover"
-                      />
-                    </div>
+                    ))}
                   </div>
                 </div>
-              </div>
-            </section>
+              </section>
 
-            <section className="section-padding bg-muted/30">
-              <div className="container-narrow">
-                <div className="text-center max-w-2xl mx-auto mb-16">
-                  <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                    {t.whyChoose.title}
-                  </h2>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                  {t.whyChoose.items.map((item, index) => {
-                    const Icon = whyChooseIcons[index];
-                    return (
-                      <div
-                        key={item.title}
-                        className="bg-card rounded-xl border border-border p-8 hover:border-primary/50 hover:shadow-lg transition-all duration-300"
-                      >
-                        <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary/10 text-primary mb-6">
-                          <Icon className="h-7 w-7" strokeWidth={1.5} />
-                        </div>
-                        <h3 className="text-xl font-semibold text-foreground mb-4">{item.title}</h3>
-                        <ul className="space-y-3">
-                          {item.points.map((point) => (
-                            <li
-                              key={point}
-                              className="flex items-start gap-2 text-sm text-muted-foreground"
-                            >
-                              <CheckCircle2 className="h-4 w-4 text-primary mt-0.5 shrink-0" />
-                              {point}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-white">
-              <div className="container-narrow">
-                <div className="text-center max-w-2xl mx-auto mb-16">
-                  <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                    {t.howToOrder.title}
-                  </h2>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 mb-12">
-                  {t.howToOrder.steps.map((item) => (
-                    <div
-                      key={item.step}
-                      className="relative bg-muted/30 rounded-xl border border-border p-8 text-center"
-                    >
-                      <span className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-primary text-primary-foreground font-bold text-lg mb-4">
-                        {item.step}
-                      </span>
-                      <h3 className="text-lg font-semibold text-foreground mb-3">{item.title}</h3>
-                      <p className="text-sm text-muted-foreground leading-relaxed">
-                        {item.description}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="text-center">
-                  <Link href={whatsappUrl} target="_blank">
-                    <Button variant="moroccan" size="xl" className="rounded-lg">
-                      {t.howToOrder.cta}
-                      <ArrowRight className="ml-2 h-5 w-5" />
-                    </Button>
-                  </Link>
-                </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-muted/30">
-              <div className="container-narrow">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-                  <div>
-                    <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                      {t.certifications.title}
-                    </h2>
-                    <p className="text-muted-foreground text-lg mb-8">{t.certifications.intro}</p>
-
-                    <div className="grid sm:grid-cols-2 gap-4 mb-8">
-                      {t.certifications.items.map((cert) => (
-                        <div
-                          key={cert.title}
-                          className="bg-card rounded-xl border border-border p-6"
-                        >
-                          <div className="flex items-start gap-3">
-                            <BadgeCheck className="h-6 w-6 text-primary shrink-0 mt-0.5" />
-                            <div>
-                              <h3 className="font-semibold text-foreground mb-1">{cert.title}</h3>
-                              <p className="text-sm text-muted-foreground">{cert.description}</p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-
-                    <p className="text-muted-foreground leading-relaxed">
-                      {t.certifications.closing}
-                    </p>
+              <section className="py-14">
+                <div className="container-narrow flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+                  <div className="max-w-2xl">
+                    <h2 className="mb-2 text-2xl font-bold text-foreground">{t.cta.title}</h2>
+                    <p className="text-muted-foreground">{t.cta.text}</p>
                   </div>
-
-                  <div className="relative">
-                    <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
-                      <Image
-                        src="/image/organic-argan-oil-bulk-drums.webp"
-                        alt={t.certifications.imageAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                        className="object-cover"
-                      />
-                    </div>
-                    <div className="absolute -bottom-4 -right-4 md:-right-8 bg-card border border-border rounded-xl px-5 py-4 shadow-lg">
-                      <div className="flex items-center gap-2">
-                        <ShieldCheck className="h-5 w-5 text-primary" />
-                        <p className="text-sm font-semibold text-foreground">
-                          {t.certifications.badge}
-                        </p>
-                      </div>
-                    </div>
-                  </div>
+                  <Button asChild size="lg"><Link href={`/${locale}/contact/`}>{t.cta.quote}<ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" /></Link></Button>
                 </div>
-              </div>
-            </section>
-          </main>
-          <Footer />
-        </div>
-      </LocaleShell>
-    </LocaleProvider>
+              </section>
+            </main>
+            <Footer />
+          </div>
+        </LocaleShell>
+      </LocaleProvider>
     </>
   );
 }

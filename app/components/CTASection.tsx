@@ -4,23 +4,23 @@ import Link from "next/link";
 import { useDictionary } from "@/providers/LocaleProvider";
 import ContactForm from "@/components/ContactForm";
 import { Mail, Phone, MapPin, CheckCircle2 } from "lucide-react";
-import { phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
+import { CONTACT_EMAIL, phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { Button } from "@/components/ui/button";
 
 const CTASection = () => {
   const t = useDictionary();
-  const cta = t.ctaSection as any;
+  const cta = t.ctaSection;
 
   if (!cta) return null;
 
   return (
-    <section id="contact-form" className="section-padding bg-gradient-to-b from-white via-[#FAF9F6] to-white border-t border-border/60">
+    <section id="contact-form" className="section-padding bg-muted/50 border-t border-border/60">
       <div className="container-narrow">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: CTA Info */}
-          <div className="lg:col-span-5">
-            <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold text-primary bg-primary/10 tracking-widest uppercase mb-4">
+          <div className="lg:col-span-5 min-w-0">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-widest text-primary">
               {cta.badge || "Get Started"}
             </span>
 
@@ -49,7 +49,7 @@ const CTASection = () => {
                 </div>
                 <div>
                   <strong className="block text-xs font-bold uppercase tracking-wider text-primary mb-0.5">
-                    Call or WhatsApp
+                    {t.contactPage.info.phone.title}
                   </strong>
                   <a href={phoneTel} dir="ltr" className="text-foreground font-semibold hover:text-primary transition-colors text-sm sm:text-base inline-block">
                     {phoneDisplay}
@@ -63,10 +63,10 @@ const CTASection = () => {
                 </div>
                 <div>
                   <strong className="block text-xs font-bold uppercase tracking-wider text-primary mb-0.5">
-                    Wholesale Email Inquiries
+                    {t.contactPage.info.email.wholesalePrivateLabel}
                   </strong>
-                  <a href="mailto:contact@moroccanskincare.com" className="text-foreground font-semibold hover:text-primary transition-colors text-sm sm:text-base">
-                    contact@moroccanskincare.com
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="text-foreground font-semibold hover:text-primary transition-colors text-sm sm:text-base break-all">
+                    {CONTACT_EMAIL}
                   </a>
                 </div>
               </div>
@@ -77,10 +77,10 @@ const CTASection = () => {
                 </div>
                 <div>
                   <strong className="block text-xs font-bold uppercase tracking-wider text-primary mb-0.5">
-                    Manufacturing & Export Facility
+                    {t.contactPage.info.address.title}
                   </strong>
                   <span className="text-muted-foreground text-xs sm:text-sm leading-relaxed block">
-                    Lot 377 N° 3/6 Sidi Ghanem, Zone Industrielle, Marrakesh, Morocco
+                    {t.contactPage.info.address.lines.slice(1).join(", ")}
                   </span>
                 </div>
               </div>
@@ -96,7 +96,7 @@ const CTASection = () => {
           </div>
 
           {/* Right Column: Contact Form */}
-          <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-10 border border-border/90 shadow-lg relative overflow-hidden">
+          <div className="lg:col-span-7 min-w-0 bg-white rounded-3xl p-6 sm:p-10 border border-border/90 shadow-lg relative overflow-hidden">
             <div className="absolute top-0 right-0 w-40 h-40 bg-primary/5 rounded-full -mr-16 -mt-16 pointer-events-none" />
             <ContactForm />
           </div>

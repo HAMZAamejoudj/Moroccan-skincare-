@@ -1,0 +1,984 @@
+{
+  "metadata": {
+    "title": "Cosmética Marroquí al por Mayor | Proveedor B2B Natural",
+    "description": "Proveedor mayorista de cosmética natural marroquí para marcas y spas: aceite de argán, jabón beldi, aceite de chumbera, ghassoul y marca propia.",
+    "siteName": "Moroccan Skin Care",
+    "keywords": [
+      "cosmética marroquí al por mayor",
+      "proveedor de aceite de argán a granel",
+      "jabón negro marroquí mayorista",
+      "arcilla ghassoul a granel",
+      "aceite de semilla de chumbera a granel",
+      "polvo de nila marroquí",
+      "aker fassi proveedor",
+      "cosmética marca propia Marruecos",
+      "fabricante cosmética OEM Marruecos",
+      "ingredientes cosméticos naturales de Marruecos"
+    ]
+  },
+  "header": {
+    "nav": {
+      "home": "Inicio",
+      "products": "Productos",
+      "benefits": "Beneficios",
+      "privateLabel": "Marca propia",
+      "about": "Quiénes somos",
+      "blog": "Blog",
+      "contact": "Contacto"
+    },
+    "whatsapp": "Hablar por WhatsApp"
+  },
+  "traditions": {
+    "title": "El corazón de las tradiciones cosméticas de Marruecos",
+    "paragraphs": [
+      "Marruecos tiene una larga historia de rituales de belleza naturales. Desde los arganales de la región de Souss-Massa hasta la arcilla mineral del Atlas, la cosmética marroquí se basa en ingredientes sencillos y eficaces.",
+      "El hammam es el mejor ejemplo de esta tradición. Un ritual típico combina jabón negro para limpiar, guante kessa para exfoliar, arcilla ghassoul para purificar, agua de rosas para refrescar y aceite de argán para nutrir. Este ritual completo inspira hoy a consumidores y marcas de todo el mundo.",
+      "En Moroccan Skin Care honramos este patrimonio con productos que reflejan autenticidad y calidad. Nos centramos en ingredientes con una fuerte identidad marroquí que funcionan tanto en rutinas tradicionales como en formulaciones modernas.",
+      "Nuestro abastecimiento prioriza la trazabilidad, las relaciones responsables y la cooperación a largo plazo con productores de confianza. Elegir nuestros productos es elegir una historia de tradición, naturaleza y oficio artesanal."
+    ],
+    "imageAlt": "Aceite de argán cosmético artesanal e ingredientes naturales marroquíes"
+  },
+  "featuredProducts": {
+    "categories": {
+      "all": "Todos los productos",
+      "oils": "Aceites botánicos",
+      "hammam": "Hammam y limpiadores",
+      "powders": "Polvos botánicos y arcillas"
+    },
+    "labels": {
+      "benefits": "Beneficios:",
+      "bestFor": "Uso:",
+      "howToUse": "Aplicación:",
+      "moq": "MOQ:",
+      "formats": "Formatos:"
+    }
+  },
+  "whyUs": {
+    "badge": "Por qué elegirnos",
+    "title": "¿Por qué elegir Moroccan Skin Care?",
+    "description1": "Elegir el proveedor adecuado influye en la calidad del producto, la satisfacción del cliente y la reputación de su marca. En Moroccan Skin Care nos centramos en un abastecimiento auténtico, una comunicación profesional y soluciones flexibles para compradores minoristas y mayoristas.",
+    "intro": "Las empresas trabajan con nosotros porque ofrecemos:",
+    "features": [
+      "Productos de belleza marroquíes auténticos",
+      "Suministro mayorista y a granel",
+      "Opciones de marca propia",
+      "Ingredientes cosméticos naturales",
+      "Soluciones preparadas para la exportación",
+      "Asesoramiento en la selección de productos",
+      "Opciones de envase flexibles",
+      "Experiencia en cosmética marroquí",
+      "Productos adaptados a spas, tiendas y marcas"
+    ],
+    "description2": "Cada empresa es diferente. Algunos clientes necesitan cantidades pequeñas para probar el mercado; otros, pedidos a granel, envases con su marca o apoyo en la exportación. Nuestro servicio se adapta a cada proyecto."
+  },
+  "productsPage": {
+    "metadata": {
+      "title": "Productos Cosméticos Marroquíes | Aceites y Jabones a Granel",
+      "description": "Ingredientes cosméticos marroquíes al por mayor: aceite de argán prensado en frío, aceite de chumbera, jabón negro beldi, ghassoul y polvo de nila.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "productos cosméticos marroquíes",
+        "aceite de argán",
+        "arcilla ghassoul",
+        "jabón negro marroquí",
+        "agua de rosas al por mayor",
+        "polvos de belleza marroquíes"
+      ]
+    },
+    "hero": {
+      "badge": "Nuestros productos",
+      "title": "Cosmética natural",
+      "titleHighlight": "auténtica de Marruecos",
+      "description": "Descubra nuestra colección de productos de belleza marroquíes: desde el aceite de argán y el jabón negro tradicional hasta la arcilla ghassoul y los polvos botánicos del patrimonio marroquí.",
+      "imageAlt": "Colección de productos cosméticos marroquíes artesanales"
+    },
+    "highlights": [
+      {
+        "title": "Origen marroquí trazable",
+        "description": "Origen marroquí indicado en cada lote"
+      },
+      {
+        "title": "Calidad documentada",
+        "description": "COA y FDS por lote; certificados bajo petición"
+      },
+      {
+        "title": "Listo para mayoristas",
+        "description": "Granel y marca propia desde 5 L / 50 unidades"
+      }
+    ],
+    "catalog": {
+      "title": "Explore nuestra colección",
+      "description": "Filtre por categoría para encontrar el producto marroquí adecuado para su proyecto."
+    },
+    "categories": {
+      "all": "Todos",
+      "oils": "Aceites",
+      "soapsCleansers": "Jabones y limpiadores",
+      "watersToners": "Aguas y tónicos",
+      "claysMasks": "Arcillas y mascarillas",
+      "powders": "Polvos",
+      "accessories": "Accesorios de hammam"
+    },
+    "labels": {
+      "benefits": "Beneficios:",
+      "bestFor": "Ideal para:",
+      "howToUse": "Modo de uso:"
+    },
+    "cta": {
+      "title": "¿Necesita granel o marca propia?",
+      "description": "El pedido mínimo varía según el producto. Personalización, envío internacional y documentación por lote.",
+      "privateLabel": "Soluciones de marca propia",
+      "requestQuote": "Solicitar presupuesto",
+      "imageAlt": "Ingredientes naturales marroquíes para venta mayorista y marca propia"
+    }
+  },
+  "privateLabelPage": {
+    "hero": {
+      "title": "Cosmética marroquí de marca propia y",
+      "titleHighlight": "marca blanca"
+    },
+    "metadata": {
+      "title": "Cosmética Marroquí de Marca Propia | OEM desde Marruecos",
+      "description": "Lance aceite de argán, jabón negro, ghassoul y agua de rosas con su marca: opciones de envase, pedido mínimo por producto, proceso y documentos.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "cosmética marroquí marca propia",
+        "aceite de argán marca propia",
+        "jabón negro marca blanca"
+      ]
+    }
+  },
+  "blogPage": {
+    "hero": {
+      "title": "Cosmética natural marroquí:",
+      "titleHighlight": "tradición, beneficios y consejos"
+    },
+    "metadata": {
+      "title": "Guías de Cosmética Marroquí | Rituales e Información B2B",
+      "description": "Guías sobre tradiciones de belleza marroquíes, aceites prensados en frío, rituales de hammam, formulación cosmética y compra B2B.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "blog cosmética marroquí",
+        "beneficios del aceite de argán",
+        "cómo usar arcilla ghassoul",
+        "ritual de belleza marroquí",
+        "jabón negro hammam"
+      ]
+    }
+  },
+  "aboutPage": {
+    "hero": {
+      "title": "Moroccan Skin Care:"
+    },
+    "metadata": {
+      "title": "Quiénes Somos | Moroccan Skin Care, Proveedor Marroquí",
+      "description": "Quiénes somos, de dónde proceden nuestros ingredientes marroquíes y cómo suministramos a clientes de granel, marca propia y spas desde Marrakech.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "proveedor cosmética marroquí",
+        "exportador ingredientes marroquíes",
+        "proveedor aceite de argán Marrakech"
+      ]
+    }
+  },
+  "contactPage": {
+    "metadata": {
+      "title": "Contacto Moroccan Skin Care | Pedidos Mayoristas y Exportación",
+      "description": "Contacte con nuestro equipo de exportación para presupuestos mayoristas, marca propia, documentación COA y envíos internacionales.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "contacto cosmética marroquí",
+        "consulta mayorista Marruecos",
+        "contacto marca propia",
+        "proveedor cosmética B2B"
+      ]
+    },
+    "hero": {
+      "badge": "Contacto",
+      "title": "Contacte con Moroccan Skin Care",
+      "description": "¿Tiene preguntas o quiere empezar un proyecto? Tanto si es cliente particular, comprador mayorista o socio de marca propia, estamos para ayudarle. Escríbanos por cualquiera de estos canales."
+    },
+    "info": {
+      "title": "Datos de contacto",
+      "email": {
+        "title": "Correo electrónico",
+        "customerSupport": "Atención al cliente:",
+        "wholesalePrivateLabel": "Mayorista y marca propia:"
+      },
+      "phone": {
+        "title": "Teléfono / WhatsApp",
+        "whatsapp": "Escribir por WhatsApp"
+      },
+      "address": {
+        "title": "Dirección",
+        "lines": [
+          "Moroccan Skincare HQ",
+          "Lot 377 N° 3/6 Sidi Ghanem",
+          "Zone industriel, 40110",
+          "Marrakech, Marruecos"
+        ]
+      },
+      "hours": {
+        "title": "Horario",
+        "items": [
+          "Lunes – viernes: 9:00 – 18:00 (GMT+1)",
+          "Sábado: 10:00 – 14:00",
+          "Domingo: cerrado"
+        ]
+      }
+    },
+    "form": {
+      "title": "Formulario de contacto",
+      "description": "Rellene el formulario y le responderemos lo antes posible:",
+      "name": "Nombre",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "phoneOptional": "(opcional)",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "placeholders": {
+        "name": "Su nombre completo",
+        "email": "usted@empresa.com",
+        "phone": "+34 6XX XXX XXX",
+        "message": "Cuéntenos cómo podemos ayudarle..."
+      },
+      "subjects": [
+        {
+          "value": "general",
+          "label": "Consulta general"
+        },
+        {
+          "value": "product",
+          "label": "Información de producto"
+        },
+        {
+          "value": "wholesale",
+          "label": "Venta mayorista"
+        },
+        {
+          "value": "privateLabel",
+          "label": "Marca propia"
+        }
+      ],
+      "submit": "Enviar mensaje",
+      "toastSuccess": "Abriendo su cliente de correo...",
+      "toastDescription": "Le responderemos lo antes posible."
+    },
+    "wholesale": {
+      "title": "Consultas mayoristas y de marca propia",
+      "intro": "Para pedidos a granel o de marca propia:",
+      "points": [
+        "Pedido mínimo: 5 L / 50 unidades",
+        "Personalización con su marca",
+        "Envío internacional por FedEx o carga"
+      ],
+      "requestQuote": "Solicitar presupuesto",
+      "directTitle": "¿Prefiere hablar directamente?",
+      "directDescription": "Nuestro equipo B2B está disponible por WhatsApp para precios mayoristas, pedidos mínimos y proyectos de marca propia.",
+      "whatsapp": "Escribir por WhatsApp"
+    },
+    "social": {
+      "title": "Redes sociales",
+      "description": "Síganos para novedades y consejos:",
+      "channels": [
+        {
+          "name": "Instagram",
+          "handle": "@moroccanorganic"
+        },
+        {
+          "name": "Facebook",
+          "handle": "Moroccan Organica Official"
+        },
+        {
+          "name": "TikTok Shop",
+          "handle": "@moroccanorganica"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "about": "Fabricante y proveedor mayorista de cosmética natural marroquí para granel, marca propia y exportación.",
+    "quickLinks": "Enlaces rápidos",
+    "shippingPartners": "Transportistas",
+    "paymentMethods": "Métodos de pago",
+    "contactUs": "Contacto",
+    "copyright": "© 2026 Organica Group. Todos los derechos reservados.",
+    "logoAlt": "Moroccan Skin Care - fabricante y proveedor mayorista de cosmética natural",
+    "links": {
+      "home": "Inicio",
+      "benefits": "Beneficios de los ingredientes",
+      "privateLabel": "Marca propia y OEM",
+      "about": "Nuestra historia",
+      "blog": "Guías y blog",
+      "products": "Catálogo mayorista",
+      "whyUs": "Por qué elegirnos",
+      "contact": "Contacto y presupuesto"
+    },
+    "whatsappCta": "Atención mayorista por WhatsApp",
+    "shippingNote": "Transporte aéreo y marítimo con mensajería exprés o transitario, según cada envío.",
+    "paymentNote": "Las condiciones y medios de pago se confirman por escrito en cada presupuesto."
+  },
+  "faqSection": {
+    "badge": "Respuestas para compradores B2B",
+    "title": "Preguntas frecuentes para su empresa",
+    "subtitle": "Lo esencial sobre pedidos mayoristas, marca propia, envíos y documentación de exportación.",
+    "items": [
+      {
+        "q": "¿Cuáles son los pedidos mínimos (MOQ) para venta mayorista y marca propia?",
+        "a": "Los pedidos mínimos varían según el producto. Para aceites y materias primas a granel suelen empezar en 5 litros o kilos (500 ml para el aceite de chumbera). Para productos envasados con su marca, los mínimos empiezan en torno a 30–50 unidades por referencia. Consulte cada ficha de producto para el detalle."
+      },
+      {
+        "q": "¿Puedo pedir muestras antes de un pedido grande?",
+        "a": "Sí. Recomendamos probar nuestros productos antes de un pedido comercial. Preparamos kits de muestras de los productos principales y los enviamos por mensajería exprés; los plazos y el coste dependen del destino."
+      },
+      {
+        "q": "¿Qué documentación de calidad y exportación proporcionan?",
+        "a": "Cada envío puede acompañarse de certificado de análisis (COA), ficha de datos de seguridad (FDS/MSDS), certificado de origen y, cuando el producto lo requiere, certificado fitosanitario. Indíquenos su país de destino para preparar los documentos adecuados."
+      },
+      {
+        "q": "¿Cómo funciona el proceso de marca propia (OEM)?",
+        "a": "1) Elija productos y formatos; 2) seleccione el envase (frascos cuentagotas, tarros, tubos, pulverizadores); 3) envíenos su diseño de etiqueta; 4) producción y control del lote; 5) envío a su almacén. El registro en el mercado de destino (por ejemplo, CPNP en la UE) corresponde al titular de la marca, y le facilitamos la documentación técnica."
+      },
+      {
+        "q": "¿Cuánto tarda el envío internacional?",
+        "a": "Para muestras y pedidos urgentes trabajamos con mensajería exprés (DHL, FedEx); los plazos habituales son de unos días laborables según el destino. Para volúmenes mayores ofrecemos carga aérea o marítima (FCL/LCL)."
+      },
+      {
+        "q": "¿Qué formas de pago aceptan?",
+        "a": "Transferencia bancaria internacional y otros medios indicados en el pie de página. Las condiciones se confirman en cada presupuesto."
+      }
+    ]
+  },
+  "ctaSection": {
+    "badge": "¿Listo para hacer crecer su marca?",
+    "title": "¿Empezamos su pedido mayorista o su marca propia?",
+    "description": "Trabaje directamente con un proveedor marroquí. Precios mayoristas competitivos, opciones de personalización y muestras antes de su pedido.",
+    "buttonText": "Solicitar catálogo y presupuesto",
+    "whatsappText": "Hablar con exportación por WhatsApp",
+    "guarantee": "✓ Respuesta rápida • Muestras disponibles bajo petición"
+  },
+  "leadGenModal": {
+    "title": "Cosmética marroquí al por mayor",
+    "subtitle": "Fabricante • Mayorista • Exportador",
+    "features": [
+      "Aceites puros de argán y chumbera",
+      "Materias primas a granel y producto terminado",
+      "Soluciones completas de marca propia (OEM)",
+      "Exportación internacional con documentación de calidad"
+    ],
+    "cta": "Pedir muestras por WhatsApp"
+  },
+  "benefitsPage": {
+    "metadata": {
+      "title": "Beneficios de los Ingredientes Marroquíes | Usos y Evidencia",
+      "description": "Qué hacen el aceite de argán, el ghassoul, el jabón negro, el agua de rosas, la nila y otros ingredientes marroquíes, cómo usarlos y qué dice la evidencia.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "beneficios aceite de argán",
+        "beneficios arcilla ghassoul",
+        "jabón negro marroquí beneficios",
+        "agua de rosas beneficios",
+        "polvo de nila usos"
+      ]
+    },
+    "hero": {
+      "badge": "Guía de ingredientes",
+      "title": "Ingredientes de la cosmética marroquí:",
+      "titleHighlight": "beneficios, usos y evidencia",
+      "description": "Una guía práctica y honesta de los doce ingredientes marroquíes que suministramos: qué son, qué aportan a la piel y al cabello, cómo se usan tradicionalmente y qué solidez tiene la evidencia."
+    },
+    "intro": "Los rituales de belleza marroquíes se basan en una lista corta de ingredientes: aceites, una arcilla, un jabón, un agua floral y algunos polvos vegetales. Cada uno tiene un papel claro. Primero los agrupamos por necesidad de la piel y el cabello y después los explicamos uno a uno. Las declaraciones son cosméticas: estos ingredientes cuidan el aspecto y el confort de la piel y el cabello; no tratan enfermedades.",
+    "needsTitle": "Elija según la necesidad de piel y cabello",
+    "needs": [
+      {
+        "need": "Piel seca o tirante",
+        "slugs": [
+          "organic-argan-oil",
+          "prickly-pear-seed-oil",
+          "moroccan-rose-water"
+        ],
+        "tip": "Aplique unas gotas de aceite sobre la piel aún húmeda de agua de rosas."
+      },
+      {
+        "need": "Piel grasa o mixta",
+        "slugs": [
+          "moroccan-ghassoul-clay",
+          "organic-jojoba-oil",
+          "moroccan-rose-water"
+        ],
+        "tip": "Ghassoul una o dos veces por semana; jojoba como aceite facial ligero."
+      },
+      {
+        "need": "Tez apagada",
+        "slugs": [
+          "blue-nila-powder",
+          "aker-fassi-powder",
+          "moroccan-ghassoul-clay"
+        ],
+        "tip": "Una mascarilla semanal de arcilla o polvos mezclada con agua de rosas."
+      },
+      {
+        "need": "Piel corporal áspera / ritual de hammam",
+        "slugs": [
+          "moroccan-black-soap",
+          "kessa-exfoliating-glove",
+          "tbrima-powder"
+        ],
+        "tip": "Primero jabón negro, luego kessa, luego mascarilla de ghassoul y aceite de argán."
+      },
+      {
+        "need": "Cabello y cuero cabelludo",
+        "slugs": [
+          "sidr-powder",
+          "moroccan-ghassoul-clay",
+          "organic-argan-oil"
+        ],
+        "tip": "Lave con sidr o ghassoul y termine con una gota de argán en las puntas."
+      },
+      {
+        "need": "Rutinas para pieles maduras",
+        "slugs": [
+          "prickly-pear-seed-oil",
+          "organic-argan-oil",
+          "organic-jojoba-oil"
+        ],
+        "tip": "Ritual de noche: 2–3 gotas en rostro y cuello."
+      }
+    ],
+    "labels": {
+      "whatItIs": "Qué es",
+      "keyBenefits": "Beneficios clave",
+      "bestFor": "Ideal para",
+      "traditional": "Uso tradicional marroquí",
+      "evidence": "Qué dice la evidencia",
+      "caution": "Precauciones",
+      "viewProduct": "Especificaciones mayoristas",
+      "readGuide": "Leer la guía",
+      "ingredientsTitle": "Ingrediente a ingrediente",
+      "faqTitle": "Preguntas frecuentes",
+      "ctaTitle": "¿Necesita estos ingredientes a granel o con su marca?",
+      "ctaText": "Solicite fichas técnicas, COA y pedidos mínimos de cualquier ingrediente.",
+      "ctaButton": "Solicitar presupuesto"
+    },
+    "items": {
+      "organic-argan-oil": {
+        "name": "Aceite de argán cosmético",
+        "whatItIs": "Aceite prensado en frío a partir de almendras sin tostar del argán (Argania spinosa), endémico del suroeste de Marruecos.",
+        "benefits": [
+          "Ayuda a reponer los lípidos de la piel y reduce la sequedad",
+          "Aporta suavidad y brillo al cabello",
+          "Su vitamina E natural protege el aceite de la oxidación"
+        ],
+        "bestFor": "Piel seca, piel madura, puntas secas, cuidado corporal",
+        "traditional": "Se aplica en piel, cabello y uñas, y después del hammam para nutrir la piel.",
+        "evidence": "Su composición (ácidos oleico y linoleico, tocoferoles, esteroles) está bien documentada; pequeños estudios clínicos han descrito mejoras en la hidratación y la elasticidad, pero faltan ensayos amplios.",
+        "caution": "Hacer una prueba en caso de alergia a frutos secos."
+      },
+      "food-grade-argan-oil": {
+        "name": "Aceite de argán alimentario",
+        "whatItIs": "Aceite de argán prensado con almendras tostadas, usado como aceite de acabado.",
+        "benefits": [
+          "Sabor tostado a avellana",
+          "Rico en ácidos grasos insaturados y vitamina E",
+          "Ingrediente clave del amlou"
+        ],
+        "bestFor": "Tiendas gourmet, restauración, estuches de regalo",
+        "traditional": "Sobre cuscús, ensaladas y pan, o mezclado con almendras y miel en el amlou.",
+        "evidence": "Su composición nutricional está bien documentada. Las declaraciones de salud en el etiquetado están reguladas.",
+        "caution": "No para freír; precaución en caso de alergia a frutos secos."
+      },
+      "prickly-pear-seed-oil": {
+        "name": "Aceite de semilla de chumbera",
+        "whatItIs": "Aceite escaso prensado en frío de las semillas del fruto de la Opuntia ficus-indica.",
+        "benefits": [
+          "Textura seca y absorción rápida",
+          "Rico en ácido linoleico",
+          "Naturalmente rico en tocoferoles"
+        ],
+        "bestFor": "Aceites y sérums faciales, pieles maduras o secas, contorno de ojos",
+        "traditional": "Uso cosmético más reciente, hoy producto estrella de la región de Sidi Ifni.",
+        "evidence": "Su composición está bien documentada; los datos clínicos siguen siendo limitados.",
+        "caution": "Revise el COA: el «aceite de cactus» barato suele ser un macerado."
+      },
+      "organic-jojoba-oil": {
+        "name": "Aceite de jojoba",
+        "whatItIs": "Cera líquida de ésteres de cera prensada de las semillas de Simmondsia chinensis.",
+        "benefits": [
+          "Tacto ligero y no graso",
+          "Muy estable frente a la oxidación",
+          "Desmaquilla con suavidad"
+        ],
+        "bestFor": "Pieles mixtas, bálsamos limpiadores, aceite portador, cuero cabelludo",
+        "traditional": "No es un ingrediente tradicional marroquí; se usa en formulación moderna junto al argán.",
+        "evidence": "Su estructura y su estabilidad están bien documentadas; en general se tolera bien.",
+        "caution": "Se solidifica por debajo de unos 10 °C; es normal."
+      },
+      "moroccan-black-soap": {
+        "name": "Jabón negro beldi",
+        "whatItIs": "Jabón blando de potasio elaborado con aceite y pulpa de oliva.",
+        "benefits": [
+          "Limpia la piel a fondo",
+          "Suaviza la piel antes de exfoliar",
+          "Deja el cuerpo liso tras la kessa"
+        ],
+        "bestFor": "Exfoliación corporal, spas, kits de hammam",
+        "traditional": "Primer paso del hammam marroquí, sobre la piel calentada por el vapor.",
+        "evidence": "Actúa como cualquier jabón verdadero; la exfoliación es mecánica, con el guante kessa.",
+        "caution": "Evitar ojos y piel irritada; exfoliar como máximo una o dos veces por semana."
+      },
+      "kessa-exfoliating-glove": {
+        "name": "Guante kessa",
+        "whatItIs": "Manopla de tejido crepé áspero para exfoliar el cuerpo.",
+        "benefits": [
+          "Retirada visible de piel muerta",
+          "Textura de piel más lisa",
+          "Lavable y reutilizable"
+        ],
+        "bestFor": "Rituales de hammam, exfoliación semanal",
+        "traditional": "Se usa después del jabón negro en todos los hammams marroquíes.",
+        "evidence": "La exfoliación mecánica es un proceso cosmético conocido; la frecuencia debe adaptarse a la piel.",
+        "caution": "No en el rostro ni en piel dañada."
+      },
+      "moroccan-ghassoul-clay": {
+        "name": "Arcilla ghassoul (rhassoul)",
+        "whatItIs": "Arcilla de estevensita rica en magnesio extraída en el Atlas medio.",
+        "benefits": [
+          "Absorbe el exceso de sebo y las impurezas",
+          "Limpia piel y cabello sin jabón",
+          "Se aclara con facilidad"
+        ],
+        "bestFor": "Piel grasa o mixta, cuero cabelludo, mascarillas corporales",
+        "traditional": "Se usa desde hace siglos para lavar cabello y cuerpo y como mascarilla final del hammam.",
+        "evidence": "Su composición mineral y su capacidad de absorción están bien documentadas; sus efectos son sobre todo cosméticos (limpieza, matificación).",
+        "caution": "No dejar secar por completo en el rostro; no inhalar el polvo."
+      },
+      "moroccan-rose-water": {
+        "name": "Agua de rosas (Rosa damascena)",
+        "whatItIs": "Agua aromática obtenida al destilar al vapor pétalos de rosa de Damasco.",
+        "benefits": [
+          "Tónico suave y refrescante",
+          "Aroma natural agradable",
+          "Líquido ideal para mascarillas de arcilla"
+        ],
+        "bestFor": "Todo tipo de piel, piel sensible, preparación de mascarillas",
+        "traditional": "Se usa a diario como tónico y perfume; la cosecha de rosas de Kelaat M'Gouna se celebra cada primavera.",
+        "evidence": "El hidrolato de rosa se usa ampliamente y suele tolerarse bien; la evidencia de efectos específicos es limitada.",
+        "caution": "Elija un destilado auténtico, no agua perfumada."
+      },
+      "blue-nila-powder": {
+        "name": "Polvo de nila azul",
+        "whatItIs": "Polvo azul intenso tradicional obtenido de plantas productoras de índigo.",
+        "benefits": [
+          "Aspecto más fresco en mascarillas",
+          "Colorea jabones y exfoliantes",
+          "Gran valor ritual"
+        ],
+        "bestFor": "Mascarillas, exfoliantes de hammam, coloración de jabones",
+        "traditional": "Se mezcla con jabón negro o yogur en el sur de Marruecos, sobre todo antes de las bodas.",
+        "evidence": "Conocimiento sobre todo tradicional; pocos datos clínicos. No es un agente aclarante.",
+        "caution": "Hacer una prueba; comprobar su situación como colorante en su mercado."
+      },
+      "aker-fassi-powder": {
+        "name": "Aker fassi",
+        "whatItIs": "Polvo rojo de pétalos de amapola y cáscara de granada originario de Fez.",
+        "benefits": [
+          "Tono rosado natural para labios y mejillas",
+          "Color para mascarillas de luminosidad",
+          "Polifenoles vegetales"
+        ],
+        "bestFor": "Tintes naturales, estuches de patrimonio, mascarillas",
+        "traditional": "Se vende en pequeños tarros de barro y se aplica con la yema del dedo humedecida.",
+        "evidence": "Uso tradicional; pigmentos y polifenoles documentados, sin datos clínicos sobre la piel.",
+        "caution": "El uso como colorante labial debe validarlo un evaluador de seguridad."
+      },
+      "tbrima-powder": {
+        "name": "Tbrima (hierbas de hammam)",
+        "whatItIs": "Mezcla tradicional de hierbas aromáticas y flores secas.",
+        "benefits": [
+          "Exfoliación vegetal suave",
+          "Aroma herbáceo natural",
+          "Completa el paso del jabón negro"
+        ],
+        "bestFor": "Rituales de hammam, paquetes nupciales, exfoliantes corporales",
+        "traditional": "Se usa en el hammam, sobre todo antes de la boda, para perfumar y alisar la piel.",
+        "evidence": "Uso tradicional; los efectos dependen de la receta, que varía según el lote.",
+        "caution": "Revise la composición (alérgenos, henna)."
+      },
+      "sidr-powder": {
+        "name": "Polvo de hoja de sidr",
+        "whatItIs": "Hojas de azufaifo (Ziziphus spina-christi) en polvo, ricas en saponinas naturales.",
+        "benefits": [
+          "Lavado capilar suave con espuma natural",
+          "Cabello suave y brillante",
+          "No tiñe el cabello"
+        ],
+        "bestFor": "Cuidado capilar natural, champús en polvo, mascarillas",
+        "traditional": "Se usa en el norte de África y Oriente Medio para lavar cabello y cuerpo.",
+        "evidence": "Sus saponinas explican el efecto limpiador; otras declaraciones no están demostradas.",
+        "caution": "Evitar los ojos; consultar a un médico en caso de caída del cabello o problemas del cuero cabelludo."
+      }
+    },
+    "faq": [
+      {
+        "q": "¿Cuál es el ingrediente marroquí más versátil?",
+        "a": "El aceite de argán cosmético: rostro, cuerpo, cabello y uñas, apto para la mayoría de pieles y fácil de formular."
+      },
+      {
+        "q": "¿Qué ingrediente marroquí conviene a la piel grasa?",
+        "a": "La arcilla ghassoul como mascarilla semanal absorbe el exceso de sebo. El aceite de jojoba es un aceite facial cómodo para pieles mixtas."
+      },
+      {
+        "q": "¿Cuál es el orden del ritual de hammam?",
+        "a": "Vapor, jabón negro 5–10 minutos, aclarado, exfoliación con kessa, mascarilla de ghassoul, aclarado y, por último, agua de rosas y aceite de argán."
+      },
+      {
+        "q": "¿La nila o la tbrima aclaran la piel?",
+        "a": "No. Se usan para un aspecto más fresco y luminoso en rituales tradicionales. No atribuimos ningún efecto aclarante."
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Ingredientes cosméticos marroquíes · Mayorista · Marca propia",
+      "title": "Ingredientes cosméticos marroquíes auténticos para marcas, spas y distribuidores",
+      "lead": "Suministramos aceites de argán y de semilla de chumbera, jabón negro beldi, arcilla ghassoul, agua de rosas y polvos tradicionales marroquíes: a granel para formuladores y en envase terminado con su marca.",
+      "primaryCta": "Solicitar presupuesto",
+      "secondaryCta": "Ver el catálogo",
+      "whatsapp": "Escribir por WhatsApp",
+      "imageAlt": "Aceite de argán, jabón negro, arcilla ghassoul y agua de rosas de Marruecos",
+      "facts": [
+        {
+          "value": "12",
+          "label": "ingredientes marroquíes principales"
+        },
+        {
+          "value": "500 ml – 1 kg",
+          "label": "pedido mínimo a granel, según producto"
+        },
+        {
+          "value": "30–50 unid.",
+          "label": "pedido mínimo en marca propia, según producto"
+        },
+        {
+          "value": "COA · FDS",
+          "label": "documentos del lote bajo petición"
+        }
+      ]
+    },
+    "catalog": {
+      "eyebrow": "Catálogo",
+      "title": "Nuestros ingredientes marroquíes principales",
+      "subtitle": "Cada ficha indica formatos, pedido mínimo, especificaciones, uso y documentación.",
+      "viewAll": "Ver el catálogo completo"
+    },
+    "services": {
+      "eyebrow": "Cómo trabajamos",
+      "title": "Tres formas de trabajar con nosotros",
+      "items": [
+        {
+          "title": "Ingredientes a granel",
+          "text": "Aceites prensados en frío, arcillas, jabones, polvos y aguas florales en garrafas, bidones, cubos y bolsas forradas para fabricantes y formuladores.",
+          "points": [
+            "Aceites desde 500 ml – 5 L",
+            "Polvos y arcillas desde 1 – 10 kg",
+            "COA y FDS por lote"
+          ],
+          "cta": "Ver formatos a granel",
+          "href": "/products/"
+        },
+        {
+          "title": "Marca propia",
+          "text": "Productos terminados, envasados, etiquetados y en caja con su marca —cuentagotas, tarros, bolsas y pulverizadores— listos para la venta.",
+          "points": [
+            "Desde 30–50 unidades por referencia",
+            "Su etiqueta y su envase",
+            "Expediente técnico para su registro"
+          ],
+          "cta": "Servicio de marca propia",
+          "href": "/private-label/"
+        },
+        {
+          "title": "Suministro para spa y hammam",
+          "text": "Formatos profesionales de jabón negro, guantes kessa, ghassoul y agua de rosas para cabina, y kits de venta con su marca.",
+          "points": [
+            "Cubos y bolsas profesionales",
+            "Kits de hammam para venta",
+            "Guía de protocolo paso a paso"
+          ],
+          "cta": "Leer el protocolo para spas",
+          "href": "/blog/moroccan-hammam-spa-protocol/"
+        }
+      ]
+    },
+    "process": {
+      "eyebrow": "Pedidos",
+      "title": "Cómo funciona un pedido",
+      "steps": [
+        {
+          "title": "Cuéntenos qué necesita",
+          "text": "Productos, formatos, cantidades y país de destino, por formulario, correo o WhatsApp."
+        },
+        {
+          "title": "Especificaciones y muestras",
+          "text": "Compartimos fichas técnicas y documentos y podemos enviar muestras antes de su compromiso."
+        },
+        {
+          "title": "Presupuesto",
+          "text": "Precio, pedido mínimo, envase, plazo y condiciones de envío confirmados por escrito."
+        },
+        {
+          "title": "Producción y envío",
+          "text": "Envasado, etiquetado y expedición por mensajería, carga aérea o marítima, con documentos de exportación."
+        }
+      ]
+    },
+    "ritual": {
+      "eyebrow": "Tradición marroquí",
+      "title": "El ritual del hammam, producto a producto",
+      "text": "El hammam marroquí es la forma más sencilla de entender —y de vender— estos ingredientes. Cada paso usa un producto, por eso spas y tiendas suelen empezar con un ritual completo.",
+      "imageAlt": "Frascos artesanales de aceite de argán marroquí",
+      "steps": [
+        {
+          "slug": "moroccan-black-soap",
+          "label": "Limpiar y suavizar con jabón negro beldi"
+        },
+        {
+          "slug": "kessa-exfoliating-glove",
+          "label": "Exfoliar con el guante kessa"
+        },
+        {
+          "slug": "moroccan-ghassoul-clay",
+          "label": "Purificar con una mascarilla de ghassoul"
+        },
+        {
+          "slug": "moroccan-rose-water",
+          "label": "Refrescar con agua de rosas"
+        },
+        {
+          "slug": "organic-argan-oil",
+          "label": "Nutrir con aceite de argán"
+        }
+      ],
+      "cta": "Descubrir los beneficios de los ingredientes"
+    },
+    "quality": {
+      "eyebrow": "Calidad",
+      "title": "Documentación y trazabilidad",
+      "text": "Los compradores profesionales necesitan documentos tanto como producto. Para cada pedido preparamos los documentos que exige su mercado.",
+      "points": [
+        {
+          "title": "Certificado de análisis",
+          "text": "Resultados por lote, por ejemplo acidez e índice de peróxidos en aceites, o metales pesados en arcillas y polvos."
+        },
+        {
+          "title": "Ficha de datos de seguridad",
+          "text": "Para su expediente de seguridad y sus transportistas."
+        },
+        {
+          "title": "Documentos de exportación",
+          "text": "Factura comercial, lista de embalaje, certificado de origen y, si procede, certificado fitosanitario."
+        },
+        {
+          "title": "Trazabilidad de lotes",
+          "text": "Números de lote en envases a granel y productos terminados de marca propia."
+        }
+      ],
+      "note": "Los documentos de certificación se facilitan por producto bajo petición."
+    },
+    "learn": {
+      "eyebrow": "Guías",
+      "title": "Conozca los ingredientes marroquíes",
+      "subtitle": "Guías prácticas y honestas: qué hace cada ingrediente, cómo usarlo y cómo abastecerse.",
+      "benefitsTitle": "Guía de beneficios de los ingredientes",
+      "benefitsText": "Doce ingredientes marroquíes explicados por necesidad de piel y cabello, con usos tradicionales y nivel de evidencia.",
+      "benefitsCta": "Abrir la guía",
+      "articlesCta": "Todos los artículos"
+    }
+  },
+  "aboutV2": {
+    "metadata": {
+      "title": "Quiénes Somos | Moroccan Skin Care, Proveedor Marroquí",
+      "description": "Quiénes somos, de dónde proceden nuestros ingredientes marroquíes y cómo suministramos a clientes de granel, marca propia y spas desde Marrakech.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "proveedor cosmética marroquí",
+        "exportador ingredientes marroquíes",
+        "proveedor aceite de argán Marrakech"
+      ]
+    },
+    "eyebrow": "Quiénes somos",
+    "title": "Un proveedor marroquí de ingredientes cosméticos tradicionales",
+    "lead": "Moroccan Skin Care es la marca B2B de cuidado de la piel de Organica Group, con sede en la zona industrial de Sidi Ghanem, en Marrakech. Nuestros productos se envasan bajo la marca Moroccan Organica o bajo la marca de nuestros clientes.",
+    "whatTitle": "Qué hacemos",
+    "what": [
+      {
+        "title": "Ingredientes a granel",
+        "text": "Aceites cosméticos y alimentarios, arcillas, jabones, polvos y aguas florales para fabricantes y formuladores."
+      },
+      {
+        "title": "Marca propia",
+        "text": "Productos terminados envasados, etiquetados y empaquetados con su marca para tienda, comercio electrónico y spa."
+      },
+      {
+        "title": "Suministro para spa y hammam",
+        "text": "Formatos profesionales y kits construidos en torno al ritual del hammam."
+      }
+    ],
+    "originsTitle": "De dónde proceden nuestros ingredientes",
+    "originsText": "Cada ingrediente está ligado a una región marroquí. Las fichas de producto indican origen, método de obtención y especificaciones.",
+    "origins": [
+      {
+        "region": "Souss-Massa y Esauira",
+        "items": "Aceite de argán cosmético y alimentario",
+        "slug": "organic-argan-oil"
+      },
+      {
+        "region": "Sidi Ifni (Aït Baâmrane)",
+        "items": "Aceite de semilla de chumbera",
+        "slug": "prickly-pear-seed-oil"
+      },
+      {
+        "region": "Atlas medio (valle del Moulouya)",
+        "items": "Arcilla ghassoul",
+        "slug": "moroccan-ghassoul-clay"
+      },
+      {
+        "region": "Kelaat M'Gouna (valle del Dadés)",
+        "items": "Agua de rosa de Damasco",
+        "slug": "moroccan-rose-water"
+      },
+      {
+        "region": "Fez",
+        "items": "Aker fassi",
+        "slug": "aker-fassi-powder"
+      },
+      {
+        "region": "Marrakech y Fez",
+        "items": "Jabón negro beldi, tbrima, guantes kessa",
+        "slug": "moroccan-black-soap"
+      }
+    ],
+    "howTitle": "Cómo trabajamos",
+    "how": [
+      "Presupuestos por escrito con precio, pedido mínimo, envase, plazo y condiciones de envío.",
+      "Especificaciones, certificado de análisis y ficha de datos de seguridad por lote bajo petición.",
+      "Muestras antes del primer pedido comercial.",
+      "Documentos de exportación: factura comercial, lista de embalaje, certificado de origen y, si procede, certificado fitosanitario."
+    ],
+    "logisticsTitle": "Envío y pago",
+    "logisticsText": "Los pedidos pequeños y las muestras viajan por mensajería exprés (DHL, FedEx, UPS, Aramex, TNT, Chronopost, EMS). Los volúmenes mayores se envían por carga aérea o marítima. Los métodos de pago figuran en el pie de página y se confirman en cada presupuesto.",
+    "contactTitle": "Visítenos o contacte con nosotros",
+    "cta": {
+      "title": "Cuéntenos su proyecto",
+      "text": "Indique productos, cantidades y destino y le responderemos con especificaciones y presupuesto.",
+      "quote": "Solicitar presupuesto",
+      "products": "Ver productos"
+    }
+  },
+  "privateLabelV2": {
+    "metadata": {
+      "title": "Cosmética Marroquí de Marca Propia | OEM desde Marruecos",
+      "description": "Lance aceite de argán, jabón negro, ghassoul y agua de rosas con su marca: opciones de envase, pedido mínimo por producto, proceso y documentos.",
+      "siteName": "Moroccan Skin Care",
+      "keywords": [
+        "cosmética marroquí marca propia",
+        "aceite de argán marca propia",
+        "jabón negro marca blanca"
+      ]
+    },
+    "eyebrow": "Marca propia",
+    "title": "Cosmética marroquí con su propia marca",
+    "lead": "Envasamos, etiquetamos y empaquetamos productos marroquíes auténticos —aceites, jabón negro, arcillas, polvos y aguas florales— con su marca, para tienda, comercio electrónico y spa.",
+    "points": [
+      "Pedido mínimo desde 30–50 unidades por referencia, según el producto",
+      "Su etiqueta, nuestras opciones de envase",
+      "Documentación técnica para su expediente",
+      "Muestras antes de producir"
+    ],
+    "processTitle": "Cómo funciona la marca propia",
+    "process": [
+      {
+        "title": "Briefing",
+        "text": "Indique productos, formatos, cantidades y mercado de destino."
+      },
+      {
+        "title": "Muestras y envase",
+        "text": "Elija frascos, tarros o bolsas y apruebe las muestras."
+      },
+      {
+        "title": "Etiqueta",
+        "text": "Envíe sus archivos; confirmamos medidas e impresión. El contenido obligatorio de la etiqueta es responsabilidad suya."
+      },
+      {
+        "title": "Presupuesto",
+        "text": "Precio, pedido mínimo, plazo y condiciones de envío por escrito."
+      },
+      {
+        "title": "Producción",
+        "text": "Envasado, etiquetado, codificación de lote y embalaje."
+      },
+      {
+        "title": "Entrega",
+        "text": "Envío exprés, aéreo o marítimo con documentos de exportación."
+      }
+    ],
+    "packagingTitle": "Opciones de envase",
+    "packaging": [
+      {
+        "title": "Frascos cuentagotas de vidrio",
+        "text": "15, 30, 50 y 100 ml — aceites y sérums (argán, chumbera, jojoba)."
+      },
+      {
+        "title": "Tarros cosméticos",
+        "text": "De 50 a 500 g — jabón negro, arcillas, polvos y mascarillas."
+      },
+      {
+        "title": "Bolsas doypack",
+        "text": "De 100 a 500 g — ghassoul, nila, tbrima, sidr."
+      },
+      {
+        "title": "Pulverizadores",
+        "text": "De 100 a 200 ml — agua de rosas y aguas florales."
+      },
+      {
+        "title": "Tarros de barro",
+        "text": "Tarros tradicionales de aker fassi."
+      },
+      {
+        "title": "Kits de hammam",
+        "text": "Jabón negro, guante kessa, ghassoul y aceite de argán en una caja regalo."
+      }
+    ],
+    "moqTitle": "Pedido mínimo por producto",
+    "moqText": "Los pedidos mínimos proceden de cada ficha de producto y se confirman en cada presupuesto.",
+    "moqHead": [
+      "Producto",
+      "Pedido mínimo marca propia",
+      "Pedido mínimo a granel"
+    ],
+    "responsibilityTitle": "Qué aportamos y qué corresponde al titular de la marca",
+    "weProvide": [
+      "Producto, envasado, etiquetado y embalaje",
+      "Certificado de análisis y ficha de datos de seguridad por lote",
+      "Información de ingredientes para su lista INCI",
+      "Documentos de exportación"
+    ],
+    "youProvide": [
+      "Archivos de etiqueta y contenido obligatorio",
+      "Registro del producto en su mercado (por ejemplo notificación CPNP y Persona Responsable en la UE)",
+      "Evaluación de seguridad cuando lo exija su mercado"
+    ],
+    "cta": {
+      "title": "Inicie su proyecto de marca propia",
+      "text": "Díganos qué productos y formatos necesita.",
+      "quote": "Solicitar presupuesto de marca propia",
+      "whatsapp": "Hablar por WhatsApp"
+    }
+  },
+  "blogIndex": {
+    "eyebrow": "Guías y artículos",
+    "title": "Guías de cosmética marroquí",
+    "lead": "Guías detalladas sobre ingredientes marroquíes, rituales de hammam, abastecimiento y marca propia, escritas para marcas, spas y compradores.",
+    "benefitsCta": "Guía de beneficios de los ingredientes"
+  }
+}

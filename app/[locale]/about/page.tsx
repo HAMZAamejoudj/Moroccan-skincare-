@@ -2,201 +2,145 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, Award, Heart, Leaf, Lightbulb, Package, ShieldCheck, Users } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Mail, MapPin, Phone } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LeadGenModal from "@/components/LeadGenModal";
 import LocaleShell from "@/components/LocaleShell";
+import PageHeader from "@/components/PageHeader";
+import JsonLd from "@/components/JsonLd";
 import { Button } from "@/components/ui/button";
 import { LocaleProvider } from "@/providers/LocaleProvider";
 import { locales, isLocale, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { buildAboutMetadata } from "@/i18n/metadata";
-import JsonLd from "@/components/JsonLd";
 import { buildPageSchema } from "@/lib/schema";
+import { CONTACT_EMAIL, phoneDisplay, phoneTel } from "@/lib/contact";
 
-type PageProps = {
-  params: Promise<{ locale: string }>;
-};
-
-const commitmentIcons = [Leaf, ShieldCheck, Lightbulb] as const;
-const whyChooseIcons = [Heart, Award, Package, Users] as const;
+type PageProps = { params: Promise<{ locale: string }> };
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const { locale: localeParam } = await params;
-  if (!isLocale(localeParam)) return {};
-  return buildAboutMetadata(localeParam);
+  const { locale } = await params;
+  if (!isLocale(locale)) return {};
+  return buildAboutMetadata(locale);
 }
+
+const PHOTOS = ["/image/cosmetic-argan-oil-handmade.webp", "/image/moroccan-rose-water-distillate.webp", "/image/moroccan-ghassoul-clay-powder.webp"];
 
 export default async function AboutPage({ params }: PageProps) {
   const { locale: localeParam } = await params;
-
-  if (!isLocale(localeParam)) {
-    notFound();
-  }
-
+  if (!isLocale(localeParam)) notFound();
   const locale: Locale = localeParam;
   const dict = getDictionary(locale);
-  const t = dict.aboutPage;
+  const a = dict.aboutV2;
+  const info = dict.contactPage.info;
 
   return (
     <>
       <JsonLd data={buildPageSchema(locale, "about", dict)} />
       <LocaleProvider locale={locale} dict={dict}>
-      <LocaleShell locale={locale}>
-        <div className="min-h-screen">
-          <LeadGenModal />
-          <Header />
-          <main>
-            <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-muted/30 to-white overflow-hidden">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <div className="absolute -top-[10%] -left-[5%] w-[40%] h-[40%] bg-primary/10 blur-[120px] rounded-full" />
-                <div className="absolute top-[20%] -right-[10%] w-[35%] h-[50%] bg-[#E8C69F]/20 blur-[100px] rounded-full" />
-              </div>
+        <LocaleShell locale={locale}>
+          <div className="min-h-screen">
+            <LeadGenModal />
+            <Header />
+            <main>
+              <PageHeader eyebrow={a.eyebrow} title={a.title} lead={a.lead} />
 
-              <div className="container-narrow relative z-10">
-                <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+              <section className="section-padding bg-background">
+                <div className="container-narrow grid gap-12 lg:grid-cols-2">
                   <div>
-                    <span className="inline-block text-xs font-semibold text-primary uppercase tracking-widest mb-4">
-                      {t.hero.badge}
-                    </span>
-                    <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mb-6">
-                      {t.hero.title}{" "}
-                      <span className="text-primary">{t.hero.titleHighlight}</span>
-                    </h1>
-                    <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                      {t.hero.description}
-                    </p>
-                    <p className="text-lg font-semibold text-foreground mb-4">
-                      {t.hero.committedLabel}
-                    </p>
-                    <ul className="space-y-4">
-                      {t.hero.commitments.map((item, index) => {
-                        const Icon = commitmentIcons[index];
-                        return (
-                          <li key={item.title} className="flex items-start gap-4">
-                            <div className="flex-shrink-0 w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
-                              <Icon className="h-5 w-5 text-primary" strokeWidth={1.5} />
-                            </div>
-                            <div>
-                              <span className="font-semibold text-foreground">{item.title}:</span>{" "}
-                              <span className="text-muted-foreground">{item.description}</span>
-                            </div>
-                          </li>
-                        );
-                      })}
+                    <h2 className="mb-6 text-2xl font-bold text-foreground md:text-3xl">{a.whatTitle}</h2>
+                    <div className="space-y-6">
+                      {a.what.map((w) => (
+                        <div key={w.title} className="border-s-2 border-primary ps-4">
+                          <h3 className="mb-1 font-semibold text-foreground">{w.title}</h3>
+                          <p className="text-sm leading-relaxed text-muted-foreground">{w.text}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-3 gap-3 self-start">
+                    {PHOTOS.map((src) => (
+                      <div key={src} className="relative aspect-[3/4] overflow-hidden rounded-lg bg-muted">
+                        <Image src={src} alt="" fill sizes="(max-width: 1024px) 33vw, 16vw" className="object-cover" />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </section>
+
+              <section className="section-padding border-y border-border bg-muted/50">
+                <div className="container-narrow">
+                  <h2 className="mb-3 text-2xl font-bold text-foreground md:text-3xl">{a.originsTitle}</h2>
+                  <p className="mb-8 max-w-2xl text-muted-foreground">{a.originsText}</p>
+                  <div className="overflow-hidden rounded-lg border border-border bg-card">
+                    <table className="w-full text-start text-sm">
+                      <tbody>
+                        {a.origins.map((o) => (
+                          <tr key={o.region} className="border-b border-border last:border-0">
+                            <th scope="row" className="w-2/5 px-5 py-4 text-start font-semibold text-foreground">
+                              <MapPin className="me-2 inline h-4 w-4 text-primary" aria-hidden="true" />
+                              {o.region}
+                            </th>
+                            <td className="px-5 py-4 text-muted-foreground">
+                              <Link href={`/${locale}/products/${o.slug}/`} className="hover:text-primary hover:underline">{o.items}</Link>
+                            </td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </section>
+
+              <section className="section-padding bg-background">
+                <div className="container-narrow grid gap-12 lg:grid-cols-2">
+                  <div>
+                    <h2 className="mb-6 text-2xl font-bold text-foreground md:text-3xl">{a.howTitle}</h2>
+                    <ul className="space-y-3">
+                      {a.how.map((h) => (
+                        <li key={h} className="flex gap-3 text-foreground">
+                          <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
+                          <span className="text-sm leading-relaxed">{h}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <h2 className="mb-3 mt-10 text-xl font-bold text-foreground">{a.logisticsTitle}</h2>
+                    <p className="text-sm leading-relaxed text-muted-foreground">{a.logisticsText}</p>
+                  </div>
+                  <div className="rounded-lg border border-border bg-card p-6">
+                    <h2 className="mb-5 text-xl font-bold text-foreground">{a.contactTitle}</h2>
+                    <ul className="space-y-4 text-sm">
+                      <li className="flex gap-3"><MapPin className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" /><span>{info.address.lines.join(", ")}</span></li>
+                      <li className="flex gap-3"><Phone className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" /><a href={phoneTel} dir="ltr" className="hover:text-primary">{phoneDisplay}</a></li>
+                      <li className="flex gap-3"><Mail className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" /><a href={`mailto:${CONTACT_EMAIL}`} className="break-all hover:text-primary">{CONTACT_EMAIL}</a></li>
+                      <li className="flex gap-3"><Clock className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" /><span>{info.hours.items.join(" · ")}</span></li>
                     </ul>
                   </div>
+                </div>
+              </section>
 
-                  <div className="relative">
-                    <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-                      <Image
-                        src="/image/bulk-argan-oil.jpg"
-                        alt={t.hero.imageAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 50vw"
-                        className="object-cover"
-                        priority
-                      />
-                    </div>
-                    <div className="absolute -z-10 -bottom-6 -right-6 w-full h-full rounded-2xl bg-primary/10" />
+              <section className="border-t border-border bg-muted/50 py-14">
+                <div className="container-narrow flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+                  <div className="max-w-2xl">
+                    <h2 className="mb-2 text-2xl font-bold text-foreground">{a.cta.title}</h2>
+                    <p className="text-muted-foreground">{a.cta.text}</p>
+                  </div>
+                  <div className="flex flex-wrap gap-3">
+                    <Button asChild size="lg"><Link href={`/${locale}/contact/`}>{a.cta.quote}<ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" /></Link></Button>
+                    <Button asChild size="lg" variant="outline"><Link href={`/${locale}/products/`}>{a.cta.products}</Link></Button>
                   </div>
                 </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-white">
-              <div className="container-narrow">
-                <div className="max-w-3xl mx-auto text-center">
-                  <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                    {t.mission.title}
-                  </h2>
-                  <p className="text-lg text-muted-foreground leading-relaxed">
-                    {t.mission.description}
-                  </p>
-                </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-muted/30">
-              <div className="container-narrow">
-                <div className="text-center max-w-2xl mx-auto mb-16">
-                  <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                    {t.whyChoose.title}
-                  </h2>
-                </div>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-                  {t.whyChoose.items.map((item, index) => {
-                    const Icon = whyChooseIcons[index];
-                    return (
-                      <div
-                        key={item.title}
-                        className="bg-card rounded-xl border border-border p-8 text-center hover:border-primary/50 hover:shadow-lg transition-all duration-300 animate-fade-up"
-                        style={{ animationDelay: `${index * 0.1}s` }}
-                      >
-                        <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary/10 text-primary mb-6">
-                          <Icon className="h-7 w-7" strokeWidth={1.5} />
-                        </div>
-                        <h3 className="text-lg font-semibold text-foreground mb-3">{item.title}</h3>
-                        <p className="text-muted-foreground text-sm leading-relaxed">
-                          {item.description}
-                        </p>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-white">
-              <div className="container-narrow">
-                <div className="relative rounded-2xl overflow-hidden">
-                  <div className="absolute inset-0">
-                    <Image
-                      src="/image/cosmetic-argan-oil-handmade.webp"
-                      alt={t.cta.imageAlt}
-                      fill
-                      className="object-cover"
-                      aria-hidden="true"
-                    />
-                    <div className="absolute inset-0 bg-foreground/85" />
-                  </div>
-                  <div className="relative p-8 md:p-12 text-center">
-                    <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">
-                      {t.cta.title}
-                    </h2>
-                    <p className="text-white/80 max-w-xl mx-auto mb-8">{t.cta.description}</p>
-                    <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                      <Link href={`/${locale}/products/`}>
-                        <Button variant="moroccan" size="lg" className="rounded-lg">
-                          {t.cta.exploreProducts}
-                          <ArrowRight className="ml-2 h-5 w-5" />
-                        </Button>
-                      </Link>
-                      <Link href={`/${locale}/contact/`}>
-                        <Button
-                          variant="outline"
-                          size="lg"
-                          className="rounded-lg border-2 border-white/30 text-white bg-transparent hover:bg-white/10"
-                        >
-                          {t.cta.contactUs}
-                        </Button>
-                      </Link>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </section>
-          </main>
-          <Footer />
-        </div>
-      </LocaleShell>
-    </LocaleProvider>
+              </section>
+            </main>
+            <Footer />
+          </div>
+        </LocaleShell>
+      </LocaleProvider>
     </>
   );
 }

@@ -11,16 +11,11 @@ import { useDictionary } from "@/providers/LocaleProvider";
 const LeadGenModal = () => {
   const t = useDictionary();
   const modal = t.leadGenModal;
-  const [mounted, setMounted] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
+  // Open once per browser, 4 s after the page becomes interactive.
+  // State is only set from the timer callback, never synchronously in the effect.
   useEffect(() => {
-    setMounted(true);
-  }, []);
-
-  useEffect(() => {
-    if (!mounted) return;
-
     // Check if the user has already seen the popup in this browser
     try {
       const hasSeen = localStorage.getItem("msc_lead_modal_seen");
@@ -41,7 +36,7 @@ const LeadGenModal = () => {
     }, 4000);
 
     return () => clearTimeout(timer);
-  }, [mounted]);
+  }, []);
 
   const handleOpenChange = (open: boolean) => {
     setIsOpen(open);
@@ -53,10 +48,6 @@ const LeadGenModal = () => {
       }
     }
   };
-
-  if (!mounted) {
-    return null;
-  }
 
   return (
     <Dialog open={isOpen} onOpenChange={handleOpenChange}>
@@ -71,7 +62,7 @@ const LeadGenModal = () => {
 
         <div className="relative p-8 md:p-10 z-10">
           <div className="text-center mb-8">
-            <DialogTitle className="text-2xl md:text-3xl font-serif text-primary mb-2 leading-tight">
+            <DialogTitle className="text-2xl md:text-3xl font-bold text-foreground mb-2 leading-tight">
               {modal.title}
             </DialogTitle>
             <DialogDescription className="text-[10px] md:text-xs font-sans font-bold tracking-[0.2em] text-moroccan-gold uppercase [font-variant:all-small-caps]">

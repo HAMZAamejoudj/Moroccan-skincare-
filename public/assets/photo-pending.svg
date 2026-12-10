@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-label="Product photo pending">
+  <rect width="800" height="800" fill="#f6f3ef"/>
+  <g fill="none" stroke="#9a8f84" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="270" y="300" width="260" height="190" rx="22"/>
+    <path d="M330 300l22-38h96l22 38"/>
+    <circle cx="400" cy="395" r="52"/>
+  </g>
+  <text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#7a6f64">Photo pending</text>
+</svg>

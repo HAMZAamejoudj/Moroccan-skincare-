@@ -6,9 +6,10 @@ import Image from "next/image";
 import Link from "next/link";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { useOptionalLocale } from "@/providers/LocaleProvider";
-import { phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
+import { VERIFIED } from "@/lib/business-claims";
+import { CONTACT_EMAIL, phoneDisplay, phoneTel, whatsappUrl } from "@/lib/contact";
 
-const logoVertical = "/assets/logo-vertical.webp";
+const logoVertical = "/moroccan-skin-care-logo.svg";
 const shippingPartnersImage = "/image/shipping-logistics-partners.webp";
 const paymentMethodsImage = "/image/payment-methods.webp";
 
@@ -55,7 +56,7 @@ const Footer = () => {
           </div>
 
           <div>
-            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-primary">
+            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-background">
               {f.quickLinks}
             </strong>
             <ul className="space-y-3">
@@ -101,6 +102,14 @@ const Footer = () => {
               </li>
               <li>
                 <Link
+                  href={`${prefix}/benefits/`}
+                  className="text-background/70 hover:text-background transition-colors duration-200 text-sm"
+                >
+                  {f.links.benefits}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={`${prefix}/#why-us`}
                   className="text-background/70 hover:text-background transition-colors duration-200 text-sm"
                 >
@@ -119,9 +128,10 @@ const Footer = () => {
           </div>
 
           <div>
-            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-primary">
+            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-background">
               {f.shippingPartners}
             </strong>
+            {VERIFIED.shippingPartners ? (
             <div className="rounded-lg border border-white/10 bg-black/40 p-3">
               <Image
                 src={shippingPartnersImage}
@@ -131,12 +141,16 @@ const Footer = () => {
                 className="w-full h-auto object-contain"
               />
             </div>
+            ) : (
+              <p className="text-sm text-background/70 leading-relaxed">{f.shippingNote}</p>
+            )}
           </div>
 
           <div>
-            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-primary">
+            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-background">
               {f.paymentMethods}
             </strong>
+            {VERIFIED.paymentMethods ? (
             <div className="rounded-lg border border-white/10 bg-black/40 p-3">
               <Image
                 src={paymentMethodsImage}
@@ -146,15 +160,18 @@ const Footer = () => {
                 className="w-full h-auto object-contain"
               />
             </div>
+            ) : (
+              <p className="text-sm text-background/70 leading-relaxed">{f.paymentNote}</p>
+            )}
           </div>
 
           <div>
-            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-primary">
+            <strong className="block text-sm font-bold uppercase tracking-widest mb-6 text-background">
               {f.contactUs}
             </strong>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <MapPin className="h-5 w-5 text-primary mt-0.5 flex-shrink-0" />
+                <MapPin className="h-5 w-5 text-background/70 mt-0.5 flex-shrink-0" />
                 <span className="text-background/70 text-sm leading-snug">
                   Lot 377 N° 3/6 Sidi Ghanem
                   <br />
@@ -164,7 +181,7 @@ const Footer = () => {
                 </span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="h-5 w-5 text-primary flex-shrink-0" />
+                <Phone className="h-5 w-5 text-background/70 flex-shrink-0" />
                 <a
                   href={phoneTel}
                   dir="ltr"
@@ -174,23 +191,23 @@ const Footer = () => {
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <WhatsAppIcon className="h-5 w-5 text-primary flex-shrink-0" />
+                <WhatsAppIcon className="h-5 w-5 text-background/70 flex-shrink-0" />
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-background/70 hover:text-background transition-colors duration-200 text-sm"
                 >
-                  {(f as any).whatsappCta || "24/7 Wholesale WhatsApp Support"}
+                  {f.whatsappCta}
                 </a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="h-5 w-5 text-primary flex-shrink-0" />
+                <Mail className="h-5 w-5 text-background/70 flex-shrink-0" />
                 <a
-                  href="mailto:contact@moroccanskincare.com"
+                  href={`mailto:${CONTACT_EMAIL}`}
                   className="text-background/70 hover:text-background transition-colors duration-200 text-sm"
                 >
-                  contact@moroccanskincare.com
+                  {CONTACT_EMAIL}
                 </a>
               </li>
             </ul>

@@ -6,177 +6,130 @@ import LeadGenModal from "@/components/LeadGenModal";
 import LocaleShell from "@/components/LocaleShell";
 import JsonLd from "@/components/JsonLd";
 import { LocaleProvider } from "@/providers/LocaleProvider";
-import { locales, isLocale, type Locale } from "@/i18n/config";
+import { isLocale, localeOgMap, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { SITE_URL } from "@/lib/site";
+import { buildLocaleMetadata } from "@/i18n/metadata";
+import { ORG_ID, ORG_NAME, SITE_URL } from "@/lib/site";
 import {
+  PRODUCTS_DATA,
   getProductBySlug,
-  getAllProductSlugs,
-  getRelatedProducts
+  getProductContent,
+  getProductLocales,
+  getRelatedProducts,
+  isPublished,
 } from "@/lib/products-data";
+import { primaryImage } from "@/lib/catalog";
+import { sanitizeProduct, visibleImages } from "@/lib/business-claims";
 import ProductDetailClient from "./ProductDetailClient";
 
 type PageProps = {
   params: Promise<{ locale: string; slug: string }>;
 };
 
+/** Only generate a localized URL when the product actually has content in that language. */
 export function generateStaticParams() {
-  const slugs = getAllProductSlugs();
-  return locales.flatMap((locale) =>
-    slugs.map((slug) => ({ locale, slug }))
+  return PRODUCTS_DATA.flatMap((product) =>
+    getProductLocales(product).map((locale) => ({ locale, slug: product.slug }))
   );
 }
+
+const absolute = (path: string) => (path.startsWith("http") ? path : `${SITE_URL}${path}`);
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { locale: localeParam, slug } = await params;
   if (!isLocale(localeParam)) return {};
-
-  const locale = localeParam as Locale;
   const product = getProductBySlug(slug);
   if (!product) return {};
 
-  const content = product[locale] || product.en;
-  const canonicalUrl = `${SITE_URL}/${locale}/products/${slug}/`;
-
+  const content = getProductContent(product, localeParam);
+  const meta = buildLocaleMetadata(
+    localeParam,
+    { title: content.metaTitle, description: content.metaDescription },
+    `/${localeParam}/products/${slug}/`,
+    "website",
+    { available: getProductLocales(product), image: absolute(primaryImage(product)) }
+  );
+  if (isPublished(product)) return meta;
+  // Draft: reviewable by the owner, never indexed or announced to search engines.
   return {
-    title: content.metaTitle,
-    description: content.metaDescription,
-    keywords: [
-      product.slug.replace(/-/g, " "),
-      "Moroccan organic skincare",
-      "wholesale cosmetics Morocco",
-      "private label supplier",
-      product.specs.botanicalName,
-      content.title
-    ],
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-        "max-image-preview": "large",
-        "max-snippet": -1,
-      },
-    },
-    alternates: {
-      canonical: canonicalUrl,
-      languages: {
-        ...Object.fromEntries(
-          locales.map((loc) => [loc, `${SITE_URL}/${loc}/products/${slug}/`])
-        ),
-        "x-default": `${SITE_URL}/en/products/${slug}/`,
-      },
-    },
-    openGraph: {
-      title: content.metaTitle,
-      description: content.metaDescription,
-      url: canonicalUrl,
-      siteName: "Moroccan Skin Care",
-      locale: locale === "ar" ? "ar_MA" : locale === "fr" ? "fr_FR" : "en_US",
-      type: "website",
-      images: [
-        {
-          url: product.image.startsWith("http") ? product.image : `${SITE_URL}${product.image}`,
-          width: 1200,
-          height: 630,
-          alt: content.title,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: content.metaTitle,
-      description: content.metaDescription,
-      images: [product.image.startsWith("http") ? product.image : `${SITE_URL}${product.image}`],
-    },
+    ...meta,
+    robots: { index: false, follow: false, googleBot: { index: false, follow: false } },
+    alternates: { canonical: meta.alternates?.canonical },
   };
 }
 
+const crumbs: Record<Locale, [string, string]> = {
+  en: ["Home", "Products"],
+  fr: ["Accueil", "Produits"],
+  ar: ["الرئيسية", "المنتجات"],
+  es: ["Inicio", "Productos"],
+};
+
 export default async function ProductDetailPage({ params }: PageProps) {
   const { locale: localeParam, slug } = await params;
-
-  if (!isLocale(localeParam)) {
-    notFound();
-  }
+  if (!isLocale(localeParam)) notFound();
 
   const locale = localeParam as Locale;
   const product = getProductBySlug(slug);
-
-  if (!product) {
-    notFound();
-  }
+  if (!product || !getProductLocales(product).includes(locale)) notFound();
 
   const dict = getDictionary(locale);
-  const content = product[locale] || product.en;
+  const content = getProductContent(product, locale);
   const related = getRelatedProducts(slug, 4);
+  const url = `${SITE_URL}/${locale}/products/${slug}/`;
 
-  // 1. Schema.org Product Structured Data
+  // Product structured data. No price/offer data is published: the business quotes per
+  // order, and Google's policies forbid placeholder or invented prices. Add a real Offer
+  // here only once public price lists exist.
   const productSchema = {
     "@context": "https://schema.org",
     "@type": "Product",
+    "@id": `${url}#product`,
     name: content.title,
-    image: product.image.startsWith("http") ? product.image : `${SITE_URL}${product.image}`,
     description: content.metaDescription,
+    image: visibleImages([product.image, ...product.gallery.filter((g) => g !== product.image)]).filter((src) => !src.endsWith(".svg")).map(absolute),
+    url,
     sku: product.slug,
-    mpn: `MSC-${product.slug.toUpperCase()}`,
-    brand: {
-      "@type": "Brand",
-      name: "Moroccan Skin Care",
-    },
-    manufacturer: {
-      "@type": "Organization",
-      name: "Organica Group",
-      url: SITE_URL,
-    },
-    countryOfOrigin: {
-      "@type": "Country",
-      name: "Morocco",
-    },
-    offers: {
-      "@type": "AggregateOffer",
-      priceCurrency: "USD",
-      lowPrice: "10.00",
-      highPrice: "5000.00",
-      offerCount: "1000",
-      availability: "https://schema.org/InStock",
-      seller: {
-        "@type": "Organization",
-        name: "Moroccan Skin Care",
-      },
-    },
+    category: product.category,
+    inLanguage: localeOgMap[locale].replace("_", "-"),
+    brand: { "@type": "Brand", name: ORG_NAME },
+    manufacturer: { "@id": ORG_ID },
+    countryOfOrigin: { "@type": "Country", name: "Morocco" },
+    additionalProperty: [
+      { "@type": "PropertyValue", name: "INCI", value: product.specs.inci },
+      { "@type": "PropertyValue", name: "Botanical / mineral source", value: product.specs.botanicalName },
+      { "@type": "PropertyValue", name: "MOQ", value: content.moq || product.moq },
+    ],
   };
 
-  // 2. Schema.org BreadcrumbList Structured Data
+  const faqSchema = content.faq?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        mainEntity: content.faq.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: locale === "fr" ? "Accueil" : locale === "ar" ? "الرئيسية" : "Home",
-        item: `${SITE_URL}/${locale}/`,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: locale === "fr" ? "Produits" : locale === "ar" ? "المنتجات" : "Products",
-        item: `${SITE_URL}/${locale}/products/`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: content.title,
-        item: `${SITE_URL}/${locale}/products/${slug}/`,
-      },
+      { "@type": "ListItem", position: 1, name: crumbs[locale][0], item: `${SITE_URL}/${locale}/` },
+      { "@type": "ListItem", position: 2, name: crumbs[locale][1], item: `${SITE_URL}/${locale}/products/` },
+      { "@type": "ListItem", position: 3, name: content.title, item: url },
     ],
   };
 
   return (
     <>
-      <JsonLd data={productSchema} />
-      <JsonLd data={breadcrumbSchema} />
+      {isPublished(product) && <JsonLd data={productSchema} />}
+      {isPublished(product) && faqSchema && <JsonLd data={faqSchema} />}
+      {isPublished(product) && <JsonLd data={breadcrumbSchema} />}
       <LocaleProvider locale={locale} dict={dict}>
         <LocaleShell locale={locale}>
           <div className="min-h-screen bg-background text-foreground flex flex-col justify-between">
@@ -184,9 +137,9 @@ export default async function ProductDetailPage({ params }: PageProps) {
             <Header />
             <main className="flex-1">
               <ProductDetailClient
-                product={product}
+                product={sanitizeProduct(product)}
                 locale={locale}
-                relatedProducts={related}
+                relatedProducts={related.map(sanitizeProduct)}
               />
             </main>
             <Footer />
@@ -196,4 +149,3 @@ export default async function ProductDetailPage({ params }: PageProps) {
     </>
   );
 }
-

@@ -37,7 +37,7 @@ export default function LanguageSwitcher({ className }: { className?: string }) 
             "h-9 gap-2 rounded-lg border-border bg-background px-2.5 font-medium text-foreground hover:bg-muted/50",
             className
           )}
-          aria-label="Select language"
+          aria-label={`Select language (${currentLocale.toUpperCase()})`}
         >
           <LocaleFlag locale={currentLocale} />
           <span className="hidden sm:inline text-xs font-semibold uppercase">

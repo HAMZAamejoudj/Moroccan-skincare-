@@ -4,13 +4,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { toast } from "@/components/ui/sonner";
 import { useDictionary } from "@/providers/LocaleProvider";
-
-const subjectEmails: Record<string, string> = {
-  general: "contact@moroccanskincare.com",
-  product: "contact@moroccanskincare.com",
-  wholesale: "contact@moroccanskincare.com",
-  privateLabel: "contact@moroccanskincare.com",
-};
+import { CONTACT_EMAIL } from "@/lib/contact";
 
 const inputClassName =
   "w-full rounded-lg border border-border bg-background px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/30 focus:border-primary transition-colors";
@@ -62,7 +56,7 @@ const ContactForm = () => {
         .filter(Boolean)
         .join("\n");
 
-      const mailtoLink = `mailto:contact@moroccanskincare.com?subject=${encodeURIComponent(
+      const mailtoLink = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
         `[Contact Form] ${subjectLabel}`
       )}&body=${encodeURIComponent(body)}`;
 

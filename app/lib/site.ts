@@ -1,4 +1,5 @@
-export const SITE_URL = "https://moroccanskincare.com";
+// Live production domain. NOTE: the brand domain is spelled "moroccanskinecare" (with an "e").
+export const SITE_URL = "https://www.moroccanskinecare.com";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
@@ -16,6 +17,7 @@ export const SITE_ROUTES = [
   "moroccan-organic-skincare",
   "products",
   "private-label",
+  "benefits",
   "about",
   "blog",
   "contact",

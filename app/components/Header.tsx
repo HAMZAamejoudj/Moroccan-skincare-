@@ -8,7 +8,7 @@ import WhatsAppIcon from "@/components/WhatsAppIcon";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import { useOptionalLocale } from "@/providers/LocaleProvider";
 import { whatsappUrl } from "@/lib/contact";
-const logoHorizontal = "/assets/logo-horizontal.webp";
+const logoHorizontal = "/moroccan-skin-care-logo.svg";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -27,6 +27,7 @@ const Header = () => {
   const navLinks = [
     { name: dict.header.nav.home, href: `${prefix}/` },
     { name: dict.header.nav.products, href: `${prefix}/products/` },
+    { name: dict.header.nav.benefits, href: `${prefix}/benefits/` },
     { name: dict.header.nav.privateLabel, href: `${prefix}/private-label/` },
     { name: dict.header.nav.about, href: `${prefix}/about/` },
     { name: dict.header.nav.blog, href: `${prefix}/blog/` },
@@ -42,16 +43,16 @@ const Header = () => {
         }`}
     >
       <div className="container-narrow">
-        <div className="flex items-center justify-between h-16 md:h-20 gap-4">
+        <div className="flex items-center justify-between h-20 md:h-24 gap-4">
           {/* Left: Brand Logo */}
           <div className="flex items-center flex-shrink-0 min-w-0 lg:min-w-[190px]">
             <Link href={`/${locale}/`} className="flex-shrink-0">
               <Image
                 src={logoHorizontal}
                 alt="Moroccan Skin Care - Premium natural skincare manufacturer and wholesale supplier"
-                width={180}
-                height={48}
-                className="h-10 md:h-12 w-auto"
+                width={200}
+                height={64}
+                className="h-14 md:h-16 w-auto"
                 priority
               />
             </Link>
@@ -73,10 +74,9 @@ const Header = () => {
           {/* Right: Actions */}
           <div className="hidden lg:flex items-center justify-end gap-3.5 flex-shrink-0 lg:min-w-[190px]">
             <LanguageSwitcher />
-            <Link href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+            <Link href={`/${locale}/contact/`}>
               <Button variant="moroccan" size="default" className="rounded-xl shadow-xs font-semibold px-4">
-                <WhatsAppIcon className="h-4 w-4" />
-                {dict.header.whatsapp}
+                {dict.home.hero.primaryCta}
               </Button>
             </Link>
           </div>
@@ -111,10 +111,9 @@ const Header = () => {
                   {link.name}
                 </Link>
               ))}
-              <Link href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+              <Link href={`/${locale}/contact/`} onClick={() => setIsMenuOpen(false)}>
                 <Button variant="moroccan" size="lg" className="mt-2 rounded-xl w-full font-semibold">
-                  <WhatsAppIcon className="h-5 w-5" />
-                  {dict.header.whatsapp}
+                  {dict.home.hero.primaryCta}
                 </Button>
               </Link>
             </nav>

@@ -6,29 +6,24 @@ import Link from "next/link";
 import {
   CheckCircle2,
   ShieldCheck,
-  Layers,
   Package,
   FileText,
   ArrowRight,
   ChevronRight,
-  Award,
-  Leaf,
   Clock,
   MapPin,
   HelpCircle,
-  MessageCircle,
-  ExternalLink,
   ChevronDown,
   Building2,
   Send,
-  Boxes,
   BadgeCheck
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { ProductData } from "@/lib/products-data";
 import { type Locale } from "@/i18n/config";
-import { whatsappUrl } from "@/lib/contact";
+import { CONTACT_EMAIL, whatsappUrl } from "@/lib/contact";
+import { certificationText, visibleImages, VERIFIED } from "@/lib/business-claims";
 
 interface ProductDetailClientProps {
   product: ProductData;
@@ -41,10 +36,10 @@ export default function ProductDetailClient({
   locale,
   relatedProducts
 }: ProductDetailClientProps) {
-  const content = product[locale] || product.en;
-  const isRtl = locale === "ar";
+  const content = product[locale] ?? product.en;
 
-  const [activeImage, setActiveImage] = useState(product.gallery[0] || product.image);
+  const gallery = visibleImages(product.gallery.length ? product.gallery : [product.image]);
+  const [activeImage, setActiveImage] = useState(gallery[0] ?? product.image);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const [selectedFormat, setSelectedFormat] = useState<string>(
     content.packagingOptions?.[0]?.title || "5L Bulk Jerrycan"
@@ -56,7 +51,7 @@ export default function ProductDetailClient({
   const customWhatsAppMsg = encodeURIComponent(
     `Hello, I would like to inquire about wholesale pricing and specifications for ${content.title} (Format: ${selectedFormat}).`
   );
-  const productWhatsAppUrl = `https://wa.me/212633760405?text=${customWhatsAppMsg}`;
+  const productWhatsAppUrl = `${whatsappUrl}?text=${customWhatsAppMsg}`;
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -96,10 +91,10 @@ export default function ProductDetailClient({
       }
     } catch {
       // Fallback for local development or static-only hosts without PHP:
-      // Opens mailto client directly to contact@moroccanskincare.com
+      // Opens the mail client addressed to CONTACT_EMAIL
       const mailSubject = `[Quote Request] ${content.title} - ${name}`;
       const mailBody = `Wholesale Quote Request Details:\n--------------------------------\nProduct: ${content.title}\nFull Name: ${name}\nEmail: ${email}\nPhone / WhatsApp: ${phone}\nDestination Country: ${country}\nPackaging Format: ${format}\nEstimated Quantity: ${qty}\nNotes: ${notes}\n`;
-      window.location.href = `mailto:contact@moroccanskincare.com?subject=${encodeURIComponent(
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(
         mailSubject
       )}&body=${encodeURIComponent(mailBody)}`;
       setFormSubmitted(true);
@@ -108,18 +103,34 @@ export default function ProductDetailClient({
     }
   };
 
+  const draftNotice =
+    product.status === "draft"
+      ? locale === "fr"
+        ? "Brouillon — disponibilité à confirmer. Page non indexée et non reliée au catalogue."
+        : locale === "ar"
+        ? "مسودة — التوفر قيد التأكيد. الصفحة غير مفهرسة وغير مرتبطة بالكتالوج."
+        : locale === "es"
+        ? "Borrador: disponibilidad por confirmar. Página no indexada ni enlazada desde el catálogo."
+        : "Draft — availability to be confirmed. This page is not indexed and not linked from the catalogue."
+      : null;
+
   return (
     <div className="bg-background text-foreground min-h-screen">
+      {draftNotice && (
+        <div role="status" className="mt-20 border-b border-amber-300 bg-amber-50 px-4 py-3 text-center text-sm font-medium text-amber-900">
+          {draftNotice}
+        </div>
+      )}
       {/* 1. Breadcrumb navigation */}
       <div className="border-b border-border/60 bg-muted/30 pt-24 md:pt-28 pb-4">
         <div className="container-narrow">
           <nav className="flex items-center flex-wrap gap-2 text-xs sm:text-sm text-muted-foreground">
             <Link href={`/${locale}/`} className="hover:text-primary transition-colors shrink-0">
-              {locale === "fr" ? "Accueil" : locale === "ar" ? "الرئيسية" : "Home"}
+              {locale === "es" ? "Inicio" : locale === "fr" ? "Accueil" : locale === "ar" ? "الرئيسية" : "Home"}
             </Link>
             <ChevronRight className="w-3.5 h-3.5 shrink-0 text-muted-foreground/60 rtl:rotate-180" />
             <Link href={`/${locale}/products/`} className="hover:text-primary transition-colors shrink-0">
-              {locale === "fr" ? "Produits" : locale === "ar" ? "المنتجات" : "Products"}
+              {locale === "es" ? "Productos" : locale === "fr" ? "Produits" : locale === "ar" ? "المنتجات" : "Products"}
             </Link>
             <ChevronRight className="w-3.5 h-3.5 shrink-0 text-muted-foreground/60 rtl:rotate-180" />
             <span className="text-foreground font-semibold">
@@ -147,9 +158,9 @@ export default function ProductDetailClient({
               </div>
 
               {/* Thumbnails */}
-              {product.gallery && product.gallery.length > 1 && (
+              {gallery.length > 1 && (
                 <div className="grid grid-cols-4 gap-3">
-                  {product.gallery.map((img, idx) => (
+                  {gallery.map((img, idx) => (
                     <button
                       key={idx}
                       onClick={() => setActiveImage(img)}
@@ -174,15 +185,15 @@ export default function ProductDetailClient({
               <div className="p-4 rounded-2xl bg-white border border-border/80 shadow-2xs space-y-2.5 text-xs text-foreground/80">
                 <div className="flex items-center gap-2.5">
                   <BadgeCheck className="w-4 h-4 text-emerald-600 shrink-0" />
-                  <span><strong>{locale === "fr" ? "Certification :" : locale === "ar" ? "الشهادات:" : "Certifications:"}</strong> {(content.specs?.certifications || product.specs.certifications).split(",")[0]}</span>
+                  <span><strong>{locale === "es" ? "Documentación:" : locale === "fr" ? "Documentation :" : locale === "ar" ? "الوثائق:" : "Documentation:"}</strong> {VERIFIED.certifications ? (content.specs?.certifications || product.specs.certifications).split(",")[0] : certificationText(undefined, locale)}</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <MapPin className="w-4 h-4 text-primary shrink-0" />
-                  <span><strong>{locale === "fr" ? "Origine :" : locale === "ar" ? "المنشأ:" : "Origin:"}</strong> {content.shortOrigin || content.specs?.origin || product.specs.origin}</span>
+                  <span><strong>{locale === "es" ? "Origen:" : locale === "fr" ? "Origine :" : locale === "ar" ? "المنشأ:" : "Origin:"}</strong> {content.shortOrigin || content.specs?.origin || product.specs.origin}</span>
                 </div>
                 <div className="flex items-center gap-2.5">
                   <Clock className="w-4 h-4 text-amber-600 shrink-0" />
-                  <span><strong>{locale === "fr" ? "Durabilité :" : locale === "ar" ? "الصلاحية:" : "Shelf Life:"}</strong> {content.specs?.shelfLife || product.specs.shelfLife}</span>
+                  <span><strong>{locale === "es" ? "Vida útil:" : locale === "fr" ? "Durabilité :" : locale === "ar" ? "الصلاحية:" : "Shelf Life:"}</strong> {content.specs?.shelfLife || product.specs.shelfLife}</span>
                 </div>
               </div>
             </div>
@@ -215,7 +226,7 @@ export default function ProductDetailClient({
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 p-4 rounded-2xl bg-muted/40 border border-border/70 text-xs">
                 <div className="min-w-0">
                   <span className="block text-muted-foreground text-[11px] font-medium mb-0.5">
-                    {locale === "fr" ? "Nom INCI" : locale === "ar" ? "الاسم العلمي (INCI)" : "INCI Name"}
+                    {locale === "es" ? "Nombre INCI" : locale === "fr" ? "Nom INCI" : locale === "ar" ? "الاسم العلمي (INCI)" : "INCI Name"}
                   </span>
                   <span className="font-semibold text-foreground block text-[12px] leading-snug break-words">
                     {product.specs.inci.split("/")[0].trim()}
@@ -223,7 +234,7 @@ export default function ProductDetailClient({
                 </div>
                 <div className="min-w-0">
                   <span className="block text-muted-foreground text-[11px] font-medium mb-0.5">
-                    {locale === "fr" ? "Méthode d'Extraction" : locale === "ar" ? "طريقة الاستخلاص" : "Extraction"}
+                    {locale === "es" ? "Extracción" : locale === "fr" ? "Méthode d'Extraction" : locale === "ar" ? "طريقة الاستخلاص" : "Extraction"}
                   </span>
                   <span className="font-semibold text-foreground block text-[12px] leading-snug break-words">
                     {content.shortExtraction || product.specs.extraction.split(",")[0]}
@@ -231,7 +242,7 @@ export default function ProductDetailClient({
                 </div>
                 <div className="min-w-0">
                   <span className="block text-muted-foreground text-[11px] font-medium mb-0.5">
-                    {locale === "fr" ? "Quantité Minimum (MOQ)" : locale === "ar" ? "الحد الأدنى للطلب (MOQ)" : "Minimum Order (MOQ)"}
+                    {locale === "es" ? "Pedido mínimo (MOQ)" : locale === "fr" ? "Quantité Minimum (MOQ)" : locale === "ar" ? "الحد الأدنى للطلب (MOQ)" : "Minimum Order (MOQ)"}
                   </span>
                   <span className="font-semibold text-emerald-700 block text-[12px] leading-snug break-words" dir="auto">
                     {content.moq || product.moq}
@@ -242,7 +253,7 @@ export default function ProductDetailClient({
               {/* Format Selection buttons */}
               <div>
                 <label className="block text-xs font-bold text-foreground uppercase tracking-wider mb-2">
-                  {locale === "fr" ? "Formats de Conditionnement Disponibles :" : locale === "ar" ? "خيارات وأحجام التعبئة المتاحة:" : "Available Packaging Formats:"}
+                  {locale === "es" ? "Formatos de envase disponibles:" : locale === "fr" ? "Formats de Conditionnement Disponibles :" : locale === "ar" ? "خيارات وأحجام التعبئة المتاحة:" : "Available Packaging Formats:"}
                 </label>
                 <div className="flex flex-wrap gap-2">
                   {content.packagingOptions?.map((opt) => (
@@ -267,7 +278,7 @@ export default function ProductDetailClient({
                 <a href="#rfq-section" className="flex-1">
                   <Button variant="moroccan" size="lg" className="w-full rounded-xl py-3 text-sm sm:text-base font-semibold shadow-md">
                     <FileText className="me-2 h-4 w-4" />
-                    {locale === "fr" ? "Demander un Devis & Tarifs" : locale === "ar" ? "طلب عرض أسعار وعينات" : "Request Wholesale Quote"}
+                    {locale === "es" ? "Solicitar presupuesto mayorista" : locale === "fr" ? "Demander un Devis & Tarifs" : locale === "ar" ? "طلب عرض أسعار وعينات" : "Request Wholesale Quote"}
                     <ArrowRight className="ms-2 h-4 w-4" />
                   </Button>
                 </a>
@@ -280,7 +291,7 @@ export default function ProductDetailClient({
                 >
                   <Button variant="outline" size="lg" className="w-full rounded-xl py-3 text-sm sm:text-base font-semibold border-emerald-500/40 text-emerald-700 bg-emerald-50/50 hover:bg-emerald-100/50">
                     <WhatsAppIcon className="me-2 h-4 w-4" />
-                    {locale === "fr" ? "Devis Express sur WhatsApp" : locale === "ar" ? "مراسلة عبر واتساب" : "Chat on WhatsApp"}
+                    {locale === "es" ? "Escribir por WhatsApp" : locale === "fr" ? "Devis Express sur WhatsApp" : locale === "ar" ? "مراسلة عبر واتساب" : "Chat on WhatsApp"}
                   </Button>
                 </a>
               </div>
@@ -289,11 +300,7 @@ export default function ProductDetailClient({
               <div className="flex items-center gap-2 text-xs text-muted-foreground pt-1">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 <span>
-                  {locale === "fr"
-                    ? "Échantillons gratuits disponibles • Expédition express mondiale (DHL/FedEx) • Documents COA & MSDS inclus"
-                    : locale === "ar"
-                    ? "عينات مجانية متوفرة • شحن دولي سريع عبر DHL/FedEx • توفير شهادات COA و MSDS مع كل شحنة"
-                    : "Free lab sample kits available • Fast worldwide air/sea export • Complete COA & MSDS documentation"}
+                  {locale === "es" ? "Muestras disponibles bajo petición • Exportación aérea y marítima • Documentación COA y FDS" : locale === "fr" ? "Échantillons sur demande • Export aérien et maritime • Documents COA & FDS" : locale === "ar" ? "عينات عند الطلب • شحن جوي وبحري دولي • وثائق COA و MSDS" : "Samples available on request • Worldwide air & sea export • COA & MSDS documentation"}
                 </span>
               </div>
             </div>
@@ -306,10 +313,10 @@ export default function ProductDetailClient({
         <div className="container-narrow">
           <div className="max-w-4xl mx-auto space-y-6">
             <span className="text-xs font-bold text-primary tracking-widest uppercase block">
-              {locale === "fr" ? "Description & Origine" : locale === "ar" ? "نبذة وتفاصيل الإنتاج" : "Detailed Botanical Profile"}
+              {locale === "es" ? "Perfil botánico detallado" : locale === "fr" ? "Description & Origine" : locale === "ar" ? "نبذة وتفاصيل الإنتاج" : "Detailed Botanical Profile"}
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-              {locale === "fr" ? `À Propos de ${content.title}` : locale === "ar" ? `حول ${content.title}` : `About ${content.title}`}
+              {locale === "es" ? `Acerca de ${content.title}` : locale === "fr" ? `À Propos de ${content.title}` : locale === "ar" ? `حول ${content.title}` : `About ${content.title}`}
             </h2>
             <div className="prose prose-slate max-w-none text-muted-foreground leading-relaxed text-sm sm:text-base">
               <p>{content.overview}</p>
@@ -323,10 +330,10 @@ export default function ProductDetailClient({
         <div className="container-narrow">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">
-              {locale === "fr" ? "Efficacité & Propriétés" : locale === "ar" ? "الفوائد والخصائص العلاجية" : "Proven Therapeutic Benefits"}
+              {locale === "es" ? "Beneficios cosméticos" : locale === "fr" ? "Bienfaits Cosmétiques" : locale === "ar" ? "الفوائد التجميلية" : "Cosmetic Benefits"}
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-              {locale === "fr" ? "Pourquoi Choisir Cet Ingrédient Pur ?" : locale === "ar" ? "لماذا تختار هذا المستحضر الطبيعي؟" : "Key Functional & Cosmetic Benefits"}
+              {locale === "es" ? "Principales beneficios cosméticos y funcionales" : locale === "fr" ? "Pourquoi Choisir Cet Ingrédient Pur ?" : locale === "ar" ? "لماذا تختار هذا المستحضر الطبيعي؟" : "Key Functional & Cosmetic Benefits"}
             </h2>
           </div>
 
@@ -351,16 +358,92 @@ export default function ProductDetailClient({
         </div>
       </section>
 
+      {/* 4a. Variants (e.g. scented black soaps) */}
+      {content.variants?.length ? (
+        <section className="py-12 md:py-16 bg-white border-t border-border/80">
+          <div className="container-narrow">
+            <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-8">
+              {locale === "es" ? "Variantes disponibles" : locale === "fr" ? "Variantes disponibles" : locale === "ar" ? "الأنواع المتوفرة" : "Available variants"}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+              {content.variants.map((v) => (
+                <div key={v.name} className="flex gap-4 rounded-lg border border-border bg-card p-4">
+                  {v.image ? (
+                    <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-md bg-muted">
+                      <Image src={v.image} alt={v.name} fill sizes="80px" className="object-cover" />
+                    </div>
+                  ) : null}
+                  <div>
+                    <h3 className="font-semibold text-foreground">{v.name}</h3>
+                    <p className="text-sm text-muted-foreground leading-relaxed">{v.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {/* 4b. Applications, usage instructions & precautions */}
+      {(content.applications?.length || content.usage?.length || content.precautions?.length) ? (
+        <section className="py-12 md:py-16 bg-white border-t border-border/80">
+          <div className="container-narrow">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {content.applications?.length ? (
+                <div className="p-6 rounded-2xl border border-border bg-card">
+                  <h2 className="text-lg font-bold text-foreground mb-4">
+                    {locale === "es" ? "Aplicaciones" : locale === "fr" ? "Applications" : locale === "ar" ? "مجالات الاستعمال" : "Applications"}
+                  </h2>
+                  <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed">
+                    {content.applications.map((item) => (
+                      <li key={item} className="flex gap-2"><CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" /><span>{item}</span></li>
+                    ))}
+                  </ul>
+                </div>
+              ) : null}
+              {content.usage?.length ? (
+                <div className="p-6 rounded-2xl border border-border bg-card">
+                  <h2 className="text-lg font-bold text-foreground mb-4">
+                    {locale === "es" ? "Modo de uso" : locale === "fr" ? "Mode d'emploi" : locale === "ar" ? "طريقة الاستعمال" : "How to Use"}
+                  </h2>
+                  <ol className="space-y-3 text-sm text-muted-foreground leading-relaxed">
+                    {content.usage.map((step, i) => (
+                      <li key={step} className="flex gap-3"><span className="w-6 h-6 rounded-full bg-primary/10 text-primary text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span><span>{step}</span></li>
+                    ))}
+                  </ol>
+                </div>
+              ) : null}
+              {content.precautions?.length ? (
+                <div className="p-6 rounded-2xl border border-border bg-card">
+                  <h2 className="text-lg font-bold text-foreground mb-4">
+                    {locale === "es" ? "Precauciones y conservación" : locale === "fr" ? "Précautions & conservation" : locale === "ar" ? "الاحتياطات والتخزين" : "Precautions & Storage"}
+                  </h2>
+                  <ul className="space-y-2 text-sm text-muted-foreground leading-relaxed">
+                    {content.precautions.map((item) => (
+                      <li key={item} className="flex gap-2"><ShieldCheck className="w-4 h-4 text-primary shrink-0 mt-0.5" /><span>{item}</span></li>
+                    ))}
+                  </ul>
+                  <Link href={`/${locale}/benefits/#${product.slug}`} className="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-primary hover:underline">
+                    {locale === "es" ? "Guía de beneficios del ingrediente" : locale === "fr" ? "Guide des bienfaits de l'ingrédient" : locale === "ar" ? "دليل فوائد المكوّن" : "Ingredient benefits guide"}
+                    <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                  </Link>
+                </div>
+              ) : null}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
       {/* 5. Technical Specifications Table */}
       <section className="py-12 md:py-16 bg-white border-t border-border/80">
         <div className="container-narrow">
           <div className="max-w-4xl mx-auto">
             <div className="text-center mb-10">
               <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">
-                {locale === "fr" ? "Fiche Technique & Conformité" : locale === "ar" ? "المواصفات الفنية والمخبرية" : "B2B Technical Specifications"}
+                {locale === "es" ? "Especificaciones técnicas B2B" : locale === "fr" ? "Fiche Technique & Conformité" : locale === "ar" ? "المواصفات الفنية والمخبرية" : "B2B Technical Specifications"}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                {locale === "fr" ? "Spécifications & Contrôle Qualité" : locale === "ar" ? "جدول المعايير والمطابقة المخبرية" : "Laboratory Specifications & Quality Parameters"}
+                {locale === "es" ? "Especificaciones y parámetros de calidad" : locale === "fr" ? "Spécifications & Contrôle Qualité" : locale === "ar" ? "جدول المعايير والمطابقة المخبرية" : "Laboratory Specifications & Quality Parameters"}
               </h2>
             </div>
 
@@ -380,27 +463,27 @@ export default function ProductDetailClient({
                     <td className="py-3.5 px-4 text-foreground/90 font-mono text-xs">{product.specs.casNumber}</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Méthode d'Extraction" : locale === "ar" ? "طريقة الاستخلاص" : "Extraction Method"}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Método de extracción" : locale === "fr" ? "Méthode d'Extraction" : locale === "ar" ? "طريقة الاستخلاص" : "Extraction Method"}</td>
                     <td className="py-3.5 px-4 text-foreground/90">{content.specs?.extraction || product.specs.extraction}</td>
                   </tr>
                   <tr className="bg-muted/30">
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Région d'Origine" : locale === "ar" ? "منطقة المنشأ والإنتاج" : "Geographical Origin"}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Origen geográfico" : locale === "fr" ? "Région d'Origine" : locale === "ar" ? "منطقة المنشأ والإنتاج" : "Geographical Origin"}</td>
                     <td className="py-3.5 px-4 text-foreground/90">{content.specs?.origin || product.specs.origin}</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Grade & Pureté" : locale === "ar" ? "درجة الجودة والنقاوة" : "Quality Grade"}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Grado de calidad" : locale === "fr" ? "Grade & Pureté" : locale === "ar" ? "درجة الجودة والنقاوة" : "Quality Grade"}</td>
                     <td className="py-3.5 px-4 text-foreground/90">{content.specs?.grade || product.specs.grade}</td>
                   </tr>
                   <tr className="bg-muted/30">
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Certifications & Normes" : locale === "ar" ? "الشهادات والاعتمادات" : "Certifications"}</td>
-                    <td className="py-3.5 px-4 text-emerald-700 font-semibold">{content.specs?.certifications || product.specs.certifications}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Certificaciones" : locale === "fr" ? "Certifications & Normes" : locale === "ar" ? "الشهادات والاعتمادات" : "Certifications"}</td>
+                    <td className="py-3.5 px-4 text-foreground">{certificationText(content.specs?.certifications || product.specs.certifications, locale)}</td>
                   </tr>
                   <tr>
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Durée de Conservation" : locale === "ar" ? "مدة الصلاحية والتخزين" : "Shelf Life"}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Vida útil" : locale === "fr" ? "Durée de Conservation" : locale === "ar" ? "مدة الصلاحية والتخزين" : "Shelf Life"}</td>
                     <td className="py-3.5 px-4 text-foreground/90">{content.specs?.shelfLife || product.specs.shelfLife}</td>
                   </tr>
                   <tr className="bg-muted/30">
-                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "fr" ? "Aspect & Odeur" : locale === "ar" ? "المظهر والرائحة الطبيعية" : "Appearance & Aroma"}</td>
+                    <td className="py-3.5 px-4 font-bold text-foreground">{locale === "es" ? "Aspecto y aroma" : locale === "fr" ? "Aspect & Odeur" : locale === "ar" ? "المظهر والرائحة الطبيعية" : "Appearance & Aroma"}</td>
                     <td className="py-3.5 px-4 text-foreground/90">{content.specs?.appearance || product.specs.appearance}</td>
                   </tr>
                 </tbody>
@@ -415,10 +498,10 @@ export default function ProductDetailClient({
         <div className="container-narrow">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">
-              {locale === "fr" ? "Conditionnements & Marque Blanche" : locale === "ar" ? "التعبئة الصناعية والعلامة الخاصة" : "Wholesale Packaging & OEM"}
+              {locale === "es" ? "Envases mayoristas y OEM" : locale === "fr" ? "Conditionnements & Marque Blanche" : locale === "ar" ? "التعبئة الصناعية والعلامة الخاصة" : "Wholesale Packaging & OEM"}
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-              {locale === "fr" ? "Solutions de Conditionnement Flexibles" : locale === "ar" ? "خيارات التعبئة بالجملة وخدمة OEM" : "Bulk Formats & Turnkey Private Label"}
+              {locale === "es" ? "Formatos a granel y marca propia llave en mano" : locale === "fr" ? "Solutions de Conditionnement Flexibles" : locale === "ar" ? "خيارات التعبئة بالجملة وخدمة OEM" : "Bulk Formats & Turnkey Private Label"}
             </h2>
           </div>
 
@@ -447,7 +530,7 @@ export default function ProductDetailClient({
                 </p>
                 {pkg.moq && (
                   <div className="pt-3 border-t border-border text-xs font-bold text-emerald-700" dir="auto">
-                    {locale === "fr" ? "Commande Min. : " : locale === "ar" ? "الحد الأدنى للطلب: " : "MOQ: "}
+                    {locale === "es" ? "MOQ: " : locale === "fr" ? "Commande Min. : " : locale === "ar" ? "الحد الأدنى للطلب: " : "MOQ: "}
                     {pkg.moq}
                   </div>
                 )}
@@ -464,17 +547,13 @@ export default function ProductDetailClient({
             <div className="text-center mb-8">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-primary/10 text-primary uppercase tracking-widest mb-3">
                 <Building2 className="w-3.5 h-3.5" />
-                {locale === "fr" ? "Devis Fabricant Direct" : locale === "ar" ? "طلب عرض أسعار رسمي مباشر" : "Direct Manufacturer RFQ"}
+                {locale === "es" ? "Solicitud de presupuesto" : locale === "fr" ? "Devis Fabricant Direct" : locale === "ar" ? "طلب عرض أسعار رسمي مباشر" : "Direct Manufacturer RFQ"}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                {locale === "fr" ? `Demandez un Devis pour ${content.title}` : locale === "ar" ? `اطلب عرض أسعار لـ ${content.title}` : `Request Wholesale Quote for ${content.title}`}
+                {locale === "es" ? `Solicite presupuesto mayorista de ${content.title}` : locale === "fr" ? `Demandez un Devis pour ${content.title}` : locale === "ar" ? `اطلب عرض أسعار لـ ${content.title}` : `Request Wholesale Quote for ${content.title}`}
               </h2>
               <p className="text-xs sm:text-sm text-muted-foreground mt-2">
-                {locale === "fr"
-                  ? "Nos spécialistes export vous répondent avec notre catalogue complet et grille tarifaire sous 12h."
-                  : locale === "ar"
-                  ? "يقوم فريق التصدير بالرد بعرض الأسعار الكامل والكتالوج خلال أقل من 12 ساعة."
-                  : "Direct wholesale pricing, batch COA, and free sample requests processed within 12 hours."}
+                {locale === "es" ? "Precios mayoristas, COA por lote y solicitudes de muestras, atendidos por nuestro equipo de exportación." : locale === "fr" ? "Notre équipe export vous répond avec le catalogue et la grille tarifaire." : locale === "ar" ? "يرد فريق التصدير بعرض الأسعار والكتالوج." : "Wholesale pricing, batch COA and sample requests handled by our export team."}
               </p>
             </div>
 
@@ -482,14 +561,10 @@ export default function ProductDetailClient({
               <div className="p-8 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-4">
                 <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto" />
                 <h3 className="text-lg font-bold text-emerald-900">
-                  {locale === "fr" ? "Demande Envoyée avec Succès !" : locale === "ar" ? "تم إرسال طلبكم بنجاح!" : "Quote Request Received!"}
+                  {locale === "es" ? "¡Solicitud recibida!" : locale === "fr" ? "Demande Envoyée avec Succès !" : locale === "ar" ? "تم إرسال طلبكم بنجاح!" : "Quote Request Received!"}
                 </h3>
                 <p className="text-xs sm:text-sm text-emerald-700">
-                  {locale === "fr"
-                    ? "Notre équipe export a bien reçu votre demande et vous répondra à l'adresse contact@moroccanskincare.com sous 12h."
-                    : locale === "ar"
-                    ? "توصل فريقنا بطلبكم وسيتواصل معكم عبر البريد الإلكتروني contact@moroccanskincare.com أو الواتساب خلال أقل من 12 ساعة."
-                    : "Our export desk has received your request and will follow up from contact@moroccanskincare.com within 12 hours."}
+                  {locale === "es" ? `Su cliente de correo se ha abierto con la solicitud preparada. Envíela a ${CONTACT_EMAIL} o escríbanos por WhatsApp.` : locale === "fr" ? `Votre demande est prête. Si votre messagerie s'est ouverte, cliquez sur envoyer ; vous pouvez aussi nous écrire à ${CONTACT_EMAIL} ou sur WhatsApp.` : locale === "ar" ? `طلبكم جاهز. إذا فُتح تطبيق البريد، يرجى الضغط على إرسال، ويمكنكم أيضاً مراسلتنا على ${CONTACT_EMAIL} أو عبر واتساب.` : `Your request is ready. If your email app opened, please press send; you can also reach us at ${CONTACT_EMAIL} or on WhatsApp.`}
                 </p>
                 <div className="pt-2">
                   <a
@@ -499,7 +574,7 @@ export default function ProductDetailClient({
                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition-colors shadow-sm"
                   >
                     <WhatsAppIcon className="w-4 h-4" />
-                    {locale === "fr" ? "Discuter directement sur WhatsApp" : locale === "ar" ? "تأكيد واستفسار مباشر عبر الواتساب" : "Chat Directly on WhatsApp"}
+                    {locale === "es" ? "Escribir directamente por WhatsApp" : locale === "fr" ? "Discuter directement sur WhatsApp" : locale === "ar" ? "تأكيد واستفسار مباشر عبر الواتساب" : "Chat Directly on WhatsApp"}
                   </a>
                 </div>
               </div>
@@ -507,10 +582,10 @@ export default function ProductDetailClient({
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "Nom Complet *" : locale === "ar" ? "الاسم الكامل *" : "Full Name *"}
+                    <label htmlFor="quote-name" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "Nombre completo *" : locale === "fr" ? "Nom Complet *" : locale === "ar" ? "الاسم الكامل *" : "Full Name *"}
                     </label>
-                    <input
+                    <input id="quote-name"
                       type="text"
                       name="name"
                       required
@@ -520,10 +595,10 @@ export default function ProductDetailClient({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "E-mail Professionnel *" : locale === "ar" ? "البريد الإلكتروني *" : "Business Email *"}
+                    <label htmlFor="quote-email" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "Correo profesional *" : locale === "fr" ? "E-mail Professionnel *" : locale === "ar" ? "البريد الإلكتروني *" : "Business Email *"}
                     </label>
-                    <input
+                    <input id="quote-email"
                       type="email"
                       name="email"
                       required
@@ -535,10 +610,10 @@ export default function ProductDetailClient({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "Numéro Téléphone / WhatsApp" : locale === "ar" ? "رقم الهاتف / واتساب" : "Phone / WhatsApp (with country code)"}
+                    <label htmlFor="quote-phone" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "Teléfono / WhatsApp (con prefijo)" : locale === "fr" ? "Numéro Téléphone / WhatsApp" : locale === "ar" ? "رقم الهاتف / واتساب" : "Phone / WhatsApp (with country code)"}
                     </label>
-                    <input
+                    <input id="quote-phone"
                       type="tel"
                       name="phone"
                       placeholder="+1 (555) 000-0000"
@@ -547,10 +622,10 @@ export default function ProductDetailClient({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "Pays de Destination" : locale === "ar" ? "بلد الاستيراد" : "Destination Country"}
+                    <label htmlFor="quote-country" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "País de destino" : locale === "fr" ? "Pays de Destination" : locale === "ar" ? "بلد الاستيراد" : "Destination Country"}
                     </label>
-                    <input
+                    <input id="quote-country"
                       type="text"
                       name="country"
                       placeholder="e.g. United States, France, UAE"
@@ -561,10 +636,10 @@ export default function ProductDetailClient({
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "Format Souhaité" : locale === "ar" ? "نوع العبوة المطلوبة" : "Packaging Requirement"}
+                    <label htmlFor="quote-format" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "Formato de envase" : locale === "fr" ? "Format Souhaité" : locale === "ar" ? "نوع العبوة المطلوبة" : "Packaging Requirement"}
                     </label>
-                    <input
+                    <input id="quote-format"
                       type="text"
                       name="format"
                       value={selectedFormat}
@@ -574,10 +649,10 @@ export default function ProductDetailClient({
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-foreground mb-1.5">
-                      {locale === "fr" ? "Volume / Quantité Estimée" : locale === "ar" ? "الكمية التقديرية" : "Estimated Quantity"}
+                    <label htmlFor="quote-quantity" className="block text-xs font-semibold text-foreground mb-1.5">
+                      {locale === "es" ? "Cantidad estimada" : locale === "fr" ? "Volume / Quantité Estimée" : locale === "ar" ? "الكمية التقديرية" : "Estimated Quantity"}
                     </label>
-                    <input
+                    <input id="quote-quantity"
                       type="text"
                       name="quantity"
                       value={quantity}
@@ -589,10 +664,10 @@ export default function ProductDetailClient({
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-foreground mb-1.5">
-                    {locale === "fr" ? "Message ou Spécifications Particulières" : locale === "ar" ? "ملاحظات أو متطلبات خاصة" : "Project Details / Specific Formulation Needs"}
+                  <label htmlFor="quote-notes" className="block text-xs font-semibold text-foreground mb-1.5">
+                    {locale === "es" ? "Detalles del proyecto / necesidades de formulación" : locale === "fr" ? "Message ou Spécifications Particulières" : locale === "ar" ? "ملاحظات أو متطلبات خاصة" : "Project Details / Specific Formulation Needs"}
                   </label>
-                  <textarea
+                  <textarea id="quote-notes"
                     rows={3}
                     name="notes"
                     placeholder="Tell us about your brand, private label requirements, target timeline, or sample requests..."
@@ -603,8 +678,8 @@ export default function ProductDetailClient({
                 <Button variant="moroccan" size="lg" type="submit" disabled={isSubmitting} className="w-full rounded-xl py-3.5 font-bold shadow-md cursor-pointer">
                   <Send className="me-2 h-4 w-4" />
                   {isSubmitting
-                    ? (locale === "fr" ? "Envoi en cours..." : locale === "ar" ? "جاري إرسال الطلب..." : "Submitting Request...")
-                    : (locale === "fr" ? "Envoyer la Demande de Devis" : locale === "ar" ? "إرسال طلب التسعيرة الآن" : "Submit Wholesale Quote Request")}
+                    ? (locale === "es" ? "Enviando..." : locale === "fr" ? "Envoi en cours..." : locale === "ar" ? "جاري إرسال الطلب..." : "Submitting Request...")
+                    : (locale === "es" ? "Enviar solicitud de presupuesto" : locale === "fr" ? "Envoyer la Demande de Devis" : locale === "ar" ? "إرسال طلب التسعيرة الآن" : "Submit Wholesale Quote Request")}
                 </Button>
               </form>
             )}
@@ -619,10 +694,10 @@ export default function ProductDetailClient({
             <div className="max-w-3xl mx-auto">
               <div className="text-center mb-10">
                 <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">
-                  {locale === "fr" ? "Questions Fréquentes" : locale === "ar" ? "الأسئلة الشائعة" : "B2B Buyer FAQ"}
+                  {locale === "es" ? "Preguntas de compradores B2B" : locale === "fr" ? "Questions Fréquentes" : locale === "ar" ? "الأسئلة الشائعة" : "B2B Buyer FAQ"}
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                  {locale === "fr" ? "Questions Fréquemment Posées" : locale === "ar" ? "إجابات على أكثر الأسئلة شيوعاً" : "Frequently Asked Questions"}
+                  {locale === "es" ? "Preguntas frecuentes" : locale === "fr" ? "Questions Fréquemment Posées" : locale === "ar" ? "إجابات على أكثر الأسئلة شيوعاً" : "Frequently Asked Questions"}
                 </h2>
               </div>
 
@@ -667,10 +742,10 @@ export default function ProductDetailClient({
           <div className="container-narrow">
             <div className="text-center max-w-2xl mx-auto mb-10">
               <span className="text-xs font-bold text-primary tracking-widest uppercase mb-2 block">
-                {locale === "fr" ? "Produits Complémentaires" : locale === "ar" ? "منتجات مغربية متكاملة" : "Complementary Moroccan Botanicals"}
+                {locale === "es" ? "Ingredientes marroquíes complementarios" : locale === "fr" ? "Produits Complémentaires" : locale === "ar" ? "منتجات مغربية متكاملة" : "Complementary Moroccan Botanicals"}
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-foreground">
-                {locale === "fr" ? "Explorez Notre Gamme de Soins" : locale === "ar" ? "منتجات أخرى قد تهمكم" : "Frequently Sourced Together"}
+                {locale === "es" ? "Productos relacionados" : locale === "fr" ? "Explorez Notre Gamme de Soins" : locale === "ar" ? "منتجات أخرى قد تهمكم" : "Frequently Sourced Together"}
               </h2>
             </div>
 
@@ -702,7 +777,7 @@ export default function ProductDetailClient({
                         {relContent.lead}
                       </p>
                       <span className="inline-flex items-center text-xs font-bold text-primary mt-auto gap-1 group-hover:translate-x-1 transition-transform">
-                        {locale === "fr" ? "Voir la Fiche Produit" : locale === "ar" ? "عرض تفاصيل المنتج" : "View Specifications"}
+                        {locale === "es" ? "Ver especificaciones" : locale === "fr" ? "Voir la Fiche Produit" : locale === "ar" ? "عرض تفاصيل المنتج" : "View Specifications"}
                         <ArrowRight className="w-3.5 h-3.5" />
                       </span>
                     </div>

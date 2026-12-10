@@ -1,12 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import { Plus, Minus, HelpCircle } from "lucide-react";
+import { Plus, Minus } from "lucide-react";
 import { useDictionary } from "@/providers/LocaleProvider";
 
 const FAQSection = () => {
   const t = useDictionary();
-  const faq = t.faqSection as any;
+  const faq = t.faqSection;
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   if (!faq || !faq.items) return null;
@@ -16,12 +16,12 @@ const FAQSection = () => {
   };
 
   return (
-    <section id="faq" className="section-padding bg-gradient-to-b from-[#FAF9F6] via-white to-[#FAF9F6] border-t border-border/50">
+    <section id="faq" className="section-padding bg-background border-t border-border/50">
       <div className="container-narrow">
         <div className="max-w-3xl mx-auto">
           {/* Header */}
           <div className="text-center mb-12">
-            <span className="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold text-primary bg-primary/10 tracking-widest uppercase mb-4 border border-primary/20">
+            <span className="mb-2 block text-xs font-semibold uppercase tracking-widest text-primary">
               {faq.badge || "Clear Answers for B2B Buyers"}
             </span>
             <h2 className="text-3xl sm:text-4xl font-bold text-foreground tracking-tight mb-4">

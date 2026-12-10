@@ -50,9 +50,9 @@ const Header = () => {
               <Image
                 src={logoHorizontal}
                 alt="Moroccan Skin Care - Premium natural skincare manufacturer and wholesale supplier"
-                width={200}
-                height={64}
-                className="h-14 md:h-16 w-auto"
+                width={220}
+                height={76}
+                className="h-16 md:h-[76px] w-auto"
                 priority
               />
             </Link>

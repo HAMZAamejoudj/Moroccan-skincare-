@@ -74,12 +74,12 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                         <Link href={p("/products/")}>{h.hero.secondaryCta}</Link>
                       </Button>
                     </div>
-                    <dl className="grid grid-cols-2 gap-x-8 gap-y-6 sm:grid-cols-4">
+                    <dl className="flex flex-wrap items-start gap-x-8 gap-y-5">
                       {h.hero.facts.map((f) => (
-                        <div key={f.label}>
+                        <div key={f.label} className="min-w-[100px] max-w-[160px]">
                           <dt className="sr-only">{f.label}</dt>
-                          <dd className="text-xl font-bold text-foreground" dir="ltr">{f.value}</dd>
-                          <dd className="mt-1 text-xs leading-relaxed text-muted-foreground">{f.label}</dd>
+                          <dd className="text-lg font-bold text-foreground whitespace-nowrap" dir="ltr">{f.value}</dd>
+                          <dd className="mt-1 text-xs leading-snug text-muted-foreground">{f.label}</dd>
                         </div>
                       ))}
                     </dl>

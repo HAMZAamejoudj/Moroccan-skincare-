@@ -83,7 +83,7 @@ function buildOrganization() {
     sameAs: [...SOCIAL_PROFILES],
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Lot 377 N° 3/6 Sidi Ghanem, Zone industriel",
+      streetAddress: "Zone industriel",
       addressLocality: "Marrakesh",
       postalCode: "40110",
       addressCountry: "MA",

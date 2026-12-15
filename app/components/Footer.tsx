@@ -143,7 +143,7 @@ const Footer = () => {
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 text-[#d8be74] mt-1 flex-shrink-0" />
                 <span className="text-white/75 text-sm leading-snug">
-                  Lot 377 N° 3/6 Sidi Ghanem, Zone industriel, 40110 Marrakesh, Morocco
+                  Zone industriel, 40110 Marrakesh, Morocco
                 </span>
               </li>
               <li className="flex items-center gap-3">

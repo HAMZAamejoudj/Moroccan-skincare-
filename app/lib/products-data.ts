@@ -5432,6 +5432,694 @@ export const PRODUCTS_DATA: ProductData[] = [
         "shortExtraction": "Semillas prensadas en frío",
         "shortOrigin": "Origen según lote"
       }
+    },
+    {
+      "slug": "face-cleanser",
+      "category": "skincare",
+      "image": "/image/face-cleanser.webp",
+      "gallery": ["/image/face-cleanser.webp"],
+      "bestFor": "Daily facial cleansing for normal to oily skin, private label skincare lines",
+      "formats": "200ml pump bottles (OEM), 5L & 25L bulk jerrycans",
+      "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+      "specs": {
+        "inci": "Aqua, Glycerin, Coco-Glucoside, Cocamidopropyl Betaine, Salicylic Acid, Panthenol",
+        "botanicalName": "Formulated Cosmetic Gel Cleanser",
+        "casNumber": "Mixture / Finished Formulation",
+        "extraction": "Cold-process gentle surfactant blending",
+        "origin": "Formulated & Manufactured in Morocco",
+        "grade": "Finished Cosmetic Grade (Normal to Oily Skin)",
+        "certifications": "Batch COA and SDS; certification documents on request",
+        "shelfLife": "24 months unopened in cool, dry storage",
+        "appearance": "Clear translucent amber-orange gel with mild fresh scent"
+      },
+      "en": {
+        "title": "Face Cleanser (Normal to Oily Skin)",
+        "metaTitle": "Private Label Face Cleanser Wholesale | Moroccan Skin Care",
+        "metaDescription": "Wholesale gentle foaming face cleanser for normal to oily skin. Available in 200ml OEM pump bottles or bulk drums for skincare brands.",
+        "badge": "Facial Care · OEM & Bulk",
+        "subtitle": "Penetrating, thorough facial cleanser for normal to oily skin",
+        "lead": "A balanced, non-stripping facial gel cleanser formulated for normal to oily skin. Removes excess sebum and daily impurities while leaving the complexion fresh and comfortable.",
+        "overview": "Our Face Cleanser is developed for skincare brands, spas, and distributors looking for a ready-to-brand daily facial wash. Supplied in 200ml pump bottles or bulk containers for custom filling.",
+        "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+        "shortExtraction": "Gentle surfactant blend",
+        "shortOrigin": "Morocco",
+        "specs": {
+          "extraction": "Cold-process gentle surfactant blending",
+          "origin": "Formulated & Manufactured in Morocco",
+          "grade": "Cosmetic Grade — Normal to Oily Skin",
+          "certifications": "Batch COA and SDS; certification documents on request",
+          "shelfLife": "24 months unopened",
+          "appearance": "Clear translucent amber-orange gel"
+        },
+        "benefits": [
+          { "title": "Balanced Sebum Control", "description": "Clears excess surface oil and pore buildup without leaving skin tight or dry." },
+          { "title": "Gentle Daily Formula", "description": "Mild plant-derived surfactants suitable for morning and evening cleansing routines." },
+          { "title": "Private Label Ready", "description": "Supplied in 200ml pump bottles with custom label options or bulk 5L/25L jerrycans." }
+        ],
+        "applications": [
+          "Daily facial cleansing for normal, combination, and oily skin types",
+          "Private label and OEM skincare brand launches",
+          "Spa facial prep before clay masks and serums"
+        ],
+        "packagingOptions": [
+          { "title": "200ml Pump Bottle (OEM)", "description": "Ready-to-label 200ml (6.7 fl. oz.) bottle with white dispenser pump.", "moq": "50 Units" },
+          { "title": "Bulk Jerrycans (5L / 25L)", "description": "HDPE containers for local filling and spa back-bar refilling.", "moq": "5 Liters" }
+        ],
+        "faq": [
+          { "q": "Can we customize the label and bottle size?", "a": "Yes, we offer custom labeling on 200ml pump bottles starting at 50 units, as well as bulk supply for your own packaging." },
+          { "q": "What skin types is this cleanser formulated for?", "a": "It is formulated specifically for normal, combination, and oily skin." }
+        ]
+      },
+      "fr": {
+        "title": "Nettoyant Visage (Peaux Normales à Grasses)",
+        "metaTitle": "Nettoyant Visage Marque Blanche & Vrac | Moroccan Skin Care",
+        "metaDescription": "Gel nettoyant visage doux pour peaux normales à grasses en gros et marque blanche. Flacons pompe 200ml ou bidons vrac.",
+        "badge": "Soin Visage · OEM & Vrac",
+        "subtitle": "Gel nettoyant purifiant doux pour peaux normales à grasses",
+        "lead": "Un gel nettoyant visage équilibré conçu pour les peaux normales à grasses. Élimine l'excès de sébum et les impuretés quotidiennes tout en respectant la barrière cutanée.",
+        "overview": "Notre Nettoyant Visage est destiné aux marques cosmétiques, spas et distributeurs recherchant un soin lavant prêt à commercialiser en marque blanche ou en vrac.",
+        "moq": "50 Unités (OEM) / 5 Litres (Vrac)",
+        "shortExtraction": "Base lavante douce",
+        "shortOrigin": "Maroc",
+        "specs": {
+          "extraction": "Mélange à froid de tensioactifs doux",
+          "origin": "Formulé et fabriqué au Maroc",
+          "grade": "Grade Cosmétique — Peaux Normales à Grasses",
+          "certifications": "COA et FDS par lot ; documents sur demande",
+          "shelfLife": "24 mois fermé",
+          "appearance": "Gel translucide ambré"
+        },
+        "benefits": [
+          { "title": "Régulation du Sébum", "description": "Nettoie les pores et l'excès de sébum sans dessécher la peau." },
+          { "title": "Formule Douce Quotidienne", "description": "Tensioactifs doux d'origine végétale adaptés à un usage matin et soir." },
+          { "title": "Prêt pour Marque Blanche", "description": "Disponible en flacon pompe 200ml personnalisé ou en bidons vrac 5L/25L." }
+        ],
+        "applications": [
+          "Nettoyage quotidien des peaux normales, mixtes et grasses",
+          "Lancement de gammes cosmétiques en marque blanche",
+          "Préparation du visage en spa avant les masques à l'argile"
+        ],
+        "packagingOptions": [
+          { "title": "Flacon Pompe 200ml (OEM)", "description": "Flacon 200ml prêt à étiqueter avec pompe distributrice blanche.", "moq": "50 Unités" },
+          { "title": "Bidons Vrac (5L / 25L)", "description": "Bidons PEHD pour conditionnement local ou usage cabine.", "moq": "5 Litres" }
+        ],
+        "faq": [
+          { "q": "Pouvons-nous personnaliser l'étiquette ?", "a": "Oui, l'étiquetage personnalisé est disponible dès 50 unités en format 200ml." },
+          { "q": "Pour quel type de peau est-il adapté ?", "a": "Il est formulé pour les peaux normales, mixtes et grasses." }
+        ]
+      },
+      "ar": {
+        "title": "غسول الوجه (للبشرة العادية إلى الدهنية)",
+        "metaTitle": "غسول الوجه بالجملة والعلامة الخاصة | Moroccan Skin Care",
+        "metaDescription": "غسول وجه لطيف للبشرة العادية إلى الدهنية متوفر بالجملة أو بعبوات 200 مل للعلامة الخاصة.",
+        "badge": "العناية بالوجه · علامة خاصة وجملة",
+        "subtitle": "جل منظف عميق ولطيف للبشرة العادية إلى الدهنية",
+        "lead": "غسول وجه متوازن ينظف البشرة العادية إلى الدهنية بعمق، ويزيل الدهون الزائدة والشوائب اليومية دون أن يسبب جفافاً أو شداً للبشرة.",
+        "overview": "تم تطوير غسول الوجه للعلامات التجارية والمنتجعات الصحية والموزعين الباحثين عن منتج يومي جاهز للتعبئة أو للعلامة الخاصة.",
+        "moq": "50 وحدة (علامة خاصة) / 5 لتر (جملة)",
+        "shortExtraction": "مزيج منظفات لطيفة",
+        "shortOrigin": "المغرب",
+        "specs": {
+          "extraction": "مزج بارد لمكونات منظفة لطيفة",
+          "origin": "مصنع في المغرب",
+          "grade": "درجة تجميلية — للبشرة العادية إلى الدهنية",
+          "certifications": "شهادة التحليل COA و SDS حسب الطلب",
+          "shelfLife": "24 شهراً قبل الفتح",
+          "appearance": "جل شفاف بلون برتقالي عنبري"
+        },
+        "benefits": [
+          { "title": "تنظيف متوازن للدهون", "description": "يزيل الدهون الزائدة وينقي المسام دون التسبب في جفاف البشرة." },
+          { "title": "تركيبة يومية لطيفة", "description": "مناسب للاستخدام الصباحي والمسائي بفضل مكوناته اللطيفة." },
+          { "title": "جاهز للعلامة الخاصة", "description": "متوفر في عبوات بمضخة سعة 200 مل أو عبوات جملة 5 و25 لتر." }
+        ],
+        "applications": [
+          "التنظيف اليومي للبشرة العادية والمختلطة والدهنية",
+          "إطلاق خطوط العناية بالبشرة بالعلامة الخاصة",
+          "تحضير البشرة في السبا قبل أقنعة الغاسول"
+        ],
+        "packagingOptions": [
+          { "title": "عبوة بمضخة 200 مل (OEM)", "description": "عبوة 200 مل جاهزة لوضع ملصق علامتك التجارية.", "moq": "50 وحدة" },
+          { "title": "عبوات الجملة (5 لتر / 25 لتر)", "description": "عبوات مخصصة للتعبئة المحلية أو استخدام الصالونات.", "moq": "5 لتر" }
+        ],
+        "faq": [
+          { "q": "هل يمكن تخصيص الملصق التجاري؟", "a": "نعم، نوفر خدمة العلامة الخاصة ابتداءً من 50 عبوة سعة 200 مل." },
+          { "q": "لأي نوع بشرة يناسب هذا الغسول؟", "a": "مصمم خصيصاً للبشرة العادية والمختلطة والدهنية." }
+        ]
+      },
+      "es": {
+        "title": "Limpiador Facial (Piel Normal a Grasa)",
+        "metaTitle": "Limpiador Facial al por Mayor y Marca Blanca | Moroccan Skin Care",
+        "metaDescription": "Gel limpiador facial suave para piel normal a grasa al por mayor y marca propia. Envases de 200ml o bidones a granel.",
+        "badge": "Cuidado Facial · OEM y Granel",
+        "subtitle": "Limpiador facial profundo y suave para piel normal a grasa",
+        "lead": "Gel limpiador facial equilibrado formulado para piel normal a grasa. Elimina el exceso de sebo y las impurezas diarias manteniendo la piel fresca y confortable.",
+        "overview": "Nuestro limpiador facial está pensado para marcas cosméticas, spas y distribuidores que buscan un producto diario listo para marca propia o suministro a granel.",
+        "moq": "50 Unidades (OEM) / 5 Litros (Granel)",
+        "shortExtraction": "Mezcla suave de tensioactivos",
+        "shortOrigin": "Marruecos",
+        "specs": {
+          "extraction": "Mezcla en frío de tensioactivos suaves",
+          "origin": "Formulado y fabricado en Marruecos",
+          "grade": "Grado Cosmético — Piel Normal a Grasa",
+          "certifications": "COA y FDS por lote; documentos bajo petición",
+          "shelfLife": "24 meses cerrado",
+          "appearance": "Gel translúcido ámbar"
+        },
+        "benefits": [
+          { "title": "Control Equilibrado del Sebo", "description": "Limpia los poros y el exceso de grasa sin resecar la piel." },
+          { "title": "Fórmula Diaria Suave", "description": "Apto para uso diario de mañana y noche." },
+          { "title": "Listo para Marca Blanca", "description": "Disponible en frascos con dosificador de 200ml o garrafas de 5L/25L." }
+        ],
+        "applications": [
+          "Limpieza facial diaria para pieles normales, mixtas y grasas",
+          "Lanzamientos de líneas de cuidado facial en marca propia",
+          "Preparación facial en spa antes de mascarillas de arcilla"
+        ],
+        "packagingOptions": [
+          { "title": "Frasco Dosificador 200ml (OEM)", "description": "Envase de 200ml listo para etiquetar con dosificador.", "moq": "50 Unidades" },
+          { "title": "Garrafas a Granel (5L / 25L)", "description": "Envases HDPE para envasado local o uso profesional en spa.", "moq": "5 Litros" }
+        ],
+        "faq": [
+          { "q": "¿Se puede personalizar la etiqueta?", "a": "Sí, ofrecemos etiquetado personalizado desde 50 unidades en formato 200ml." },
+          { "q": "¿Para qué tipo de piel es adecuado?", "a": "Está formulado para piel normal, mixta y grasa." }
+        ]
+      }
+    },
+    {
+      "slug": "body-milk-lotion",
+      "category": "skincare",
+      "image": "/image/body-milk-lotion.webp",
+      "gallery": ["/image/body-milk-lotion.webp"],
+      "bestFor": "Daily body hydration, soothing plant-based milk care, spa & private label lines",
+      "formats": "75ml & 250ml bottles (OEM), 5L & 25L bulk jerrycans",
+      "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+      "specs": {
+        "inci": "Aqua, Caprylic/Capric Triglyceride, Glycerin, Oryza Sativa Bran Extract, Linum Usitatissimum Seed Extract, Centella Asiatica Extract",
+        "botanicalName": "Plant-Based Milk Body Emulsion",
+        "casNumber": "Mixture / Finished Formulation",
+        "extraction": "Emulsified plant-milk skincare formulation",
+        "origin": "Formulated & Manufactured in Morocco",
+        "grade": "Finished Cosmetic Body Care Grade",
+        "certifications": "Batch COA and SDS; certification documents on request",
+        "shelfLife": "24 months unopened in cool, dry storage",
+        "appearance": "Smooth ivory-white fluid body milk emulsion"
+      },
+      "en": {
+        "title": "Body Milk Lotion (Soothing Plant-Based Milks)",
+        "metaTitle": "Body Milk Lotion Wholesale & Private Label | Moroccan Skin Care",
+        "metaDescription": "Soothing plant-based body milk lotion with centella, rice & linseed extracts. Wholesale bulk and OEM private label bottles.",
+        "badge": "Body Care · OEM & Bulk",
+        "subtitle": "Soothing plant-based body milk with centella, rice & linseed",
+        "lead": "A lightweight, fast-absorbing body milk lotion enriched with soothing plant-based milks of centella, rice, and linseed to soften and hydrate skin after bath or hammam.",
+        "overview": "Our Body Milk Lotion combines botanical comfort with a silky, non-greasy finish. Ideal for hotel amenities, spa retail, and private label body care collections.",
+        "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+        "shortExtraction": "Plant-milk emulsion",
+        "shortOrigin": "Morocco",
+        "specs": {
+          "extraction": "Emulsified plant-milk skincare formulation",
+          "origin": "Formulated & Manufactured in Morocco",
+          "grade": "Cosmetic Body Care Grade",
+          "certifications": "Batch COA and SDS; certification documents on request",
+          "shelfLife": "24 months unopened",
+          "appearance": "Smooth ivory-white body milk"
+        },
+        "benefits": [
+          { "title": "Soothing Plant Milks", "description": "Formulated with centella, rice, and linseed extracts to comfort dry or post-exfoliation skin." },
+          { "title": "Lightweight Absorption", "description": "Fluid milky texture absorbs quickly without leaving a sticky or heavy residue." },
+          { "title": "Amenity & Retail Sizes", "description": "Available in 75ml travel/hotel bottles, 250ml retail bottles, or 5L/25L bulk." }
+        ],
+        "applications": [
+          "Daily full-body moisturizing after shower or hammam rituals",
+          "Boutique hotel and spa amenity collections",
+          "Private label body care product lines"
+        ],
+        "packagingOptions": [
+          { "title": "75ml / 250ml Bottles (OEM)", "description": "Ready-to-brand apothecary bottles with tamper-evident seal.", "moq": "50 Units" },
+          { "title": "Bulk Jerrycans (5L / 25L)", "description": "Bulk emulsion for spa dispensers and custom filling.", "moq": "5 Liters" }
+        ],
+        "faq": [
+          { "q": "Is the body milk suitable for post-hammam use?", "a": "Yes, its soothing centella, rice, and linseed formula calms and hydrates skin right after exfoliation." },
+          { "q": "What bottle sizes are available for private label?", "a": "We supply 75ml travel/amenity bottles and 250ml retail bottles starting at 50 units." }
+        ]
+      },
+      "fr": {
+        "title": "Lait Corporel Hydratant (Laits Végétaux)",
+        "metaTitle": "Lait Corporel Grossiste & Marque Blanche | Moroccan Skin Care",
+        "metaDescription": "Lait corporel apaisant aux laits végétaux de centella, riz et lin. Disponible en gros et marque blanche.",
+        "badge": "Soin Corps · OEM & Vrac",
+        "subtitle": "Lait corporel apaisant aux laits végétaux de centella, riz et lin",
+        "lead": "Un lait corporel fluide à absorption rapide enrichi aux extraits végétaux de centella, riz et lin pour adoucir et hydrater la peau après le bain ou le hammam.",
+        "overview": "Notre Lait Corporel associe confort botanique et fini soyeux non gras. Idéal pour l'hôtellerie, les spas et les gammes de soins corporels en marque blanche.",
+        "moq": "50 Unités (OEM) / 5 Litres (Vrac)",
+        "shortExtraction": "Émulsion aux laits végétaux",
+        "shortOrigin": "Maroc",
+        "specs": {
+          "extraction": "Émulsion cosmétique aux extraits végétaux",
+          "origin": "Formulé et fabriqué au Maroc",
+          "grade": "Grade Cosmétique Soin Corps",
+          "certifications": "COA et FDS par lot ; documents sur demande",
+          "shelfLife": "24 mois fermé",
+          "appearance": "Lait fluide blanc ivoire"
+        },
+        "benefits": [
+          { "title": "Extraits Végétaux Apaisants", "description": "Centella, riz et lin pour nourrir et apaiser la peau après le gommage." },
+          { "title": "Texture Légère Non Grasse", "description": "Pénètre rapidement sans film collant." },
+          { "title": "Formats Hôtellerie & Vente", "description": "Disponible en 75ml, 250ml marque blanche ou bidons vrac 5L/25L." }
+        ],
+        "applications": [
+          "Hydratation corporelle quotidienne après la douche ou le hammam",
+          "Gammes d'accueil pour hôtels et spas",
+          "Lignes de soins corporels en marque blanche"
+        ],
+        "packagingOptions": [
+          { "title": "Flacons 75ml / 250ml (OEM)", "description": "Flacons prêts à étiqueter avec bande de garantie.", "moq": "50 Unités" },
+          { "title": "Bidons Vrac (5L / 25L)", "description": "Vrac pour cabines de spa et conditionnement local.", "moq": "5 Litres" }
+        ],
+        "faq": [
+          { "q": "Convient-il après un gommage au hammam ?", "a": "Oui, il apaise et réhydrate immédiatement la peau après l'exfoliation." },
+          { "q": "Quels formats proposez-vous en OEM ?", "a": "Formats 75ml et 250ml à partir de 50 unités." }
+        ]
+      },
+      "ar": {
+        "title": "لوشن حليب الجسم (بمستخلصات نباتية مهدئة)",
+        "metaTitle": "لوشن حليب الجسم بالجملة والعلامة الخاصة | Moroccan Skin Care",
+        "metaDescription": "لوشن حليب للجسم بمستخلصات السنتيلا والأرز وبذور الكتان للترطيب اليومي، متوفر بالجملة والعلامة الخاصة.",
+        "badge": "العناية بالجسم · علامة خاصة وجملة",
+        "subtitle": "حليب مرطب ومهدئ للجسم بخلاصة السنتيلا والأرز وبذور الكتان",
+        "lead": "لوشن خفيف وسريع الامتصاص غني بمستخلصات السنتيلا والأرز وبذور الكتان لتنعيم وترطيب البشرة بعد الاستحمام أو الحمام المغربي.",
+        "overview": "يجمع لوشن حليب الجسم بين الراحة النباتية والملمس الحريري غير الدهني، مما يجعله مثالياً للفنادق والمنتجعات الصحية والعلامات التجارية الخاصة.",
+        "moq": "50 وحدة (علامة خاصة) / 5 لتر (جملة)",
+        "shortExtraction": "مستحلب حليب نباتي",
+        "shortOrigin": "المغرب",
+        "specs": {
+          "extraction": "تركيبة مستحلب نباتي مرطب",
+          "origin": "مصنع في المغرب",
+          "grade": "درجة تجميلية للعناية بالجسم",
+          "certifications": "شهادة التحليل COA و SDS حسب الطلب",
+          "shelfLife": "24 شهراً قبل الفتح",
+          "appearance": "حليب أبيض عاجي ناعم"
+        },
+        "benefits": [
+          { "title": "ترطيب وتهدئة نباتية", "description": "غني بخلاصة السنتيلا والأرز والكتان لتهدئة البشرة بعد التقشير." },
+          { "title": "امتصاص سريع", "description": "قوام خفيف يمتص بسرعة دون ترك أثر دهني أو لزج." },
+          { "title": "أحجام متعددة", "description": "متوفر بعبوات 75 مل و250 مل للعلامة الخاصة أو عبوات جملة 5 و25 لتر." }
+        ],
+        "applications": [
+          "الترطيب اليومي للجسم بعد الاستحمام أو الحمام المغربي",
+          "مستلزمات الفنادق الفاخرة والمنتجعات الصحية",
+          "إطلاق خطوط العناية بالجسم بالعلامة الخاصة"
+        ],
+        "packagingOptions": [
+          { "title": "عبوات 75 مل / 250 مل (OEM)", "description": "عبوات جاهزة لوضع علامتك التجارية.", "moq": "50 وحدة" },
+          { "title": "عبوات الجملة (5 لتر / 25 لتر)", "description": "للاستخدام في السبا أو إعادة التعبئة.", "moq": "5 لتر" }
+        ],
+        "faq": [
+          { "q": "هل يناسب الاستخدام بعد الحمام المغربي؟", "a": "نعم، تركيبته المهدئة ترطب البشرة وتلطفها مباشرة بعد التقشير." },
+          { "q": "ما هي الأحجام المتوفرة للعلامة الخاصة؟", "a": "نوفر عبوات 75 مل و250 مل ابتداءً من 50 وحدة." }
+        ]
+      },
+      "es": {
+        "title": "Loción Corporal de Leche Vegetal",
+        "metaTitle": "Loción Corporal al por Mayor y Marca Blanca | Moroccan Skin Care",
+        "metaDescription": "Leche corporal calmante con centella, arroz y lino. Disponible al por mayor y en envases de marca blanca.",
+        "badge": "Cuidado Corporal · OEM y Granel",
+        "subtitle": "Leche corporal calmante con extractos de centella, arroz y lino",
+        "lead": "Una loción corporal ligera de rápida absorción enriquecida con leches vegetales calmantes de centella, arroz y lino para suavizar e hidratar la piel tras la ducha o el hammam.",
+        "overview": "Nuestra Loción Corporal combina confort botánico con un acabado sedoso no graso. Ideal para hoteles, spas y líneas de cuidado corporal de marca propia.",
+        "moq": "50 Unidades (OEM) / 5 Litros (Granel)",
+        "shortExtraction": "Emulsión vegetal",
+        "shortOrigin": "Marruecos",
+        "specs": {
+          "extraction": "Emulsión cosmética con extractos vegetales",
+          "origin": "Formulado y fabricado en Marruecos",
+          "grade": "Grado Cosmético Corporal",
+          "certifications": "COA y FDS por lote; documentos bajo petición",
+          "shelfLife": "24 meses cerrado",
+          "appearance": "Leche fluida blanco marfil"
+        },
+        "benefits": [
+          { "title": "Leches Vegetales Calmantes", "description": "Con centella, arroz y lino para hidratar y calmar la piel tras la exfoliación." },
+          { "title": "Absorción Ligera", "description": "Textura fluida que se absorbe rápidamente sin sensación grasa." },
+          { "title": "Formatos OEM y Granel", "description": "Disponible en 75ml, 250ml o garrafas a granel de 5L y 25L." }
+        ],
+        "applications": [
+          "Hidratación corporal diaria tras la ducha o el hammam",
+          "Amenities para hoteles boutique y spas",
+          "Líneas de cuidado corporal en marca blanca"
+        ],
+        "packagingOptions": [
+          { "title": "Frascos 75ml / 250ml (OEM)", "description": "Envases listos para etiquetar con precinto de seguridad.", "moq": "50 Unidades" },
+          { "title": "Garrafas a Granel (5L / 25L)", "description": "Formato profesional para spas y envasado local.", "moq": "5 Litros" }
+        ],
+        "faq": [
+          { "q": "¿Es adecuada después del hammam?", "a": "Sí, su fórmula con centella, arroz y lino calma e hidrata la piel tras la exfoliación." },
+          { "q": "¿Qué tamaños OEM ofrecen?", "a": "Frascos de 75ml y 250ml desde 50 unidades." }
+        ]
+      }
+    },
+    {
+      "slug": "rosemary-shampoo",
+      "category": "haircare",
+      "image": "/image/rosemary-shampoo.webp",
+      "gallery": ["/image/rosemary-shampoo.webp"],
+      "bestFor": "Scalp cleansing, nourishing hair care, volume & private label haircare lines",
+      "formats": "200ml bottles (OEM), 5L & 25L bulk jerrycans",
+      "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+      "specs": {
+        "inci": "Aqua, Sodium Lauroyl Methyl Isethionate, Cocamidopropyl Betaine, Rosmarinus Officinalis Leaf Extract, Hydrolyzed Keratin, Panthenol",
+        "botanicalName": "Rosmarinus officinalis + Hydrolyzed Keratin",
+        "casNumber": "Mixture / Finished Formulation",
+        "extraction": "Botanical rosemary infusion with hydrolyzed keratin",
+        "origin": "Formulated & Manufactured in Morocco",
+        "grade": "Finished Cosmetic Hair Care Grade",
+        "certifications": "Batch COA and SDS; certification documents on request",
+        "shelfLife": "24 months unopened in cool, dry storage",
+        "appearance": "Creamy pearl-tinted shampoo with fresh herbal rosemary aroma"
+      },
+      "en": {
+        "title": "Rosemary Hydrolyzed Keratin Shampoo",
+        "metaTitle": "Rosemary Keratin Shampoo Wholesale & OEM | Moroccan Skin Care",
+        "metaDescription": "Wholesale rosemary and hydrolyzed keratin shampoo for cleansing, nourishing, and adding volume. Available in 200ml OEM bottles or bulk.",
+        "badge": "Hair Care · OEM & Bulk",
+        "subtitle": "Cleansing, nourishing & volumizing rosemary keratin shampoo",
+        "lead": "A revitalizing herbal shampoo combining Moroccan rosemary extract with hydrolyzed keratin to gently cleanse the scalp, nourish hair strands, and support natural body and volume.",
+        "overview": "Formulated for haircare brands, salons, and spas, our Rosemary Shampoo delivers a clean, balanced wash without harsh buildup. Available in 200ml retail bottles or bulk containers.",
+        "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+        "shortExtraction": "Rosemary & keratin blend",
+        "shortOrigin": "Morocco",
+        "specs": {
+          "extraction": "Botanical rosemary infusion with hydrolyzed keratin",
+          "origin": "Formulated & Manufactured in Morocco",
+          "grade": "Cosmetic Hair Care Grade",
+          "certifications": "Batch COA and SDS; certification documents on request",
+          "shelfLife": "24 months unopened",
+          "appearance": "Creamy shampoo with fresh rosemary aroma"
+        },
+        "benefits": [
+          { "title": "Scalp Cleansing & Freshness", "description": "Removes product buildup and excess oil while keeping the scalp balanced." },
+          { "title": "Hydrolyzed Keratin Support", "description": "Helps smooth hair cuticles, improve manageability, and reduce breakage from brushing." },
+          { "title": "Natural Volume & Shine", "description": "Leaves fine to medium hair feeling fuller, lighter, and easy to detangle." }
+        ],
+        "applications": [
+          "Daily or frequent scalp and hair cleansing",
+          "Private label haircare collections paired with our Hair Oil",
+          "Salon back-bar and hammam hair care rituals"
+        ],
+        "packagingOptions": [
+          { "title": "200ml Retail Bottle (OEM)", "description": "200ml (6.76 fl. oz.) bottle with flip-top cap and custom label.", "moq": "50 Units" },
+          { "title": "Bulk Jerrycans (5L / 25L)", "description": "Bulk salon and refilling containers.", "moq": "5 Liters" }
+        ],
+        "faq": [
+          { "q": "Does this shampoo contain hydrolyzed keratin?", "a": "Yes, it pairs rosemary leaf extract with hydrolyzed keratin for smoother, fuller-feeling hair." },
+          { "q": "Can we pair it with the Hair Oil in a private label set?", "a": "Yes, both are available with matching custom labels starting at 50 units." }
+        ]
+      },
+      "fr": {
+        "title": "Shampoing au Romarin & Kératine Hydrolysée",
+        "metaTitle": "Shampoing Romarin Kératine Grossiste & OEM | Moroccan Skin Care",
+        "metaDescription": "Shampoing au romarin et kératine hydrolysée en gros et marque blanche. Nettoie, nourrit et apporte du volume. Flacons 200ml ou vrac.",
+        "badge": "Soin Cheveux · OEM & Vrac",
+        "subtitle": "Shampoing purifiant, nourrissant et volumateur au romarin",
+        "lead": "Un shampoing revitalisant associant l'extrait de romarin marocain à la kératine hydrolysée pour nettoyer le cuir chevelu en douceur, nourrir la fibre et apporter du volume.",
+        "overview": "Conçu pour les marques capillaires, salons et spas, notre Shampoing au Romarin offre un lavage équilibré sans alourdir. Disponible en flacons de 200ml ou en vrac.",
+        "moq": "50 Unités (OEM) / 5 Litres (Vrac)",
+        "shortExtraction": "Infusion romarin & kératine",
+        "shortOrigin": "Maroc",
+        "specs": {
+          "extraction": "Infusion de romarin avec kératine hydrolysée",
+          "origin": "Formulé et fabriqué au Maroc",
+          "grade": "Grade Cosmétique Capillaire",
+          "certifications": "COA et FDS par lot ; documents sur demande",
+          "shelfLife": "24 mois fermé",
+          "appearance": "Shampoing crémeux au parfum frais de romarin"
+        },
+        "benefits": [
+          { "title": "Cuir Chevelu Purifié", "description": "Élimine les résidus et l'excès de sébum tout en respectant l'équilibre du cuir chevelu." },
+          { "title": "Apport en Kératine", "description": "Lisse les écailles, facilite le démêlage et renforce la souplesse du cheveu." },
+          { "title": "Volume Naturel", "description": "Laisse les cheveux légers, brillants et pleins de vitalité." }
+        ],
+        "applications": [
+          "Lavage régulier des cheveux et du cuir chevelu",
+          "Gammes capillaires marque blanche en duo avec notre Huile Capillaire",
+          "Rituels capillaires en salon et hammam"
+        ],
+        "packagingOptions": [
+          { "title": "Flacon 200ml (OEM)", "description": "Flacon 200ml avec bouchon clapet et étiquette personnalisée.", "moq": "50 Unités" },
+          { "title": "Bidons Vrac (5L / 25L)", "description": "Format professionnel pour salons et remplissage.", "moq": "5 Litres" }
+        ],
+        "faq": [
+          { "q": "Contient-il de la kératine hydrolysée ?", "a": "Oui, il associe extrait de romarin et kératine hydrolysée pour nourrir et gainer la fibre." },
+          { "q": "Peut-on le proposer en coffret avec l'Huile Capillaire ?", "a": "Oui, les deux produits sont disponibles en marque blanche dès 50 unités." }
+        ]
+      },
+      "ar": {
+        "title": "شامبو إكليل الجبل والكيراتين المتحلل",
+        "metaTitle": "شامبو إكليل الجبل والكيراتين بالجملة والعلامة الخاصة | Moroccan Skin Care",
+        "metaDescription": "شامبو إكليل الجبل مع الكيراتين المتحلل لتنظيف وتغذية الشعر وزيادة حجمه، متوفر بعبوات 200 مل أو بالجملة.",
+        "badge": "العناية بالشعر · علامة خاصة وجملة",
+        "subtitle": "شامبو منظف ومغذي ومعزز لحجم الشعر بخلاصة إكليل الجبل",
+        "lead": "شامبو عشبي منعش يجمع بين خلاصة إكليل الجبل المغربي والكيراتين المتحلل لتنظيف فروة الرأس بلطف وتغذية الشعر ومنحه حجماً وحيوية طبيعية.",
+        "overview": "مصمم لعلامات العناية بالشعر والصالونات والمنتجعات، يوفر تنظيفاً متوازناً دون إثقال الشعر. متوفر بعبوات 200 مل أو عبوات جملة.",
+        "moq": "50 وحدة (علامة خاصة) / 5 لتر (جملة)",
+        "shortExtraction": "مزيج إكليل الجبل والكيراتين",
+        "shortOrigin": "المغرب",
+        "specs": {
+          "extraction": "مستخلص إكليل الجبل مع الكيراتين المتحلل",
+          "origin": "مصنع في المغرب",
+          "grade": "درجة تجميلية للعناية بالشعر",
+          "certifications": "شهادة التحليل COA و SDS حسب الطلب",
+          "shelfLife": "24 شهراً قبل الفتح",
+          "appearance": "شامبو كريمي برائحة إكليل الجبل المنعشة"
+        },
+        "benefits": [
+          { "title": "تنظيف فروة الرأس", "description": "يزيل الشوائب والدهون الزائدة مع الحفاظ على توازن فروة الرأس." },
+          { "title": "تغذية بالكيراتين", "description": "يساعد على تنعيم الشعر وتسهيل تصفيفه وتقليل التقصف." },
+          { "title": "حجم ولمعان طبيعي", "description": "يترك الشعر خفيفاً ولامعاً وأكثر كثافة." }
+        ],
+        "applications": [
+          "الغسيل اليومي أو المنتظم للشعر وفروة الرأس",
+          "مجموعات العناية بالشعر بالعلامة الخاصة مع زيت الشعر",
+          "الاستخدام الاحترافي في الصالونات والسبا"
+        ],
+        "packagingOptions": [
+          { "title": "عبوة 200 مل (OEM)", "description": "عبوة 200 مل جاهزة بملصق علامتك التجارية.", "moq": "50 وحدة" },
+          { "title": "عبوات الجملة (5 لتر / 25 لتر)", "description": "عبوات مخصصة للصالونات وإعادة التعبئة.", "moq": "5 لتر" }
+        ],
+        "faq": [
+          { "q": "هل يحتوي الشامبو على الكيراتين؟", "a": "نعم، يحتوي على الكيراتين المتحلل مع مستخلص إكليل الجبل." },
+          { "q": "هل يمكن دمجه في مجموعة مع زيت الشعر؟", "a": "نعم، كلاهما متوفر للعلامة الخاصة ابتداءً من 50 وحدة." }
+        ]
+      },
+      "es": {
+        "title": "Champú de Romero y Queratina Hidrolizada",
+        "metaTitle": "Champú de Romero y Queratina al por Mayor | Moroccan Skin Care",
+        "metaDescription": "Champú de romero con queratina hidrolizada para limpiar, nutrir y dar volumen. Envases de 200ml OEM o a granel.",
+        "badge": "Cuidado Capilar · OEM y Granel",
+        "subtitle": "Champú limpiador, nutritivo y voluminizador de romero",
+        "lead": "Champú revitalizante que combina extracto de romero marroquí con queratina hidrolizada para limpiar suavemente el cuero cabelludo, nutrir la fibra y aportar volumen natural.",
+        "overview": "Formulado para marcas capilares, salones y spas, nuestro Champú de Romero limpia con suavidad sin apelmazar. Disponible en frascos de 200ml o a granel.",
+        "moq": "50 Unidades (OEM) / 5 Litros (Granel)",
+        "shortExtraction": "Romero y queratina",
+        "shortOrigin": "Marruecos",
+        "specs": {
+          "extraction": "Infusión de romero con queratina hidrolizada",
+          "origin": "Formulado y fabricado en Marruecos",
+          "grade": "Grado Cosmético Capilar",
+          "certifications": "COA y FDS por lote; documentos bajo petición",
+          "shelfLife": "24 meses cerrado",
+          "appearance": "Champú cremoso con aroma fresco a romero"
+        },
+        "benefits": [
+          { "title": "Limpieza del Cuero Cabelludo", "description": "Elimina impurezas y exceso de grasa manteniendo el equilibrio natural." },
+          { "title": "Nutrición con Queratina", "description": "Suaviza la cutícula, mejora el desenredado y protege la fibra capilar." },
+          { "title": "Volumen y Brillo", "description": "Deja el cabello suelto, ligero y con aspecto más denso." }
+        ],
+        "applications": [
+          "Lavado frecuente del cabello y cuero cabelludo",
+          "Líneas capilares en marca blanca junto con nuestro Aceite Capilar",
+          "Uso profesional en salones y spas"
+        ],
+        "packagingOptions": [
+          { "title": "Frasco 200ml (OEM)", "description": "Envase de 200ml con tapón dosificador y etiqueta personalizada.", "moq": "50 Unidades" },
+          { "title": "Garrafas a Granel (5L / 25L)", "description": "Formato profesional para salones y reenvasado.", "moq": "5 Litros" }
+        ],
+        "faq": [
+          { "q": "¿Contiene queratina hidrolizada?", "a": "Sí, combina extracto de romero con queratina hidrolizada." },
+          { "q": "¿Se puede vender en pack con el Aceite Capilar?", "a": "Sí, ambos están disponibles con etiqueta personalizada desde 50 unidades." }
+        ]
+      }
+    },
+    {
+      "slug": "hair-oil",
+      "category": "oils",
+      "image": "/image/hair-oil.webp",
+      "gallery": ["/image/hair-oil.webp"],
+      "bestFor": "Scalp massage, dry ends repair, hair growth & nourishment rituals",
+      "formats": "50ml & 100ml amber dropper bottles (OEM), 1L & 5L bulk",
+      "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+      "specs": {
+        "inci": "Argania Spinosa Kernel Oil, Ricinus Communis Seed Oil, Rosmarinus Officinalis Leaf Oil, Tocopherol",
+        "botanicalName": "Botanical Hair Oil Blend",
+        "casNumber": "Mixture / Natural Oil Blend",
+        "extraction": "Cold-pressed carrier oils infused with rosemary essential oil",
+        "origin": "Formulated & Bottled in Morocco",
+        "grade": "100% Natural Ingredient Blend",
+        "certifications": "Batch COA and SDS; certification documents on request",
+        "shelfLife": "24 months in amber UV-protected glass away from heat",
+        "appearance": "Clear golden-amber botanical oil with herbal aroma"
+      },
+      "en": {
+        "title": "Botanical Hair Oil (Growth & Repair)",
+        "metaTitle": "Natural Hair Oil Growth & Repair Wholesale | Moroccan Skin Care",
+        "metaDescription": "100% natural botanical hair oil blend for growth & repair in 50ml amber dropper bottles (OEM) or bulk liters.",
+        "badge": "Hair Care · Oils & OEM",
+        "subtitle": "100% natural botanical oil blend for scalp & strand care",
+        "lead": "A concentrated botanical hair oil blending cold-pressed Moroccan argan, castor, and rosemary oils in UV-protective amber dropper bottles to nourish roots and smooth dry ends.",
+        "overview": "Designed for scalp oiling and split-end care, our Hair Oil uses 100% natural plant oils without silicones or mineral oil. Available in 50ml/100ml dropper bottles or bulk.",
+        "moq": "50 Units (OEM) / 5 Liters (Bulk)",
+        "shortExtraction": "Cold-pressed botanical blend",
+        "shortOrigin": "Morocco",
+        "specs": {
+          "extraction": "Cold-pressed oils with rosemary infusion",
+          "origin": "Formulated & Bottled in Morocco",
+          "grade": "100% Natural Ingredients",
+          "certifications": "Batch COA and SDS; certification documents on request",
+          "shelfLife": "24 months in amber glass",
+          "appearance": "Golden-amber botanical oil"
+        },
+        "benefits": [
+          { "title": "Root & Scalp Nourishment", "description": "Ideal for pre-wash scalp massages to condition dry skin and support healthy-looking hair." },
+          { "title": "Dry Ends Repair", "description": "Seals moisture into dry, brittle tips without synthetic silicones." },
+          { "title": "Amber Dropper Packaging", "description": "UV-protective amber glass with precision pipette for clean dosing." }
+        ],
+        "applications": [
+          "Pre-shampoo scalp oil treatments",
+          "Leave-in serum for dry or frizzy ends",
+          "Private label haircare sets with Rosemary Shampoo"
+        ],
+        "packagingOptions": [
+          { "title": "50ml / 100ml Amber Dropper (OEM)", "description": "UV-protected amber glass bottle with black dropper pipette.", "moq": "50 Units" },
+          { "title": "Bulk Containers (1L / 5L)", "description": "Bulk oil blend for custom bottling and salon treatments.", "moq": "5 Liters" }
+        ],
+        "faq": [
+          { "q": "Is this hair oil silicone-free?", "a": "Yes, it is formulated with 100% natural plant oils and vitamin E, with no silicones or mineral oil." },
+          { "q": "How is it typically used?", "a": "Apply a few drops to the scalp for a pre-wash massage or smooth 1–2 drops onto damp ends." }
+        ]
+      },
+      "fr": {
+        "title": "Huile Capillaire Botanique (Pousse & Réparation)",
+        "metaTitle": "Huile Capillaire Naturelle Grossiste & OEM | Moroccan Skin Care",
+        "metaDescription": "Huile capillaire 100% naturelle pour la pousse et la réparation des cheveux en flacon pipette ambré 50ml ou en vrac.",
+        "badge": "Soin Cheveux · Huiles & OEM",
+        "subtitle": "Soin huileux 100% naturel pour le cuir chevelu et les pointes",
+        "lead": "Une synergie d'huiles végétales pressées à froid (argan, ricin et romarin) en flacon pipette en verre ambré pour nourrir les racines et réparer les pointes sèches.",
+        "overview": "Conçue pour les bains d'huile et le soin des pointes, notre Huile Capillaire est formulée à 100% d'ingrédients naturels sans silicones. Disponible en flacons pipette 50ml/100ml ou en vrac.",
+        "moq": "50 Unités (OEM) / 5 Litres (Vrac)",
+        "shortExtraction": "Pressage à froid botanique",
+        "shortOrigin": "Maroc",
+        "specs": {
+          "extraction": "Huiles pressées à froid infusées au romarin",
+          "origin": "Formulé et embouteillé au Maroc",
+          "grade": "100% Ingrédients Naturels",
+          "certifications": "COA et FDS par lot ; documents sur demande",
+          "shelfLife": "24 mois en flacon ambré",
+          "appearance": "Huile dorée ambrée"
+        },
+        "benefits": [
+          { "title": "Nutrition du Cuir Chevelu", "description": "Idéale en massage avant-shampoing pour nourrir les racines." },
+          { "title": "Réparation des Pointes", "description": "Protège et assouplit les longueurs sèches sans silicones." },
+          { "title": "Flacon Pipette Ambré", "description": "Verre ambré anti-UV avec pipette compte-gouttes précise." }
+        ],
+        "applications": [
+          "Bain d'huile avant-shampoing sur le cuir chevelu",
+          "Sérum sans rinçage sur les pointes sèches",
+          "Coffret marque blanche avec le Shampoing au Romarin"
+        ],
+        "packagingOptions": [
+          { "title": "Flacon Pipette 50ml / 100ml (OEM)", "description": "Verre ambré anti-UV avec pipette noire.", "moq": "50 Unités" },
+          { "title": "Bidons Vrac (1L / 5L)", "description": "Huile prête pour conditionnement ou usage salon.", "moq": "5 Litres" }
+        ],
+        "faq": [
+          { "q": "Est-elle formulée sans silicones ?", "a": "Oui, 100% d'huiles végétales naturelles et vitamine E, sans silicones ni huiles minérales." },
+          { "q": "Comment s'utilise-t-elle ?", "a": "En massage sur le cuir chevelu avant le shampoing, ou 1 à 2 gouttes sur les pointes." }
+        ]
+      },
+      "ar": {
+        "title": "زيت الشعر النباتي (للنمو والإصلاح)",
+        "metaTitle": "زيت الشعر الطبيعي بالجملة والعلامة الخاصة | Moroccan Skin Care",
+        "metaDescription": "زيت شعر طبيعي 100% للنمو والإصلاح في عبوات زجاجية بالقطارة 50 مل أو بالجملة.",
+        "badge": "العناية بالشعر · زيوت وعلامة خاصة",
+        "subtitle": "مزيج زيوت نباتية طبيعية 100% لتغذية فروة الرأس والأطراف",
+        "lead": "زيت شعر مركز يمزج بين زيت الأركان المغربي وزيت الخروع وإكليل الجبل المعصور على البارد في عبوة زجاجية كهرمانية بالقطارة لتغذية الجذور وترطيب الأطراف الجافة.",
+        "overview": "مصمم لحمامات الزيت والعناية بالأطراف المتقصفة، خالٍ تماماً من السيليكون والزيوت المعدنية. متوفر بعبوات 50 و100 مل بالقطارة أو بالجملة.",
+        "moq": "50 وحدة (علامة خاصة) / 5 لتر (جملة)",
+        "shortExtraction": "مزيج زيوت معصورة على البارد",
+        "shortOrigin": "المغرب",
+        "specs": {
+          "extraction": "زيوت معصورة على البارد مع خلاصة إكليل الجبل",
+          "origin": "مصنع ومعبأ في المغرب",
+          "grade": "مكونات طبيعية 100%",
+          "certifications": "شهادة التحليل COA و SDS حسب الطلب",
+          "shelfLife": "24 شهراً في الزجاج الكهرماني",
+          "appearance": "زيت ذهبي عنبري صافي"
+        },
+        "benefits": [
+          { "title": "تغذية الجذور والفروة", "description": "مثالي لتدليك فروة الرأس قبل غسل الشعر." },
+          { "title": "ترميم الأطراف الجافة", "description": "يرطب الأطراف الجافة والمتقصفة دون سيليكون اصطناعي." },
+          { "title": "عبوة قطارة احترافية", "description": "زجاج كهرماني واقٍ من الضوء مع قطارة دقيقة." }
+        ],
+        "applications": [
+          "حمام زيت لفروة الرأس قبل الشامبو",
+          "سيروم يومي للأطراف الجافة والمتقصفة",
+          "مجموعة عناية بالشعر بالعلامة الخاصة مع شامبو إكليل الجبل"
+        ],
+        "packagingOptions": [
+          { "title": "عبوة قطارة 50 / 100 مل (OEM)", "description": "زجاج كهرماني بقطارة سوداء جاهز للعلامة الخاصة.", "moq": "50 وحدة" },
+          { "title": "عبوات الجملة (1 لتر / 5 لتر)", "description": "لإعادة التعبئة أو الاستخدام في الصالونات.", "moq": "5 لتر" }
+        ],
+        "faq": [
+          { "q": "هل الزيت خالٍ من السيليكون؟", "a": "نعم، مكون من زيوت نباتية طبيعية 100% وفيتامين E دون سيليكون." },
+          { "q": "كيف يتم استخدامه؟", "a": "توضع بضع قطرات لتدليك فروة الرأس قبل الغسل أو قطرة إلى قطرتين على الأطراف." }
+        ]
+      },
+      "es": {
+        "title": "Aceite Capilar Botánico (Crecimiento y Reparación)",
+        "metaTitle": "Aceite Capilar Natural al por Mayor y OEM | Moroccan Skin Care",
+        "metaDescription": "Aceite capilar 100% natural para crecimiento y reparación en frasco gotero ámbar de 50ml o a granel.",
+        "badge": "Cuidado Capilar · Aceites y OEM",
+        "subtitle": "Mezcla 100% natural para cuero cabelludo y puntas",
+        "lead": "Un aceite capilar concentrado que combina aceites prensados en frío de argán, ricino y romero en frasco gotero de vidrio ámbar para nutrir las raíces y reparar las puntas secas.",
+        "overview": "Pensado para masajes capilares y cuidado de puntas, nuestro Aceite Capilar está formulado con ingredientes 100% naturales sin siliconas. Disponible en frascos de 50ml/100ml o a granel.",
+        "moq": "50 Unidades (OEM) / 5 Litros (Granel)",
+        "shortExtraction": "Prensado en frío botánico",
+        "shortOrigin": "Marruecos",
+        "specs": {
+          "extraction": "Aceites prensados en frío con infusión de romero",
+          "origin": "Formulado y envasado en Marruecos",
+          "grade": "100% Ingredientes Naturales",
+          "certifications": "COA y FDS por lote; documentos bajo petición",
+          "shelfLife": "24 meses en vidrio ámbar",
+          "appearance": "Aceite dorado ámbar"
+        },
+        "benefits": [
+          { "title": "Nutrición de Raíces", "description": "Ideal para masajes en el cuero cabelludo antes del lavado." },
+          { "title": "Reparación de Puntas", "description": "Suaviza y protege las puntas secas sin siliconas." },
+          { "title": "Frasco Gotero Ámbar", "description": "Vidrio ámbar con protección UV y pipeta de precisión." }
+        ],
+        "applications": [
+          "Tratamiento prelavado para cuero cabelludo",
+          "Sérum sin aclarado para puntas secas",
+          "Pack de marca blanca junto al Champú de Romero"
+        ],
+        "packagingOptions": [
+          { "title": "Gotero Ámbar 50ml / 100ml (OEM)", "description": "Frasco de vidrio ámbar con pipeta negra.", "moq": "50 Unidades" },
+          { "title": "Envases a Granel (1L / 5L)", "description": "Formato a granel para envasado propio o salones.", "moq": "5 Litros" }
+        ],
+        "faq": [
+          { "q": "¿Está libre de siliconas?", "a": "Sí, 100% aceites vegetales naturales y vitamina E, sin siliconas ni aceites minerales." },
+          { "q": "¿Cómo se aplica?", "a": "Masajear unas gotas en el cuero cabelludo antes del champú o aplicar 1–2 gotas en las puntas." }
+        ]
+      }
     }
 ];;;;
 

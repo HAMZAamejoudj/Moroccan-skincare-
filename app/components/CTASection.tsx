@@ -15,7 +15,7 @@ const CTASection = () => {
   if (!cta) return null;
 
   return (
-    <section id="contact-form" className="section-padding bg-muted/50 border-t border-border/60">
+    <section id="contact-form" className="section-padding bg-[#faf8f3] border-t border-border/60">
       <div className="container-narrow">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           {/* Left Column: CTA Info */}
@@ -35,7 +35,7 @@ const CTASection = () => {
             {/* WhatsApp Quick CTA */}
             <div className="mb-8">
               <Link href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                <Button variant="moroccan" size="lg" className="w-full sm:w-auto rounded-xl py-3 px-6 text-sm sm:text-base font-semibold shadow-md">
+                <Button variant="moroccan" size="lg" className="w-full sm:w-auto rounded-full py-3 px-6 text-sm sm:text-base font-semibold shadow-md">
                   <WhatsAppIcon className="h-5 w-5 mr-2" />
                   {cta.whatsappText || "Chat Instantly on WhatsApp"}
                 </Button>
@@ -44,7 +44,7 @@ const CTASection = () => {
 
             <div className="space-y-5 py-6 border-y border-border/60 mb-6">
               <div className="flex items-start gap-4">
-                <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-xl bg-[#0f384e] text-[#d8be74] flex items-center justify-center shrink-0">
                   <Phone className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <div>
@@ -58,7 +58,7 @@ const CTASection = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-xl bg-[#0f384e] text-[#d8be74] flex items-center justify-center shrink-0">
                   <Mail className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <div>
@@ -72,7 +72,7 @@ const CTASection = () => {
               </div>
 
               <div className="flex items-start gap-4">
-                <div className="w-11 h-11 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-xl bg-[#0f384e] text-[#d8be74] flex items-center justify-center shrink-0">
                   <MapPin className="h-5 w-5" strokeWidth={1.75} />
                 </div>
                 <div>

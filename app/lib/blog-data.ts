@@ -2382,7 +2382,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     {
       "slug": "moroccan-black-soap",
       "category": "hammam-cleansers",
-      "image": "/image/traditional-black-soap.webp",
+      "image": "/image/moroccan-black-soap-beldi-paste.webp",
       "productSlug": "moroccan-black-soap",
       "readTime": "9 min read",
       "date": "2026-10-22",
@@ -4034,7 +4034,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     {
       "slug": "blue-nila-powder",
       "category": "botanical-powders",
-      "image": "/image/moroccan-blue-nila-raw-powder.webp",
+      "image": "/image/blue-nila-powder.webp",
       "productSlug": "blue-nila-powder",
       "readTime": "7 min read",
       "date": "2026-10-26",
@@ -7170,7 +7170,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     {
       "slug": "moroccan-clays-and-powders-compared",
       "category": "clays-powders",
-      "image": "/image/ghassoul-clay-paste-rose.webp",
+      "image": "/image/moroccan-ghassoul-clay-powder.webp",
       "productSlug": "moroccan-ghassoul-clay",
       "readTime": "8 min read",
       "date": "2026-12-08",

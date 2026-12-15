@@ -12,7 +12,7 @@ export default function imageLoader({ src, width }: { src: string; width: number
   const entry = MANIFEST[src];
   if (!entry) return src;
   const chosen = entry.widths.find((w) => w >= width) ?? entry.widths[entry.widths.length - 1];
-  return `/_img${src.replace(/\.[^.]+$/, "")}-${chosen}.webp`;
+  return `/_img${src.replace(/\.[^.]+$/, "")}-${chosen}.webp?v=2`;
 }
 
 /** Intrinsic dimensions, used to reserve space and prevent layout shift. */

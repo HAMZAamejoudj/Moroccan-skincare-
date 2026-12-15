@@ -15,16 +15,11 @@ import { type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import JsonLd from "@/components/JsonLd";
 import { buildPageSchema } from "@/lib/schema";
+import HeroSlider from "@/components/HeroSlider";
 import { getCatalogCards } from "@/lib/catalog";
 import { getBlogArticlesForLocale } from "@/lib/blog-data";
 import { whatsappUrl } from "@/lib/contact";
 
-const HERO_IMAGES = [
-  "/image/cosmetic-argan-oil-handmade.webp",
-  "/image/moroccan-black-soap-beldi-paste.webp",
-  "/image/moroccan-ghassoul-clay-powder.webp",
-  "/image/pure-natural-rose-water.webp",
-];
 const SERVICE_ICONS = [Boxes, PackageCheck, Sparkles] as const;
 const VIEW: Record<Locale, string> = { en: "View product", fr: "Voir le produit", ar: "عرض المنتج", es: "Ver producto" };
 
@@ -57,52 +52,12 @@ export default function HomePageView({ locale }: { locale: Locale }) {
             <Header />
             <main>
               {/* 1. Hero */}
-              <section className="border-b border-border bg-muted/50 pb-14 pt-28 md:pb-20 md:pt-36">
-                <div className="container-narrow grid items-center gap-10 lg:grid-cols-12 lg:gap-14">
-                  <div className="lg:col-span-6">
-                    <p className="mb-4 text-xs font-semibold uppercase tracking-widest text-primary">{h.hero.eyebrow}</p>
-                    <h1 className="mb-5 text-4xl font-bold leading-[1.1] text-foreground md:text-5xl">{h.hero.title}</h1>
-                    <p className="mb-8 max-w-xl text-lg leading-relaxed text-muted-foreground">{h.hero.lead}</p>
-                    <div className="mb-10 flex flex-wrap gap-3">
-                      <Button asChild size="lg">
-                        <Link href={p("/contact/")}>
-                          {h.hero.primaryCta}
-                          <ArrowRight className="ms-2 h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-                        </Link>
-                      </Button>
-                      <Button asChild size="lg" variant="outline">
-                        <Link href={p("/products/")}>{h.hero.secondaryCta}</Link>
-                      </Button>
-                    </div>
-                    <dl className="grid grid-cols-2 gap-x-5 gap-y-4 sm:grid-cols-4">
-                      {h.hero.facts.map((f) => (
-                        <div key={f.label}>
-                          <dt className="sr-only">{f.label}</dt>
-                          <dd className="text-lg font-bold text-foreground whitespace-nowrap" dir="ltr">{f.value}</dd>
-                          <dd className="mt-1 text-xs leading-snug text-muted-foreground">{f.label}</dd>
-                        </div>
-                      ))}
-                    </dl>
-                  </div>
-                  <div className="lg:col-span-6">
-                    <div className="grid grid-cols-2 gap-3 md:gap-4">
-                      {HERO_IMAGES.map((src, i) => (
-                        <div key={src} className={`relative aspect-square overflow-hidden rounded-lg bg-muted ${i % 2 ? "translate-y-6" : ""}`}>
-                          <Image
-                            src={src}
-                            alt={i === 0 ? h.hero.imageAlt : ""}
-                            fill
-                            priority={i < 2}
-                            fetchPriority={i === 0 ? "high" : "auto"}
-                            sizes="(max-width: 1024px) 50vw, 25vw"
-                            className="object-cover"
-                          />
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                </div>
-              </section>
+              <HeroSlider
+                locale={locale}
+                primaryCta={h.hero.primaryCta}
+                secondaryCta={h.hero.secondaryCta}
+                facts={h.hero.facts}
+              />
 
               {/* 2. Catalogue */}
               <section className="section-padding bg-background" id="products">
@@ -123,15 +78,17 @@ export default function HomePageView({ locale }: { locale: Locale }) {
               </section>
 
               {/* 3. Services */}
-              <section className="section-padding border-y border-border bg-muted/50" id="why-us">
+              <section className="section-padding border-y border-border/60 bg-[#faf8f3]" id="why-us">
                 <div className="container-narrow">
                   <SectionHeading eyebrow={h.services.eyebrow} title={h.services.title} />
                   <div className="grid gap-6 md:grid-cols-3">
                     {h.services.items.map((s, i) => {
                       const Icon = SERVICE_ICONS[i] ?? Boxes;
                       return (
-                        <div key={s.title} className="flex flex-col rounded-lg border border-border bg-card p-6">
-                          <Icon className="mb-4 h-6 w-6 text-primary" strokeWidth={1.75} aria-hidden="true" />
+                        <div key={s.title} className="flex flex-col rounded-2xl border border-border/80 bg-card p-6 shadow-xs transition-shadow hover:shadow-md">
+                          <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-[#0f384e] text-[#d8be74]">
+                            <Icon className="h-6 w-6" strokeWidth={1.75} aria-hidden="true" />
+                          </span>
                           <h3 className="mb-2 text-lg font-semibold text-foreground">{s.title}</h3>
                           <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{s.text}</p>
                           <ul className="mb-6 space-y-2">
@@ -157,10 +114,12 @@ export default function HomePageView({ locale }: { locale: Locale }) {
               <section className="section-padding bg-background">
                 <div className="container-narrow">
                   <SectionHeading eyebrow={h.process.eyebrow} title={h.process.title} />
-                  <ol className="grid gap-8 md:grid-cols-4">
+                  <ol className="grid gap-6 md:grid-cols-4">
                     {h.process.steps.map((s, i) => (
-                      <li key={s.title} className="border-t-2 border-primary pt-4">
-                        <span className="mb-2 block text-sm font-bold text-primary">{String(i + 1).padStart(2, "0")}</span>
+                      <li key={s.title} className="rounded-2xl border border-border/80 bg-card p-6 shadow-xs">
+                        <span className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#0f384e] text-sm font-bold text-[#d8be74]">
+                          {String(i + 1).padStart(2, "0")}
+                        </span>
                         <h3 className="mb-2 text-base font-semibold text-foreground">{s.title}</h3>
                         <p className="text-sm leading-relaxed text-muted-foreground">{s.text}</p>
                       </li>
@@ -170,18 +129,18 @@ export default function HomePageView({ locale }: { locale: Locale }) {
               </section>
 
               {/* 5. Hammam ritual */}
-              <section className="section-padding border-y border-border bg-muted/50">
+              <section className="section-padding border-y border-border/60 bg-[#faf8f3]">
                 <div className="container-narrow grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-muted">
-                    <Image src="/image/black-soap-eucalyptus-pumice.webp" alt={h.ritual.imageAlt} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
+                  <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-border/60 bg-muted shadow-md">
+                    <Image src="/image/moroccan-black-soap-beldi-paste.webp" alt={h.ritual.imageAlt} fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />
                   </div>
                   <div>
                     <SectionHeading eyebrow={h.ritual.eyebrow} title={h.ritual.title} subtitle={h.ritual.text} />
                     <ol className="mb-8 space-y-3">
                       {h.ritual.steps.map((s, i) => (
                         <li key={s.slug} className="flex items-center gap-4">
-                          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-primary text-sm font-bold text-primary">{i + 1}</span>
-                          <Link href={cardBySlug[s.slug]?.href ?? p("/products/")} className="text-foreground hover:text-primary hover:underline">
+                          <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#0f384e] text-sm font-bold text-[#d8be74]">{i + 1}</span>
+                          <Link href={cardBySlug[s.slug]?.href ?? p("/products/")} className="font-medium text-foreground hover:text-primary hover:underline">
                             {s.label}
                           </Link>
                         </li>
@@ -201,9 +160,11 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                   <SectionHeading eyebrow={h.quality.eyebrow} title={h.quality.title} subtitle={h.quality.text} />
                   <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                     {h.quality.points.map((q) => (
-                      <div key={q.title}>
-                        <FileCheck2 className="mb-3 h-5 w-5 text-primary" strokeWidth={1.75} aria-hidden="true" />
-                        <h3 className="mb-1 text-base font-semibold text-foreground">{q.title}</h3>
+                      <div key={q.title} className="rounded-2xl border border-border/80 bg-card p-6 shadow-xs">
+                        <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#0f384e]/10 text-[#0f384e]">
+                          <FileCheck2 className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
+                        </span>
+                        <h3 className="mb-1.5 text-base font-semibold text-foreground">{q.title}</h3>
                         <p className="text-sm leading-relaxed text-muted-foreground">{q.text}</p>
                       </div>
                     ))}
@@ -213,14 +174,14 @@ export default function HomePageView({ locale }: { locale: Locale }) {
               </section>
 
               {/* 7. Guides */}
-              <section className="section-padding border-y border-border bg-muted/50">
+              <section className="section-padding border-y border-border/60 bg-[#faf8f3]">
                 <div className="container-narrow">
                   <SectionHeading eyebrow={h.learn.eyebrow} title={h.learn.title} subtitle={h.learn.subtitle} />
                   <div className="grid gap-6 lg:grid-cols-4">
-                    <Link href={p("/benefits/")} className="flex flex-col rounded-lg border border-primary/40 bg-card p-6 hover:border-primary">
-                      <h3 className="mb-2 text-lg font-semibold text-foreground">{h.learn.benefitsTitle}</h3>
-                      <p className="mb-6 text-sm leading-relaxed text-muted-foreground">{h.learn.benefitsText}</p>
-                      <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
+                    <Link href={p("/benefits/")} className="flex flex-col rounded-2xl bg-gradient-to-br from-[#0f384e] to-[#154c69] p-6 text-white shadow-md transition-transform hover:-translate-y-0.5">
+                      <h3 className="mb-2 text-lg font-semibold text-white">{h.learn.benefitsTitle}</h3>
+                      <p className="mb-6 text-sm leading-relaxed text-white/80">{h.learn.benefitsText}</p>
+                      <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#e6cf8b]">
                         {h.learn.benefitsCta}
                         <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
                       </span>
@@ -228,9 +189,9 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                     {articles.map((a) => {
                       const c = a[locale] ?? a.en;
                       return (
-                        <Link key={a.slug} href={p(`/blog/${a.slug}/`)} className="group flex flex-col overflow-hidden rounded-lg border border-border bg-card hover:border-primary/50">
+                        <Link key={a.slug} href={p(`/blog/${a.slug}/`)} className="group flex flex-col overflow-hidden rounded-2xl border border-border/80 bg-card shadow-xs transition-shadow hover:border-primary/50 hover:shadow-md">
                           <div className="relative aspect-[16/10] bg-muted">
-                            <Image src={a.image} alt="" fill sizes="(max-width: 1024px) 100vw, 25vw" className="object-cover" />
+                            <Image src={a.image} alt="" fill sizes="(max-width: 1024px) 100vw, 25vw" className="object-cover transition-transform duration-300 group-hover:scale-105" />
                           </div>
                           <div className="p-5">
                             <p className="mb-1 text-xs font-semibold text-primary">{c.readTime}</p>

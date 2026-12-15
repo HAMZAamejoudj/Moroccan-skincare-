@@ -4,8 +4,6 @@ import { notFound } from "next/navigation";
 import {
   ArrowRight,
   Clock,
-  Facebook,
-  Instagram,
   Mail,
   MapPin,
   Phone,
@@ -40,14 +38,6 @@ const TikTokIcon = ({ className }: { className?: string }) => (
   </svg>
 );
 
-const socialHrefs = [
-  "https://www.instagram.com/moroccanorganic/",
-  "https://www.facebook.com/moroccanorganica/",
-  "https://www.tiktok.com/@moroccanorganica",
-];
-
-const socialIcons = [Instagram, Facebook, TikTokIcon] as const;
-
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
@@ -78,24 +68,28 @@ export default async function ContactPage({ params }: PageProps) {
           <LeadGenModal />
           <Header />
           <main>
-            <section className="relative pt-28 pb-12 md:pt-36 md:pb-16 bg-gradient-to-b from-muted/30 to-white overflow-hidden">
-              <div className="absolute inset-0 overflow-hidden pointer-events-none">
-                <div className="absolute -top-[10%] -left-[5%] w-[40%] h-[40%] bg-primary/10 blur-[120px] rounded-full" />
-              </div>
-
+            <section className="relative pt-32 pb-16 md:pt-40 md:pb-20 bg-gradient-to-br from-[#0f384e] via-[#154c69] to-[#1e6488] text-white overflow-hidden">
               <div className="container-narrow relative z-10">
                 <div className="max-w-3xl">
-                  <span className="inline-block text-xs font-semibold text-primary uppercase tracking-widest mb-4">
+                  <span className="inline-block text-xs font-semibold text-[#e6cf8b] uppercase tracking-widest mb-4">
                     {t.hero.badge}
                   </span>
-                  <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight mb-6">
+                  <h1 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
                     {t.hero.title}
                   </h1>
-                  <p className="text-lg text-muted-foreground leading-relaxed">
+                  <p className="text-lg text-white/85 leading-relaxed">
                     {t.hero.description}
                   </p>
                 </div>
               </div>
+              <svg
+                viewBox="0 0 1440 48"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-x-0 bottom-0 h-8 w-full text-white md:h-10"
+              >
+                <path d="M0,0 Q720,48 1440,0 L1440,48 L0,48 Z" fill="currentColor" />
+              </svg>
             </section>
 
             <section className="section-padding bg-white">
@@ -244,40 +238,6 @@ export default async function ContactPage({ params }: PageProps) {
                       </Button>
                     </Link>
                   </div>
-                </div>
-              </div>
-            </section>
-
-            <section className="section-padding bg-white">
-              <div className="container-narrow">
-                <div className="text-center max-w-2xl mx-auto mb-12">
-                  <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-                    {t.social.title}
-                  </h2>
-                  <p className="text-muted-foreground text-lg">{t.social.description}</p>
-                </div>
-
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-3xl mx-auto">
-                  {t.social.channels.map((channel, index) => {
-                    const Icon = socialIcons[index];
-                    return (
-                      <a
-                        key={channel.name}
-                        href={socialHrefs[index]}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="group flex flex-col items-center text-center bg-muted/30 rounded-xl border border-border p-8 hover:border-primary/50 hover:shadow-lg transition-all duration-300"
-                      >
-                        <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-4 group-hover:bg-primary group-hover:text-white transition-colors">
-                          <Icon className="h-7 w-7" />
-                        </div>
-                        <h3 className="font-semibold text-foreground mb-1">{channel.name}</h3>
-                        <p className="text-sm text-muted-foreground group-hover:text-primary transition-colors">
-                          {channel.handle}
-                        </p>
-                      </a>
-                    );
-                  })}
                 </div>
               </div>
             </section>

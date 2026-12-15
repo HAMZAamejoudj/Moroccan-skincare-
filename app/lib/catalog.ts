@@ -23,6 +23,10 @@ const GROUP_BY_SLUG: Record<string, CatalogGroup> = {
   "aker-fassi-powder": "powders",
   "tbrima-powder": "powders",
   "sidr-powder": "powders",
+  "face-cleanser": "hammam",
+  "body-milk-lotion": "hammam",
+  "rosemary-shampoo": "hammam",
+  "hair-oil": "oils",
 };
 
 export type CatalogCard = {

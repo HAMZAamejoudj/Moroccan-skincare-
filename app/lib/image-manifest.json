@@ -16,14 +16,13 @@
     ]
   },
   "/image/aker-fassi-powder.webp": {
-    "w": 1200,
-    "h": 1047,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
   "/image/beldi-soap-olive-oil.webp": {
@@ -60,14 +59,23 @@
     ]
   },
   "/image/blue-nila-powder.webp": {
-    "w": 1200,
-    "h": 1047,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
+    ]
+  },
+  "/image/body-milk-lotion.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
     ]
   },
   "/image/bulk-argan-oil.jpg": {
@@ -81,25 +89,23 @@
     ]
   },
   "/image/cosmetic-argan-oil-handmade.webp": {
-    "w": 1200,
-    "h": 1119,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
   "/image/culinary-argan-oil-bulk.webp": {
-    "w": 1200,
-    "h": 814,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
   "/image/dried-rosebuds-petals.webp": {
@@ -113,6 +119,16 @@
       1200
     ]
   },
+  "/image/face-cleanser.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
+    ]
+  },
   "/image/ghassoul-clay-paste-rose.webp": {
     "w": 1200,
     "h": 1119,
@@ -122,6 +138,16 @@
       828,
       1080,
       1200
+    ]
+  },
+  "/image/hair-oil.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
     ]
   },
   "/image/handmade-pumice-stone-wool.webp": {
@@ -136,14 +162,13 @@
     ]
   },
   "/image/kessa-exfoliating-glove.webp": {
-    "w": 1200,
-    "h": 1047,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
   "/image/liquid-gold-argan-oil.webp": {
@@ -179,14 +204,13 @@
     ]
   },
   "/image/moroccan-black-soap-beldi-paste.webp": {
-    "w": 1818,
-    "h": 1364,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1440
+      1024
     ]
   },
   "/image/moroccan-black-soap-eucalyptus-25kg.webp": {
@@ -211,56 +235,53 @@
     ]
   },
   "/image/moroccan-ghassoul-clay-powder.webp": {
-    "w": 1280,
-    "h": 1280,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1280
+      1024
     ]
   },
   "/image/moroccan-rose-water-distillate.webp": {
-    "w": 1200,
-    "h": 782,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
   "/image/moroccan-sidr-leaf-powder.webp": {
-    "w": 1600,
-    "h": 1600,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1440
+      1024
     ]
   },
   "/image/moroccan-tabrima-herbal-powder.webp": {
-    "w": 1000,
-    "h": 1000,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1000
+      1024
     ]
   },
   "/image/organic-argan-oil-bulk-drums.webp": {
-    "w": 1032,
-    "h": 581,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1032
+      1024
     ]
   },
   "/image/organic-argan-oil-jerrycan-25l.webp": {
@@ -274,32 +295,33 @@
     ]
   },
   "/image/organic-argan-oil-jerrycan-5l.webp": {
-    "w": 740,
-    "h": 740,
-    "widths": [
-      384,
-      640,
-      740
-    ]
-  },
-  "/image/organic-jojoba-oil.webp": {
-    "w": 1200,
-    "h": 1119,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
     ]
   },
-  "/image/organic-prickly-pear-seed-oil-elixir.webp": {
-    "w": 819,
-    "h": 480,
+  "/image/organic-jojoba-oil.webp": {
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
-      819
+      828,
+      1024
+    ]
+  },
+  "/image/organic-prickly-pear-seed-oil-elixir.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
     ]
   },
   "/image/payment-methods.webp": {
@@ -331,23 +353,23 @@
     ]
   },
   "/image/prickly-pear-seed-oil-jerrycan-5l.webp": {
-    "w": 740,
-    "h": 740,
-    "widths": [
-      384,
-      640,
-      740
-    ]
-  },
-  "/image/pure-natural-rose-water.webp": {
-    "w": 1200,
-    "h": 1047,
+    "w": 1024,
+    "h": 1024,
     "widths": [
       384,
       640,
       828,
-      1080,
-      1200
+      1024
+    ]
+  },
+  "/image/pure-natural-rose-water.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
     ]
   },
   "/image/red-clay-hair-mask.webp": {
@@ -370,6 +392,16 @@
       828,
       1080,
       1200
+    ]
+  },
+  "/image/rosemary-shampoo.webp": {
+    "w": 1024,
+    "h": 1024,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
     ]
   },
   "/image/shipping-logistics-partners.webp": {

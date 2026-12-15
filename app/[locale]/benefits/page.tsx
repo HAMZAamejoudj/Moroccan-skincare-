@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, BookOpen, CheckCircle2, FlaskConical, Leaf, ShieldAlert, Sparkles } from "lucide-react";
+import { ArrowRight, BookOpen, CheckCircle2, FlaskConical, ShieldAlert } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import LeadGenModal from "@/components/LeadGenModal";
@@ -15,22 +15,8 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { buildBenefitsMetadata } from "@/i18n/metadata";
 import { buildPageSchema } from "@/lib/schema";
 import { PRODUCTS_DATA, getProductBySlug } from "@/lib/products-data";
-import { getBlogArticleBySlug } from "@/lib/blog-data";
 
 type PageProps = { params: Promise<{ locale: string }> };
-
-/** Product slug -> educational blog article slug. */
-const GUIDE_FOR_PRODUCT: Record<string, string> = {
-  "organic-argan-oil": "cosmetic-argan-oil",
-  "food-grade-argan-oil": "food-grade-argan-oil",
-  "prickly-pear-seed-oil": "prickly-pear-seed-oil",
-  "moroccan-black-soap": "moroccan-black-soap",
-  "moroccan-ghassoul-clay": "moroccan-ghassoul-clay",
-  "blue-nila-powder": "blue-nila-powder",
-  "aker-fassi-powder": "aker-fassi-powder",
-  "tbrima-powder": "tbrima-powder",
-  "sidr-powder": "sidr-powder",
-};
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
@@ -68,17 +54,25 @@ export default async function BenefitsPage({ params }: PageProps) {
             <LeadGenModal />
             <Header />
             <main>
-              <section className="pt-28 pb-12 md:pt-36 md:pb-16 bg-muted/30 border-b border-border">
+              <section className="relative overflow-hidden bg-gradient-to-br from-[#0f384e] via-[#154c69] to-[#1e6488] pt-32 pb-16 md:pt-40 md:pb-20 text-white">
                 <div className="container-narrow max-w-4xl">
-                  <span className="inline-flex items-center gap-2 text-xs font-bold text-primary tracking-widest uppercase mb-4">
-                    <Leaf className="h-4 w-4" /> {t.hero.badge}
+                  <span className="inline-block text-xs font-bold text-[#e6cf8b] tracking-widest uppercase mb-4">
+                    {t.hero.badge}
                   </span>
-                  <h1 className="text-3xl md:text-5xl font-bold text-foreground leading-tight mb-5">
-                    {t.hero.title} <span className="text-primary">{t.hero.titleHighlight}</span>
+                  <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight mb-5">
+                    {t.hero.title} <span className="text-[#e6cf8b]">{t.hero.titleHighlight}</span>
                   </h1>
-                  <p className="text-lg text-muted-foreground leading-relaxed mb-4">{t.hero.description}</p>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{t.intro}</p>
+                  <p className="text-lg text-white/85 leading-relaxed mb-4">{t.hero.description}</p>
+                  <p className="text-sm text-white/75 leading-relaxed">{t.intro}</p>
                 </div>
+                <svg
+                  viewBox="0 0 1440 48"
+                  preserveAspectRatio="none"
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-8 w-full text-background md:h-10"
+                >
+                  <path d="M0,0 Q720,48 1440,0 L1440,48 L0,48 Z" fill="currentColor" />
+                </svg>
               </section>
 
               <section className="section-padding bg-background" aria-labelledby="needs-title">
@@ -111,9 +105,6 @@ export default async function BenefitsPage({ params }: PageProps) {
                     {order.map((slug) => {
                       const it = items[slug];
                       const product = getProductBySlug(slug)!;
-                      const guideSlug = GUIDE_FOR_PRODUCT[slug];
-                      const guide = guideSlug ? getBlogArticleBySlug(guideSlug) : undefined;
-                      const hasGuide = Boolean(guide && guide[locale]);
                       return (
                         <article key={slug} id={slug} className="scroll-mt-28 grid grid-cols-1 md:grid-cols-[220px_1fr] gap-6 rounded-xl border border-border bg-card p-6">
                           <div className="relative aspect-square w-full overflow-hidden rounded-lg bg-muted">
@@ -124,7 +115,7 @@ export default async function BenefitsPage({ params }: PageProps) {
                             <p className="text-sm text-foreground/90 leading-relaxed mb-4"><strong>{t.labels.whatItIs}:</strong> {it.whatItIs}</p>
                             <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 text-sm">
                               <div>
-                                <p className="font-semibold text-foreground mb-2 flex items-center gap-2"><Sparkles className="h-4 w-4 text-primary" />{t.labels.keyBenefits}</p>
+                                <p className="font-semibold text-foreground mb-2">{t.labels.keyBenefits}</p>
                                 <ul className="space-y-1.5 text-muted-foreground">
                                   {it.benefits.map((b) => (
                                     <li key={b} className="flex gap-2"><CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" /><span>{b}</span></li>
@@ -142,11 +133,6 @@ export default async function BenefitsPage({ params }: PageProps) {
                               <Link href={`/${locale}/products/${slug}/`} className="inline-flex items-center gap-1 text-primary hover:underline">
                                 {t.labels.viewProduct} <ArrowRight className="h-4 w-4 rtl:rotate-180" />
                               </Link>
-                              {hasGuide && (
-                                <Link href={`/${locale}/blog/${guideSlug}/`} className="inline-flex items-center gap-1 text-foreground hover:text-primary hover:underline">
-                                  {t.labels.readGuide} <ArrowRight className="h-4 w-4 rtl:rotate-180" />
-                                </Link>
-                              )}
                             </div>
                           </div>
                         </article>

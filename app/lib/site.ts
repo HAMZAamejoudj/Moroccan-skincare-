@@ -4,7 +4,7 @@ export const SITE_URL = "https://www.moroccanskinecare.com";
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
-export const ORG_NAME = "Moroccan Skincare";
+export const ORG_NAME = "Moroccan Skin Care";
 export const ORG_LEGAL_NAME = "Organica Group";
 
 export const SOCIAL_PROFILES = [

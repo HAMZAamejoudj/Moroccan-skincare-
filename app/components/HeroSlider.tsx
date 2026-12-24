@@ -32,7 +32,7 @@ const SLIDES_BY_LOCALE: Record<Locale, Omit<SlideContent, "eyebrow" | "title" | 
         eyebrow: "MOROCCAN SKINCARE INGREDIENTS · WHOLESALE · PRIVATE LABEL",
         title: "Authentic Moroccan skincare ingredients for brands, spas and distributors",
         description:
-          "We supply argan and prickly pear seed oils, beldi black soap, ghassoul clay, rose water and traditional Moroccan powders — in bulk for formulators and in finished, branded packaging for private label lines.",
+          "Authentic Moroccan skincare ingredients for brands, spas and distributors: argan and prickly pear seed oils, beldi black soap, ghassoul clay, rose water and traditional powders in bulk and private label.",
         image: "/image/organic-argan-oil-jerrycan-5l.webp",
         imageAlt: "Pure Moroccan Argan Oil wholesale bottles",
         badge: "Cold-Pressed Argan Oil",

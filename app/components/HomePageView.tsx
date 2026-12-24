@@ -282,26 +282,29 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                 <div className="container-narrow">
                   <SectionHeading eyebrow={h.learn.eyebrow} title={h.learn.title} subtitle={h.learn.subtitle} />
                   <div className="grid gap-6 lg:grid-cols-4">
-                    <Link href={p("/benefits/")} className="flex flex-col rounded-2xl bg-gradient-to-br from-[#0f384e] to-[#154c69] p-6 text-white shadow-md transition-transform hover:-translate-y-0.5">
+                    <div className="flex flex-col rounded-2xl bg-gradient-to-br from-[#0f384e] to-[#154c69] p-6 text-white shadow-md">
                       <h3 className="mb-2 text-lg font-semibold text-white">{h.learn.benefitsTitle}</h3>
                       <p className="mb-6 text-sm leading-relaxed text-white/80">{h.learn.benefitsText}</p>
-                      <span className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#e6cf8b]">
+                      <Link href={p("/benefits/")} className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-[#e6cf8b] hover:underline">
                         {h.learn.benefitsCta}
                         <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
-                      </span>
-                    </Link>
+                      </Link>
+                    </div>
                     {articles.map((a) => {
                       const c = a[locale] ?? a.en;
+                      const shortTitle = c.title.split(":")[0].split("—")[0].trim();
                       return (
-                        <Link key={a.slug} href={p(`/blog/${a.slug}/`)} className="group flex flex-col overflow-hidden rounded-2xl border border-border/80 bg-card shadow-xs transition-shadow hover:border-primary/50 hover:shadow-md">
+                        <article key={a.slug} className="group flex flex-col overflow-hidden rounded-2xl border border-border/80 bg-card shadow-xs transition-shadow hover:border-primary/50 hover:shadow-md">
                           <div className="relative aspect-[16/10] bg-muted">
                             <Image src={a.image} alt={c.title} fill sizes="(max-width: 1024px) 100vw, 25vw" className="object-cover transition-transform duration-300 group-hover:scale-105" />
                           </div>
                           <div className="p-5">
                             <p className="mb-1 text-xs font-semibold text-primary">{c.readTime}</p>
-                            <p className="line-clamp-3 text-base font-semibold leading-snug text-foreground group-hover:text-primary">{c.title}</p>
+                            <Link href={p(`/blog/${a.slug}/`)} className="line-clamp-3 text-base font-semibold leading-snug text-foreground hover:text-primary">
+                              {shortTitle}
+                            </Link>
                           </div>
-                        </Link>
+                        </article>
                       );
                     })}
                   </div>

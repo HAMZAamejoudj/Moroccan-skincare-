@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import { SITE_URL } from "@/lib/site";
+import { ORG_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -24,7 +24,10 @@ const notoArabic = localFont({
 
 export const metadata: Metadata = {
     metadataBase: new URL(SITE_URL),
-    authors: [{ name: "Moroccan Organica" }],
+    authors: [{ name: ORG_NAME }],
+    openGraph: {
+        siteName: ORG_NAME,
+    },
     icons: {
         icon: [
             { url: "/assets/favicon/favicon.ico", sizes: "any" },

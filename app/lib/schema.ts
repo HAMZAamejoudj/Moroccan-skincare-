@@ -120,11 +120,11 @@ function buildWebSite() {
   return {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
-    url: SITE_URL,
+    url: `${SITE_URL}/`,
     name: ORG_NAME,
+    alternateName: ["Moroccan Skin Care", "moroccanskincare.com"],
     inLanguage: locales.map((loc) => LOCALE_MAP[loc]),
     publisher: { "@id": ORG_ID },
-    alternateName: ORG_LEGAL_NAME,
   };
 }
 

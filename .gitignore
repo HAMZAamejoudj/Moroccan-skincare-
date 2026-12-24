@@ -45,3 +45,6 @@ next-env.d.ts
 
 # generated responsive images (scripts/optimize-images.mjs)
 /public/_img/
+
+# cPanel SMTP credentials (never commit)
+/public/smtp-config.php

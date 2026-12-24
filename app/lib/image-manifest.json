@@ -1,4 +1,36 @@
 {
+  "/assets/icons/certificate.png": {
+    "w": 512,
+    "h": 512,
+    "widths": [
+      384,
+      512
+    ]
+  },
+  "/assets/icons/ingredients.png": {
+    "w": 512,
+    "h": 512,
+    "widths": [
+      384,
+      512
+    ]
+  },
+  "/assets/icons/oil.png": {
+    "w": 512,
+    "h": 512,
+    "widths": [
+      384,
+      512
+    ]
+  },
+  "/assets/icons/packaging.png": {
+    "w": 512,
+    "h": 512,
+    "widths": [
+      384,
+      512
+    ]
+  },
   "/assets/logo-horizontal.webp": {
     "w": 452,
     "h": 138,
@@ -13,6 +45,107 @@
     "widths": [
       384,
       500
+    ]
+  },
+  "/assets/partners/aramex.webp": {
+    "w": 675,
+    "h": 190,
+    "widths": [
+      384,
+      640,
+      675
+    ]
+  },
+  "/assets/partners/chronopost.webp": {
+    "w": 314,
+    "h": 68,
+    "widths": [
+      314
+    ]
+  },
+  "/assets/partners/dhl.webp": {
+    "w": 960,
+    "h": 297,
+    "widths": [
+      384,
+      640,
+      828,
+      960
+    ]
+  },
+  "/assets/partners/ems.webp": {
+    "w": 694,
+    "h": 112,
+    "widths": [
+      384,
+      640,
+      694
+    ]
+  },
+  "/assets/partners/fedex.webp": {
+    "w": 176,
+    "h": 50,
+    "widths": [
+      176
+    ]
+  },
+  "/assets/partners/tnt.webp": {
+    "w": 960,
+    "h": 348,
+    "widths": [
+      384,
+      640,
+      828,
+      960
+    ]
+  },
+  "/assets/payments/credit.webp": {
+    "w": 1024,
+    "h": 240,
+    "widths": [
+      384,
+      640,
+      828,
+      1024
+    ]
+  },
+  "/assets/payments/moneygram.webp": {
+    "w": 3242,
+    "h": 773,
+    "widths": [
+      384,
+      640,
+      828,
+      1080,
+      1440
+    ]
+  },
+  "/assets/payments/tijaribank.webp": {
+    "w": 863,
+    "h": 118,
+    "widths": [
+      384,
+      640,
+      828,
+      863
+    ]
+  },
+  "/assets/payments/western_union.webp": {
+    "w": 1527,
+    "h": 358,
+    "widths": [
+      384,
+      640,
+      828,
+      1080,
+      1440
+    ]
+  },
+  "/assets/payments/wise.webp": {
+    "w": 250,
+    "h": 57,
+    "widths": [
+      250
     ]
   },
   "/image/aker-fassi-powder.webp": {

@@ -29,7 +29,7 @@ const ContactForm = () => {
       t.subjects.find((subject) => subject.value === subjectValue)?.label ?? subjectValue;
 
     try {
-      const res = await fetch("/send-quote.php", {
+      const res = await fetch("/api/contact/", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

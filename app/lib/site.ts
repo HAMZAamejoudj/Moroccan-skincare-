@@ -1,5 +1,5 @@
-// Live production domain. NOTE: the brand domain is spelled "moroccanskinecare" (with an "e").
-export const SITE_URL = "https://www.moroccanskinecare.com";
+// Live production domain (non-www is primary on Vercel; www 308-redirects to apex).
+export const SITE_URL = "https://moroccanskinecare.com";
 
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;

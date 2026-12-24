@@ -77,16 +77,25 @@ export function buildLocaleMetadata(
 }
 
 /**
- * The bare domain root is 301-redirected to /en/ by .htaccess. This page is only a
- * fallback for hosts without mod_rewrite: it points canonical to /en/ and is noindex
- * so it never competes with the localized homepages.
+ * Root homepage (/) is served directly on Vercel as the default English entry page.
+ * Keep it indexable with a self-referential canonical and x-default hreflang.
  */
 export function buildRootMetadata(): Metadata {
   const dict = getDictionary(defaultLocale);
-  const base = buildLocaleMetadata(defaultLocale, dict.metadata, `/${defaultLocale}/`);
+  const base = buildLocaleMetadata(defaultLocale, dict.metadata, "/");
   return {
     ...base,
-    robots: { index: false, follow: true },
+    alternates: {
+      canonical: `${siteUrl}/`,
+      languages: {
+        ...base.alternates?.languages,
+        "x-default": `${siteUrl}/`,
+      },
+    },
+    openGraph: {
+      ...base.openGraph,
+      url: `${siteUrl}/`,
+    },
   };
 }
 

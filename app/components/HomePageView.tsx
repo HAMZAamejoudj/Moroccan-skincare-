@@ -175,7 +175,7 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                         <span className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-full bg-[#0f384e] text-sm font-bold text-[#d8be74]">
                           {String(i + 1).padStart(2, "0")}
                         </span>
-                        <h3 className="mb-2 text-base font-semibold text-foreground">{s.title}</h3>
+                        <p className="mb-2 text-base font-semibold text-foreground">{s.title}</p>
                         <p className="text-sm leading-relaxed text-muted-foreground">{s.text}</p>
                       </li>
                     ))}
@@ -267,7 +267,7 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                           <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-full bg-[#0f384e] text-[#d8be74]">
                             <QIcon className="h-5 w-5" strokeWidth={1.75} aria-hidden="true" />
                           </span>
-                          <h3 className="mb-1.5 text-base font-semibold text-foreground">{q.title}</h3>
+                          <p className="mb-1.5 text-base font-semibold text-foreground">{q.title}</p>
                           <p className="text-sm leading-relaxed text-muted-foreground">{q.text}</p>
                         </div>
                       );
@@ -295,11 +295,11 @@ export default function HomePageView({ locale }: { locale: Locale }) {
                       return (
                         <Link key={a.slug} href={p(`/blog/${a.slug}/`)} className="group flex flex-col overflow-hidden rounded-2xl border border-border/80 bg-card shadow-xs transition-shadow hover:border-primary/50 hover:shadow-md">
                           <div className="relative aspect-[16/10] bg-muted">
-                            <Image src={a.image} alt="" fill sizes="(max-width: 1024px) 100vw, 25vw" className="object-cover transition-transform duration-300 group-hover:scale-105" />
+                            <Image src={a.image} alt={c.title} fill sizes="(max-width: 1024px) 100vw, 25vw" className="object-cover transition-transform duration-300 group-hover:scale-105" />
                           </div>
                           <div className="p-5">
                             <p className="mb-1 text-xs font-semibold text-primary">{c.readTime}</p>
-                            <h3 className="line-clamp-3 text-base font-semibold leading-snug text-foreground group-hover:text-primary">{c.title}</h3>
+                            <p className="line-clamp-3 text-base font-semibold leading-snug text-foreground group-hover:text-primary">{c.title}</p>
                           </div>
                         </Link>
                       );

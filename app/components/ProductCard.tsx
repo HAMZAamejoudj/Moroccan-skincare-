@@ -28,7 +28,8 @@ export default function ProductCard({ card, moqLabel, ctaLabel, priority }: Prop
           <span className="font-semibold text-foreground">{moqLabel}</span> {card.moq}
         </p>
         <Link href={card.href} className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:underline">
-          {ctaLabel}
+          <span>{ctaLabel}</span>
+          <span className="sr-only"> — {card.name}</span>
           <ArrowRight className="h-4 w-4 rtl:rotate-180" aria-hidden="true" />
         </Link>
       </div>

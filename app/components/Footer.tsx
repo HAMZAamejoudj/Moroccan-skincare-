@@ -120,13 +120,14 @@ const Footer = () => {
             <ul className="space-y-2.5">
               {topArticles.map((article) => {
                 const content = article[locale] ?? article.en;
+                const shortTitle = content.title.split(":")[0].split("—")[0].trim();
                 return (
                   <li key={article.slug}>
                     <Link
                       href={`${prefix}/blog/${article.slug}/`}
-                      className="text-white/75 hover:text-white transition-colors text-sm line-clamp-2 leading-snug"
+                      className="text-white/75 hover:text-white transition-colors text-sm line-clamp-1 leading-snug"
                     >
-                      {content.title}
+                      {shortTitle}
                     </Link>
                   </li>
                 );
